@@ -27,6 +27,11 @@
 - 태그는 그림 설명(alt)과 원본 파일 경로(origin_path)의 낱말에서만 뽑았습니다(`tools/tags_vocab.json`). 그림을 보고 판단한 것이 아니므로, 태그만 믿지 말고 그림을 한 번 확인하세요.
 - 설명이 '참고 R…'로 시작하는 그림은 참고 그림의 구도만 따온 것이라 동작·분위기 태그만 있습니다. 설명이 빈 그림에는 태그가 없습니다(태그가 없다고 그 동작·옷이 없다는 뜻은 아닙니다).
 
+### 만든 도구 (engine)
+- `qwen-image-2.1`: 로컬 서버(ComfyUI)에서 Qwen-Image-2.1로 만든 그림(drawing_lab_16 갤러리 275장). 로컬에서 같은 모델로 이어 그릴 때 참고 그림으로 고르기 좋습니다.
+- 빈 값: 기록 없음(GPT·Genspark 등 어느 도구인지 적혀 있지 않음).
+- `qc`에 '불합격: …'이 적힌 그림은 로컬 검수에서 떨어진 그림(학교 배경·글자 남음 등)입니다. 참고 그림으로 쓰지 마세요. `pick_refs.py`는 기본으로 뺍니다.
+
 ## 3. 그림 한 장의 정보 (catalog.json)
 | 필드 | 뜻 |
 |---|---|
@@ -39,6 +44,8 @@
 | `alt_ref` | 참고 그림 설명(참고 그림을 바탕으로 그린 경우) |
 | `tags` | 해시태그 `{"pose":[…], "outfit":[…], "prop":[…], "mood":[…]}` |
 | `origin_path` | X1~X3 픽셀 그림 등의 원래 파일 경로 |
+| `engine` | 만든 도구(`qwen-image-2.1` 또는 빈 값) |
+| `qc` | 로컬 검수 불합격 까닭(없으면 빈 값) |
 | `width` · `height` | 크기(px) |
 | `source_repo` · `source_path` · `source_url` · `prompt_source` | 원본 위치 |
 
@@ -59,11 +66,13 @@ python3 tools/pick_refs.py --remote --who sia -n 2 --job out/sia     # 저장소
 - `--has-prompt`: 프롬프트가 있는 그림만 고릅니다.
 - `--tag`: 해시태그로 좁힙니다. `sitting`, `pose:sitting`, `#앉기` 모두 됩니다. 여러 번 쓰면 모두 맞는 그림만 고릅니다. `--tags`는 태그 목록을 보여 줍니다.
 - `--shuffle SEED`: 섞어서 고릅니다(같은 SEED면 같은 결과).
+- `--engine qwen-image-2.1`(또는 `local`): 로컬 Qwen 2.1로 만든 그림만. `--engine none`은 기록 없는 그림만.
+- `--include-fail`: 검수 불합격 그림도 넣습니다(기본은 뺌).
 - `--format paths|urls|md|json`
 - `--job DIR`: `refs/`(참고 그림), `prompts/`(원래 프롬프트), `job.json`(조건·규칙·그림 목록)을 담은 폴더를 만듭니다. 로컬 그림 도구는 `job.json`의 `refs[].ref_file`을 참고 그림으로, `prompt_file`을 문장의 바탕으로 씁니다.
 - 조건에 맞는 그림이 없으면 종료 코드 1로 끝납니다. 이때 다른 조건으로 채우지 말고 그대로 보고합니다.
 
-페이지([index.html](https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/))에서 묶음을 고르면 같은 명령이 'AI로 쓰기' 상자에 나오고, 주소 뒤 `#who=moa&use=outfit&style=pixel&tags=pose:sitting`처럼 붙여 그 묶음을 바로 열 수 있습니다.
+페이지([index.html](https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/))에서 묶음을 고르면 같은 명령이 'AI로 쓰기' 상자에 나오고, 주소 뒤 `#who=moa&use=outfit&style=pixel&tags=pose:sitting&engine=qwen-image-2.1`처럼 붙여 그 묶음을 바로 열 수 있습니다.
 
 ## 5. 프롬프트 쓰는 법
 - `prompts/`의 원래 문장을 바탕으로, 바꾸고 싶은 것(옷·자세·배경) 하나만 바꿉니다.

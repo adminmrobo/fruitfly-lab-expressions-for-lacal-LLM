@@ -13,6 +13,8 @@ BASE_URL = "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/
 CHARACTERS = [("하루", "haru"), ("시아", "sia"), ("모아", "moa"), ("작화선생", "teacher"),
               ("박사", "doctor"), ("X1", "x1"), ("X2", "x2"), ("X3", "x3")]
 GROUP = ("여러 명", "group")
+# 만든 도구: 기록이 있는 것만 적는다(없으면 빈 값 = 기록 없음)
+ENGINES = [("qwen-image-2.1", "Qwen-Image-2.1 · 로컬"), ("", "기록 없음")]
 USES = [("착장", "outfit"), ("동작 포즈", "pose"), ("표정", "expression"),
         ("턴어라운드·설정 시트", "turnaround"), ("16:9 키프레임 바탕", "keyframe")]
 STYLES = [("셀·애니(기본)", "cel"), ("실사풍 애니", "anime_real"), ("90년대 마법소녀풍", "magical90"),
@@ -60,6 +62,10 @@ def main():
         r["style_code"] = S2.get(r["style"], r["style"])
         r["use_code"] = U2.get(r["use"], r["use"])
         alt = r.get("alt") or ""
+        r.setdefault("engine", "")
+        r.setdefault("qc", "")
+        if r["engine"] not in dict(ENGINES):
+            unknown.append((r["id"], "도구", r["engine"]))
         r["tags"] = tag_item(alt + " / " + (r.get("origin_path") or ""), vocab)
         if alt.startswith("참고 R"):
             # 참고 그림 설명뿐이면 구도·자세·분위기만 믿는다(옷·소품은 바꿔 그렸다)
@@ -136,6 +142,7 @@ def main():
             "character": [{"code": c, "name": n} for n, c in CHARACTERS + [GROUP]],
             "use": [{"code": c, "name": n} for n, c in USES],
             "style": [{"code": c, "name": n} for n, c in STYLES],
+            "engine": [{"code": c, "name": n, "count": sum(1 for r in items if (r.get("engine") or "") == c)} for c, n in ENGINES],
         },
         "tree": tree,
         "hashtags": hashtags,

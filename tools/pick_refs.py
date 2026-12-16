@@ -11,6 +11,7 @@
   python3 tools/pick_refs.py --remote --who sia -n 2 --job out/sia    # 저장소 없이 웹에서 받아 쓰기
   python3 tools/pick_refs.py --who moa --tag sitting --tag "#카페"      # 해시태그로 좁히기(여러 개면 모두 맞는 그림)
   python3 tools/pick_refs.py --tags                                   # 해시태그 목록과 장수
+  python3 tools/pick_refs.py --engine qwen-image-2.1 --who sia -n 4    # 로컬 Qwen 2.1로 만든 그림만
 
 코드: 인물 haru sia moa teacher doctor x1 x2 x3 group
       쓰임 outfit pose expression turnaround keyframe
@@ -105,6 +106,8 @@ def main():
     ap.add_argument("--q", help="그림 설명(alt)에 들어 있는 낱말")
     ap.add_argument("--tag", action="append", default=[], help="해시태그(코드·이름·축:코드). 여러 번 쓰면 모두 맞는 그림만")
     ap.add_argument("--tags", action="store_true", help="해시태그 목록과 장수만 보여 준다")
+    ap.add_argument("--engine", help="만든 도구(qwen-image-2.1 또는 qwen2.1·local). 기록 없는 그림만은 --engine none")
+    ap.add_argument("--include-fail", action="store_true", help="로컬 검수 불합격 그림(qc)도 넣는다(기본은 뺀다)")
     ap.add_argument("--with-group", action="store_true", help="그 인물이 다른 사람과 함께 나온 그림도 넣는다")
     ap.add_argument("--has-prompt", action="store_true", help="프롬프트가 있는 그림만")
     ap.add_argument("-n", type=int, default=0, help="몇 장까지(0이면 전부)")
@@ -120,6 +123,12 @@ def main():
     if a.tags:
         print_tags(tax); return
     tags = [resolve_tag(t, tax) for t in a.tag]
+    eng = None
+    if a.engine:
+        e = a.engine.lower().replace(" ", "")
+        eng = "" if e in ("none", "기록없음") else ("qwen-image-2.1" if e in ("qwen-image-2.1", "qwen2.1", "qwen21", "local", "로컬", "2.1") else None)
+        if eng is None:
+            sys.exit("'%s' — 도구는 qwen-image-2.1 또는 none만 됩니다." % a.engine)
     items = load("catalog.json", a.remote)
 
     who, use, style = resolve(a.who, "character", tax), resolve(a.use, "use", tax), resolve(a.style, "style", tax)
@@ -136,6 +145,8 @@ def main():
         if a.q and a.q not in (r.get("alt") or ""): continue
         if a.has_prompt and not r.get("prompt"): continue
         if any(c not in r.get("tags", {}).get(ax, []) for ax, c in tags): continue
+        if eng is not None and (r.get("engine") or "") != eng: continue
+        if r.get("qc") and not a.include_fail: continue
         L.append(r)
     if a.shuffle is not None:
         random.Random(a.shuffle).shuffle(L)
@@ -146,7 +157,7 @@ def main():
         print("조건에 맞는 그림이 없습니다. 다른 그림으로 채우지 말고 TODO.md에 적어 주세요.", file=sys.stderr)
         sys.exit(1)
 
-    keys = ["id", "characters", "style", "use", "tags", "width", "height", "alt", "alt_ref", "image", "image_url",
+    keys = ["id", "characters", "style", "use", "tags", "engine", "qc", "width", "height", "alt", "alt_ref", "image", "image_url",
             "prompt", "prompt_url", "source_repo", "source_path"]
     out = [{k: r.get(k, "") for k in keys} for r in L]
 
@@ -167,7 +178,7 @@ def main():
                 open(pf, "w", encoding="utf-8").write(text)
                 o["prompt_file"] = os.path.relpath(pf, a.job)
         job = {"query": {k: v for k, v in dict(who=who, use=use, style=style, source=a.source, q=a.q,
-                                                   tags=[ax + ":" + c for ax, c in tags]).items() if v},
+                                                   tags=[ax + ":" + c for ax, c in tags], engine=eng).items() if v},
                "rules": RULES, "refs": out}
         json.dump(job, open(os.path.join(a.job, "job.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print("%s에 %d장을 담았습니다 (refs/, prompts/, job.json)" % (a.job, len(out)))
