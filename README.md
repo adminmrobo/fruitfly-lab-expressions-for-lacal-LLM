@@ -40,10 +40,19 @@
 images/<인물>/L0001.webp   인물 한 명 그림 (haru·sia·moa·teacher·doctor·x1·x2·x3)
 images/group/              여러 명이 함께 나오는 그림
 prompts/L0001.txt          그 그림을 만든 프롬프트
-catalog.csv / catalog.json 번호·인물·화풍·쓰임·원본 위치·그림 설명
-index.html                 인물·화풍·쓰임으로 골라 보는 페이지
+catalog.csv / catalog.json 번호·인물·화풍·쓰임·분류 코드·그림 주소·원본 위치·그림 설명
+taxonomy.json              분류 체계(인물 → 쓰임 → 화풍)와 갈래별 장수, 0장인 갈래 포함
+index.html                 현황표와 분류 나무로 골라 보는 페이지
+AGENTS.md / llms.txt       다른 AI가 이 라이브러리를 쓰는 법
+tools/pick_refs.py         조건으로 참고 그림·프롬프트를 골라 작업 폴더를 만드는 스크립트
+tools/build_taxonomy.py    catalog.json에서 분류 코드와 taxonomy.json을 다시 만드는 스크립트
 TODO.md                    없어서 채우지 못한 것(앞으로 만들 목록)
 ```
+
+## 분류 체계와 AI용 장치 (2026-12-16)
+- **페이지**: 맨 위 현황표(인물 × 쓰임)에서 숫자를 누르거나 왼쪽 나무에서 인물 → 쓰임을 고르고, 화풍 단추로 좁힙니다. 그림은 묶음별로 12장씩 보이고 '더 보기'로 펼칩니다. 0장인 갈래는 '없음'으로 남겨 빈 곳이 보이게 했습니다.
+- **분류 정보는 새로 판단하지 않았습니다.** catalog.json에 이미 있던 인물·화풍·쓰임 값에 기계용 코드만 붙였습니다.
+- **다른 AI용**: [AGENTS.md](AGENTS.md)에 규칙과 코드를 적었고, `python3 tools/pick_refs.py --who moa --use outfit --style pixel --job out/moa`처럼 고르면 참고 그림·원래 프롬프트·job.json이 든 작업 폴더가 생깁니다. `--remote`를 붙이면 저장소를 받지 않고 웹에서 가져옵니다.
 
 ## 분류
 **인물**: 시아 277 · 모아 219 · 하루 168 · 박사 83 · 작화선생 67 · X1 28 · X2 29 · X3 28 · 여러 명 81

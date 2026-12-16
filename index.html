@@ -5,64 +5,211 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용</title>
 <style>
+*{box-sizing:border-box}
 body{margin:0;background:#fff;color:#222;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif}
-header{padding:20px 16px 8px;max-width:1200px;margin:auto}
+a{color:#2457a6}
+header{padding:20px 16px 8px;max-width:1280px;margin:auto}
 h1{font-size:22px;margin:0 0 6px}
-p{margin:4px 0;color:#555;font-size:14px;line-height:1.5}
-.bar{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;padding:10px 16px;z-index:2}
-.bar .in{max-width:1200px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+h2{font-size:17px;margin:0 0 8px}
+p{margin:4px 0;color:#555;font-size:14px;line-height:1.55}
+.wrap{max-width:1280px;margin:auto;padding:0 16px}
+/* 현황표 */
+#overview{margin:14px 0 6px}
+.tbl{overflow-x:auto;border:1px solid #eee;border-radius:8px}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:640px}
+th,td{padding:7px 8px;border-bottom:1px solid #f0f0f0;text-align:center;white-space:nowrap}
+th{background:#fafafa;font-weight:600}
+td.nm{text-align:left;font-weight:600}
+td.v{cursor:pointer}
+td.v:hover{background:#eef4ff}
+td.z{color:#bbb}
+td.on{background:#dfeaff;font-weight:700}
+/* 본문 */
+.lay{display:grid;grid-template-columns:230px 1fr;gap:18px;margin-top:16px}
+aside{position:sticky;top:8px;align-self:start;max-height:calc(100vh - 16px);overflow:auto;border:1px solid #eee;border-radius:8px;padding:8px;font-size:14px}
+aside details{margin:2px 0}
+aside summary{cursor:pointer;padding:5px 6px;border-radius:6px;list-style:none;display:flex;justify-content:space-between}
+aside summary::-webkit-details-marker{display:none}
+aside summary::before{content:"▸";margin-right:6px;color:#999}
+aside details[open]>summary::before{content:"▾"}
+aside summary span:first-child{flex:1}
+aside .u{display:flex;justify-content:space-between;padding:4px 6px 4px 26px;border-radius:6px;cursor:pointer;color:#333}
+aside .u.z{color:#bbb;cursor:default}
+aside .sel{background:#dfeaff;font-weight:700}
+aside .all{padding:5px 6px;border-radius:6px;cursor:pointer;display:flex;justify-content:space-between}
+.cnt{color:#888;font-size:12px}
+.crumb{font-size:18px;font-weight:700;margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.chip{font-size:13px;padding:5px 10px;border:1px solid #ccc;border-radius:16px;background:#fff;cursor:pointer}
+.chip.on{background:#2457a6;color:#fff;border-color:#2457a6}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
 select,input{font-size:14px;padding:6px 8px;border:1px solid #ccc;border-radius:6px;max-width:100%}
-#n{font-size:13px;color:#666}
-main{max-width:1200px;margin:auto;padding:12px 16px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.miss{font-size:13px;color:#999;margin:4px 0}
+section.grp{margin:18px 0}
+section.grp h3{font-size:15px;margin:0 0 8px;padding-bottom:4px;border-bottom:2px solid #eef}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .c{border:1px solid #eee;border-radius:8px;overflow:hidden;cursor:pointer;background:#fafafa}
 .c img{width:100%;aspect-ratio:2/3;object-fit:contain;background:#fff;display:block}
-.c div{padding:6px 8px;font-size:12px;line-height:1.4}
-.c b{font-size:12px}
-dialog{max-width:920px;width:94vw;border:none;border-radius:10px;padding:0}
+.c div{padding:5px 7px;font-size:12px;line-height:1.4;color:#444}
+.more{margin-top:8px}
+button{font-size:13px;padding:6px 10px;border:1px solid #ccc;background:#fff;border-radius:6px;cursor:pointer}
+.ai{border:1px solid #d9e4f5;background:#f6f9ff;border-radius:8px;padding:10px 12px;margin:10px 0;font-size:13px}
+.ai code{display:block;white-space:pre-wrap;word-break:break-all;background:#fff;border:1px solid #e3e8f0;border-radius:6px;padding:7px;margin:6px 0;font-size:12px}
+dialog{max-width:940px;width:94vw;border:none;border-radius:10px;padding:0}
 dialog .w{display:flex;flex-wrap:wrap}
 dialog img{max-width:100%;max-height:80vh;flex:1 1 360px;object-fit:contain;background:#fff}
-dialog .t{flex:1 1 300px;padding:14px;font-size:13px}
+dialog .t{flex:1 1 300px;padding:14px;font-size:13px;line-height:1.5}
 dialog pre{white-space:pre-wrap;font-size:12px;background:#f6f6f6;padding:8px;border-radius:6px;max-height:40vh;overflow:auto}
-button{font-size:13px;padding:6px 10px;border:1px solid #ccc;background:#fff;border-radius:6px;cursor:pointer}
+@media (max-width:760px){
+ .lay{grid-template-columns:1fr}
+ aside{position:static;max-height:none}
+}
 </style>
 </head>
 <body>
 <header>
 <h1>연구소 식구 이미지 라이브러리</h1>
-<p>로컬 LLM과 영상 제작에 쓰려고, 이미 만든 그림 가운데 <b>연구소 착장이 아닌 것만</b> 모았습니다. 새로 만든 그림은 없습니다. 그림을 누르면 원본 위치와 프롬프트를 볼 수 있습니다.</p>
-<p>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a> · <a href="https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM">저장소</a></p>
+<p>로컬 LLM과 영상 제작에 쓰려고, 이미 만든 그림 가운데 <b>연구소 착장이 아닌 것만</b> 모았습니다. 새로 만든 그림은 없습니다.</p>
+<p><b>고르는 순서:</b> 인물 → 쓰임(착장·동작 포즈·표정·턴어라운드·키프레임 바탕) → 화풍. 0장인 갈래는 지우지 않고 <b>없음</b>으로 둡니다(앞으로 만들 목록은 <a href="https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM/blob/main/TODO.md">TODO</a>).</p>
+<p>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a> · <a href="https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM">저장소</a> · <a href="https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM/blob/main/AGENTS.md">다른 AI가 쓰는 법</a></p>
 </header>
-<div class="bar"><div class="in">
-<select id="fc"><option value="">인물 전체</option></select>
-<select id="fs"><option value="">화풍 전체</option></select>
-<select id="fu"><option value="">쓰임 전체</option></select>
-<select id="fr"><option value="">원본 저장소 전체</option></select>
-<input id="q" placeholder="그림 설명에서 찾기">
-<span id="n"></span>
-</div></div>
-<main id="g"></main>
+
+<div class="wrap">
+<div id="overview">
+<h2>한눈에 보기 — 인물 × 쓰임 장수</h2>
+<p>숫자를 누르면 그 묶음으로 갑니다. 인물 줄은 그 인물이 혼자 나온 그림만 셉니다. 두 명 이상 나온 그림은 '여러 명' 줄에 있습니다.</p>
+<div class="tbl"><table id="mx"></table></div>
+</div>
+
+<div class="lay">
+<aside id="tree" aria-label="분류 체계"></aside>
+<div>
+ <div class="crumb" id="crumb"></div>
+ <div class="chips" id="chips"></div>
+ <div class="miss" id="miss"></div>
+ <div class="tools">
+  <select id="fr"><option value="">원본 저장소 전체</option></select>
+  <input id="q" placeholder="그림 설명에서 찾기">
+  <span id="n" class="cnt"></span>
+ </div>
+ <div class="ai" id="ai">
+  <b>AI로 쓰기</b> — 지금 고른 묶음을 로컬 Qwen이나 다른 AI의 참고 그림으로 가져가는 명령입니다. 저장소를 받은 곳에서 실행하면 참고 그림·프롬프트·job.json이 든 작업 폴더가 생깁니다.
+  <code id="cmd"></code>
+  <button id="cpc" type="button">명령 복사</button>
+  <button id="dl" type="button">이 목록 JSON 내려받기</button>
+ </div>
+ <div id="out"></div>
+</div>
+</div>
+</div>
+
 <dialog id="d"><div class="w"><img id="di" alt=""><div class="t"><div id="dt"></div><pre id="dp"></pre><button id="cp" type="button">프롬프트 복사</button> <button id="cl" type="button">닫기</button></div></div></dialog>
+
 <script>
-let R=[];
 const $=id=>document.getElementById(id);
-function opts(id,key){const s=new Set();R.forEach(r=>r[key].split('·').forEach(v=>s.add(v)));[...s].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;$(id).appendChild(o)})}
-function show(){
-  const c=$('fc').value,s=$('fs').value,u=$('fu').value,rp=$('fr').value,q=$('q').value.trim();
-  const L=R.filter(r=>(!c||r.characters.split('·').includes(c))&&(!s||r.style===s)&&(!u||r.use===u)&&(!rp||r.source_repo===rp)&&(!q||r.alt.includes(q)));
-  $('n').textContent=L.length+'장';
-  $('g').innerHTML=L.map(r=>`<div class="c" data-id="${r.id}"><img loading="lazy" src="${r.image}" alt="${(r.alt||r.characters).replace(/"/g,'&quot;')}"><div><b>${r.id}</b> · ${r.characters}<br>${r.style} · ${r.use}</div></div>`).join('');
+const PAGE=12;
+let R=[],T=null,F=null;
+let st={who:'',use:'',style:''};
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nm=(facet,code)=>(F[facet].find(f=>f.code===code)||{}).name||code;
+
+function readHash(){
+  const h=new URLSearchParams(location.hash.slice(1));
+  st={who:h.get('who')||'',use:h.get('use')||'',style:h.get('style')||''};
+  if(!location.hash) st.who='haru';
+}
+function go(s){st=Object.assign({who:'',use:'',style:''},s);const p=new URLSearchParams();for(const k in st)if(st[k])p.set(k,st[k]);history.replaceState(null,'','#'+(p.toString()||'all'));render()}
+
+function matrix(){
+  let h='<tr><th>인물</th>'+F.use.map(u=>`<th>${esc(u.name)}</th>`).join('')+'<th>합계</th></tr>';
+  T.tree.forEach(c=>{
+    h+=`<tr><td class="nm v${st.who===c.code&&!st.use?' on':''}" data-who="${c.code}">${esc(c.name)}</td>`;
+    c.uses.forEach(u=>{
+      const on=st.who===c.code&&st.use===u.code;
+      h+=u.count?`<td class="v${on?' on':''}" data-who="${c.code}" data-use="${u.code}">${u.count}</td>`:'<td class="z">없음</td>';
+    });
+    h+=`<td class="v" data-who="${c.code}"><b>${c.count}</b></td></tr>`;
+  });
+  $('mx').innerHTML=h;
+}
+function tree(){
+  let h=`<div class="all${!st.who?' sel':''}" data-who=""><span>전체</span><span class="cnt">${T.total}</span></div>`;
+  T.tree.forEach(c=>{
+    h+=`<details${st.who===c.code?' open':''}><summary class="${st.who===c.code&&!st.use?'sel':''}" data-who="${c.code}"><span>${esc(c.name)}</span><span class="cnt">${c.count}</span></summary>`;
+    c.uses.forEach(u=>{
+      h+=u.count?`<div class="u${st.who===c.code&&st.use===u.code?' sel':''}" data-who="${c.code}" data-use="${u.code}"><span>${esc(u.name)}</span><span class="cnt">${u.count}</span></div>`
+               :`<div class="u z"><span>${esc(u.name)}</span><span class="cnt">없음</span></div>`;
+    });
+    h+='</details>';
+  });
+  $('tree').innerHTML=h;
+}
+function base(){ // 인물·쓰임까지 고른 묶음
+  return R.filter(r=>(!st.who||r.branch===st.who)&&(!st.use||r.use_code===st.use));
+}
+function filtered(){
+  const rp=$('fr').value,q=$('q').value.trim();
+  return base().filter(r=>(!st.style||r.style_code===st.style)&&(!rp||r.source_repo===rp)&&(!q||(r.alt||'').includes(q)));
+}
+function card(r){return `<div class="c" data-id="${r.id}"><img loading="lazy" src="${r.image}" alt="${esc(r.alt||r.characters)}"><div><b>${r.id}</b> · ${esc(r.characters)}<br>${esc(r.style)}</div></div>`}
+function render(){
+  matrix();tree();
+  const parts=[st.who?nm('character',st.who):'전체',st.use?nm('use',st.use):'',st.style?nm('style',st.style):''].filter(Boolean);
+  $('crumb').textContent=parts.join(' › ');
+  // 화풍 고르기: 지금 묶음에 있는 화풍만, 없는 화풍은 따로 적는다
+  const B=base(),cnt={};B.forEach(r=>cnt[r.style_code]=(cnt[r.style_code]||0)+1);
+  $('chips').innerHTML=`<button class="chip${!st.style?' on':''}" data-style="">화풍 전체 ${B.length}</button>`+
+    F.style.filter(s=>cnt[s.code]).map(s=>`<button class="chip${st.style===s.code?' on':''}" data-style="${s.code}">${esc(s.name)} ${cnt[s.code]}</button>`).join('');
+  const miss=F.style.filter(s=>!cnt[s.code]).map(s=>s.name);
+  $('miss').textContent=(st.who&&st.use&&miss.length)?'이 묶음에 없는 화풍: '+miss.join(', '):'';
+  const L=filtered();$('n').textContent=L.length+'장';
+  // 묶음 나누기: 전체 → 인물별, 인물 → 쓰임별, 쓰임 → 화풍별
+  const key=!st.who?'branch':!st.use?'use_code':!st.style?'style_code':null;
+  const facet={branch:'character',use_code:'use',style_code:'style'}[key];
+  const groups=[];
+  if(!key)groups.push(['',L]);
+  else F[facet].forEach(f=>{const g=L.filter(r=>r[key]===f.code);if(g.length)groups.push([f.name,g])});
+  $('out').innerHTML=groups.map(([t,g],i)=>`<section class="grp">${t?`<h3>${esc(t)} <span class="cnt">${g.length}장</span></h3>`:''}<div class="grid" data-g="${i}">${g.slice(0,key?PAGE:60).map(card).join('')}</div>${g.length>(key?PAGE:60)?`<button class="more" data-g="${i}">${g.length-(key?PAGE:60)}장 더 보기</button>`:''}</section>`).join('')||'<p>조건에 맞는 그림이 없습니다.</p>';
+  $('out')._groups=groups;
+  // AI 명령
+  const a=['python3 tools/pick_refs.py'];
+  if(st.who)a.push('--who '+st.who);if(st.use)a.push('--use '+st.use);if(st.style)a.push('--style '+st.style);
+  if($('fr').value)a.push('--source '+$('fr').value);
+  if($('q').value.trim())a.push('--q "'+$('q').value.trim().replace(/"/g,'')+'"');
+  a.push('-n 4 --job out/'+[st.who||'all',st.use,st.style].filter(Boolean).join('_'));
+  $('cmd').textContent=a.join(' ');
 }
 async function open1(id){
-  const r=R.find(x=>x.id===id);$('di').src=r.image;$('di').alt=r.alt;
-  $('dt').innerHTML=`<b>${r.id}</b> · ${r.characters} · ${r.style} · ${r.use}<br>${r.alt||''}<br>원본: <a href="${r.source_url}" target="_blank">${r.source_repo}/${r.source_path}</a>`;
-  $('dp').textContent=r.prompt?await (await fetch(r.prompt)).text():'(프롬프트 없음)';
-  $('d').showModal();
+  const r=R.find(x=>x.id===id);$('di').src=r.image;$('di').alt=r.alt||'';
+  $('dt').innerHTML=`<b>${r.id}</b> · ${esc(r.characters)} · ${esc(r.style)} · ${esc(r.use)}<br>${esc(r.alt)}<br>원본: <a href="${r.source_url}" target="_blank" rel="noopener">${esc(r.source_repo)}/${esc(r.source_path)}</a><br>그림 주소: <a href="${r.image_url}" target="_blank" rel="noopener">${r.id}.webp</a>`;
+  $('dp').textContent='불러오는 중…';$('d').showModal();
+  try{$('dp').textContent=r.prompt?await (await fetch(r.prompt)).text():'(프롬프트 없음)'}catch(e){$('dp').textContent='(프롬프트를 불러오지 못했습니다)'}
 }
-fetch('catalog.json').then(x=>x.json()).then(j=>{R=j;opts('fc','characters');opts('fs','style');opts('fu','use');opts('fr','source_repo');show()});
-['fc','fs','fu','fr'].forEach(i=>$(i).onchange=show);$('q').oninput=show;
-$('g').onclick=e=>{const c=e.target.closest('.c');if(c)open1(c.dataset.id)};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-who],[data-style],.c,.more');if(!t)return;
+  if(t.classList.contains('c')){open1(t.dataset.id);return}
+  if(t.classList.contains('more')){const g=$('out')._groups[+t.dataset.g][1];t.previousElementSibling.innerHTML=g.map(card).join('');t.remove();return}
+  if(t.dataset.style!==undefined&&!t.dataset.who){e.preventDefault();go({who:st.who,use:st.use,style:t.dataset.style});return}
+  if(t.tagName==='SUMMARY'){e.preventDefault()}
+  go({who:t.dataset.who||'',use:t.dataset.use||''});
+});
+$('fr').onchange=render;$('q').oninput=render;
 $('cl').onclick=()=>$('d').close();
 $('cp').onclick=()=>{try{navigator.clipboard.writeText($('dp').textContent)}catch(e){}};
+$('cpc').onclick=()=>{try{navigator.clipboard.writeText($('cmd').textContent)}catch(e){}};
+$('dl').onclick=()=>{
+  const keys=['id','characters','style','use','width','height','alt','image_url','prompt_url','source_repo','source_path'];
+  const L=filtered().map(r=>Object.fromEntries(keys.map(k=>[k,r[k]])));
+  const b=new Blob([JSON.stringify(L,null,1)],{type:'application/json'});
+  const u=URL.createObjectURL(b),x=document.createElement('a');
+  x.href=u;x.download='refs_'+[st.who||'all',st.use,st.style].filter(Boolean).join('_')+'.json';x.click();setTimeout(()=>URL.revokeObjectURL(u),1000);
+};
+window.addEventListener('hashchange',()=>{readHash();render()});
+Promise.all([fetch('catalog.json').then(x=>x.json()),fetch('taxonomy.json').then(x=>x.json())]).then(([c,t])=>{
+  R=c;T=t;F=t.facets;
+  [...new Set(R.map(r=>r.source_repo))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;$('fr').appendChild(o)});
+  readHash();render();
+});
 </script>
 </body>
 </html>
