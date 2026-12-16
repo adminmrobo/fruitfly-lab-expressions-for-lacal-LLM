@@ -11772,7 +11772,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00588.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e08_d6.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e08_d6.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0786",
@@ -11787,7 +11787,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00769.webp",
 "alt": "X1 픽셀 그림(sheet)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/_sheets/x1_3d_sheet.png (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/_sheets/x1_3d_sheet.png — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0787",
@@ -11801,8 +11801,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00230.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00230.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P16_hand_hygiene.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0787.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_2 (원본 그림 images/factory/sia/P16_hand_hygiene.png)"
 },
 {
 "id": "L0788",
@@ -11817,7 +11817,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00604.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/face_E04.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/face_E04.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0789",
@@ -11832,7 +11832,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00532.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e32_d0.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e32_d0.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0790",
@@ -11847,7 +11847,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00577.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/face_E04.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/face_E04.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0791",
@@ -11862,7 +11862,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00563.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e08_d4.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e08_d4.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0792",
@@ -11876,8 +11876,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00249.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00249.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/U04_maintenance.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0792.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_wear (원본 그림 images/factory/moa/U04_maintenance.png)"
 },
 {
 "id": "L0793",
@@ -11891,8 +11891,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00231.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00231.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P15_approve.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0793.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_2 (원본 그림 images/factory/sia/P15_approve.png)"
 },
 {
 "id": "L0794",
@@ -11906,8 +11906,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00353.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00353.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P13_ir_thermometer.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0794.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_2 (원본 그림 images/factory/doctor/P13_ir_thermometer.png)"
 },
 {
 "id": "L0795",
@@ -11922,7 +11922,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00545.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/pose_idle.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/pose_idle.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0796",
@@ -11936,8 +11936,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00234.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00234.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P12_air_shower.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0796.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_2 (원본 그림 images/factory/sia/P12_air_shower.png)"
 },
 {
 "id": "L0797",
@@ -11952,7 +11952,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00602.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/pose_cheer.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/pose_cheer.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0798",
@@ -11966,8 +11966,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00362.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00362.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P04_magnifier.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0798.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_1 (원본 그림 images/factory/doctor/P04_magnifier.png)"
 },
 {
 "id": "L0799",
@@ -11981,8 +11981,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00311.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00311.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P07_wrench.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0799.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_1 (원본 그림 images/factory/haru/P07_wrench.png)"
 },
 {
 "id": "L0800",
@@ -11997,7 +11997,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00576.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/face_E13.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/face_E13.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0801",
@@ -12011,8 +12011,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00304.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00304.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P14_reject_tag.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0801.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_2 (원본 그림 images/factory/haru/P14_reject_tag.png)"
 },
 {
 "id": "L0802",
@@ -12026,8 +12026,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00342.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00342.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/U07_foodhygiene.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0802.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_wear (원본 그림 images/factory/doctor/U07_foodhygiene.png)"
 },
 {
 "id": "L0803",
@@ -12042,7 +12042,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00591.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e08_d3.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e08_d3.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0804",
@@ -12056,8 +12056,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00256.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00256.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P14_reject_tag.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0804.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_2 (원본 그림 images/factory/moa/P14_reject_tag.png)"
 },
 {
 "id": "L0805",
@@ -12071,8 +12071,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00302.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00302.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P16_hand_hygiene.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0805.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_2 (원본 그림 images/factory/haru/P16_hand_hygiene.png)"
 },
 {
 "id": "L0806",
@@ -12087,7 +12087,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00554.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e32_d5.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e32_d5.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0807",
@@ -12101,8 +12101,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00257.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00257.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P13_ir_thermometer.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0807.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_2 (원본 그림 images/factory/moa/P13_ir_thermometer.png)"
 },
 {
 "id": "L0808",
@@ -12116,8 +12116,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00305.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00305.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P13_ir_thermometer.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0808.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_2 (원본 그림 images/factory/haru/P13_ir_thermometer.png)"
 },
 {
 "id": "L0809",
@@ -12131,8 +12131,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00252.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00252.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/U01_shopfloor.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0809.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_wear (원본 그림 images/factory/moa/U01_shopfloor.png)"
 },
 {
 "id": "L0810",
@@ -12146,8 +12146,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00298.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00298.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/U03_heat.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0810.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_wear (원본 그림 images/factory/haru/U03_heat.png)"
 },
 {
 "id": "L0811",
@@ -12161,8 +12161,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00250.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00250.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/U03_heat.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0811.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_wear (원본 그림 images/factory/moa/U03_heat.png)"
 },
 {
 "id": "L0812",
@@ -12176,8 +12176,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00314.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00314.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P04_magnifier.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0812.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_1 (원본 그림 images/factory/haru/P04_magnifier.png)"
 },
 {
 "id": "L0813",
@@ -12191,8 +12191,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00241.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00241.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P05_mes_tablet.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0813.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_1 (원본 그림 images/factory/sia/P05_mes_tablet.png)"
 },
 {
 "id": "L0814",
@@ -12207,7 +12207,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00573.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/pose_hold.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/pose_hold.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0815",
@@ -12221,8 +12221,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00996.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00996.webp",
 "alt": "모아 픽셀 그림(motion)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/motions/moa/M16_f06.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0815.txt",
+"prompt_source": "fruitfly-lab-expressions specs/motions/motions.json · moa_fight_m16 (원본 그림 images/motions/moa/M16_f06.webp)"
 },
 {
 "id": "L0816",
@@ -12237,7 +12237,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00534.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e08_d6.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e08_d6.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0817",
@@ -12252,7 +12252,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00584.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e32_d2.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e32_d2.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0818",
@@ -12266,8 +12266,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00370.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00370.webp",
 "alt": "모아 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/moa_factory_pose_2.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0818.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_2 (원본 그림 images/_sheets/factory/moa_factory_pose_2.png)"
 },
 {
 "id": "L0819",
@@ -12282,7 +12282,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00565.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e08_d2.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e08_d2.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0820",
@@ -12296,8 +12296,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00999.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00999.webp",
 "alt": "모아 픽셀 그림(motion)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/motions/moa/M16_f03.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0820.txt",
+"prompt_source": "fruitfly-lab-expressions specs/motions/motions.json · moa_fight_m16 (원본 그림 images/motions/moa/M16_f03.webp)"
 },
 {
 "id": "L0821",
@@ -12312,7 +12312,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00598.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/pose_referee.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/pose_referee.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0822",
@@ -12327,7 +12327,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00568.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/pose_wave.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/pose_wave.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0823",
@@ -12342,7 +12342,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00619.webp",
 "alt": "시아 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/sia/turn_e08_d2.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/sia/turn_e08_d2.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0824",
@@ -12356,8 +12356,8 @@
 "source_path": "data/ahnboat_dataset/img/a_01000.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_01000.webp",
 "alt": "모아 픽셀 그림(motion)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/motions/moa/M16_f02.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0824.txt",
+"prompt_source": "fruitfly-lab-expressions specs/motions/motions.json · moa_fight_m16 (원본 그림 images/motions/moa/M16_f02.webp)"
 },
 {
 "id": "L0825",
@@ -12371,8 +12371,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00227.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00227.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/U02_cleanroom.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0825.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_wear (원본 그림 images/factory/sia/U02_cleanroom.png)"
 },
 {
 "id": "L0826",
@@ -12386,8 +12386,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00246.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00246.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/U07_foodhygiene.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0826.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_wear (원본 그림 images/factory/moa/U07_foodhygiene.png)"
 },
 {
 "id": "L0827",
@@ -12402,7 +12402,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00553.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e32_d6.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e32_d6.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0828",
@@ -12416,8 +12416,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00354.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00354.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P12_air_shower.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0828.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_2 (원본 그림 images/factory/doctor/P12_air_shower.png)"
 },
 {
 "id": "L0829",
@@ -12431,8 +12431,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00347.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00347.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/U02_cleanroom.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0829.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_wear (원본 그림 images/factory/doctor/U02_cleanroom.png)"
 },
 {
 "id": "L0830",
@@ -12447,7 +12447,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00593.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e08_d1.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e08_d1.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0831",
@@ -12461,8 +12461,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00382.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00382.webp",
 "alt": "박사 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/doctor_factory_pose_2.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0831.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_2 (원본 그림 images/_sheets/factory/doctor_factory_pose_2.png)"
 },
 {
 "id": "L0832",
@@ -12476,8 +12476,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00236.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00236.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P10_spc_chart.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0832.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_2 (원본 그림 images/factory/sia/P10_spc_chart.png)"
 },
 {
 "id": "L0833",
@@ -12491,8 +12491,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00261.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00261.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P09_handover.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0833.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_2 (원본 그림 images/factory/moa/P09_handover.png)"
 },
 {
 "id": "L0834",
@@ -12506,8 +12506,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00248.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00248.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/U05_inspection.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0834.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_wear (원본 그림 images/factory/moa/U05_inspection.png)"
 },
 {
 "id": "L0835",
@@ -12522,7 +12522,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00601.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/pose_explain.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/pose_explain.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0836",
@@ -12537,7 +12537,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00572.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/pose_idle.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/pose_idle.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0837",
@@ -12551,8 +12551,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00021.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00021.webp",
 "alt": "하루 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/sheets/haru/SH4_card.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0837.txt",
+"prompt_source": "fruitfly-lab-expressions specs/sheets/sheets.json · haru_SH4_card (원본 그림 images/sheets/haru/SH4_card.webp)"
 },
 {
 "id": "L0838",
@@ -12567,7 +12567,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00539.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e08_d1.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e08_d1.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0839",
@@ -12581,8 +12581,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00345.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00345.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/U04_maintenance.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0839.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_wear (원본 그림 images/factory/doctor/U04_maintenance.png)"
 },
 {
 "id": "L0840",
@@ -12597,7 +12597,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00578.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/face_E01.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/face_E01.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0841",
@@ -12612,7 +12612,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00551.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/face_E01.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/face_E01.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0842",
@@ -12626,8 +12626,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00306.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00306.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P12_air_shower.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0842.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_2 (원본 그림 images/factory/haru/P12_air_shower.png)"
 },
 {
 "id": "L0843",
@@ -12641,8 +12641,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00031.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00031.webp",
 "alt": "박사 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/sheets/doctor/SH4_card.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0843.txt",
+"prompt_source": "fruitfly-lab-expressions specs/sheets/sheets.json · doctor_SH4_card (원본 그림 images/sheets/doctor/SH4_card.webp)"
 },
 {
 "id": "L0844",
@@ -12657,7 +12657,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00600.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/pose_hold.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/pose_hold.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0845",
@@ -12672,7 +12672,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00571.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/pose_referee.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/pose_referee.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0846",
@@ -12686,8 +12686,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00310.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00310.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P08_carry_box.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0846.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_1 (원본 그림 images/factory/haru/P08_carry_box.png)"
 },
 {
 "id": "L0847",
@@ -12701,8 +12701,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00244.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00244.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P02_point_call.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0847.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_1 (원본 그림 images/factory/sia/P02_point_call.png)"
 },
 {
 "id": "L0848",
@@ -12717,7 +12717,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00575.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/pose_cheer.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/pose_cheer.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0849",
@@ -12732,7 +12732,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00540.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e08_d0.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e08_d0.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0850",
@@ -12746,8 +12746,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00235.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00235.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P11_teach_pendant.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0850.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_2 (원본 그림 images/factory/sia/P11_teach_pendant.png)"
 },
 {
 "id": "L0851",
@@ -12761,8 +12761,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00307.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00307.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P11_teach_pendant.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0851.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_2 (원본 그림 images/factory/haru/P11_teach_pendant.png)"
 },
 {
 "id": "L0852",
@@ -12776,8 +12776,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00237.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00237.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P09_handover.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0852.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_2 (원본 그림 images/factory/sia/P09_handover.png)"
 },
 {
 "id": "L0853",
@@ -12792,7 +12792,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00581.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e32_d5.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e32_d5.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0854",
@@ -12806,8 +12806,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00358.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00358.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P08_carry_box.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0854.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_1 (원본 그림 images/factory/doctor/P08_carry_box.png)"
 },
 {
 "id": "L0855",
@@ -12822,7 +12822,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00556.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e32_d3.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e32_d3.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0856",
@@ -12837,7 +12837,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00558.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e32_d1.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e32_d1.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0857",
@@ -12851,8 +12851,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00995.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00995.webp",
 "alt": "모아 픽셀 그림(motion)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/motions/moa/M16_f07.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0857.txt",
+"prompt_source": "fruitfly-lab-expressions specs/motions/motions.json · moa_fight_m16 (원본 그림 images/motions/moa/M16_f07.webp)"
 },
 {
 "id": "L0858",
@@ -12866,8 +12866,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00240.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00240.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P06_estop.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0858.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_1 (원본 그림 images/factory/sia/P06_estop.png)"
 },
 {
 "id": "L0859",
@@ -12881,8 +12881,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00251.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00251.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/U02_cleanroom.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0859.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_wear (원본 그림 images/factory/moa/U02_cleanroom.png)"
 },
 {
 "id": "L0860",
@@ -12896,8 +12896,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00312.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00312.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P06_estop.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0860.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_1 (원본 그림 images/factory/haru/P06_estop.png)"
 },
 {
 "id": "L0861",
@@ -12911,8 +12911,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00243.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00243.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P03_caliper.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0861.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_1 (원본 그림 images/factory/sia/P03_caliper.png)"
 },
 {
 "id": "L0862",
@@ -12927,7 +12927,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00550.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/face_E04.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/face_E04.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0863",
@@ -12941,8 +12941,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00998.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00998.webp",
 "alt": "모아 픽셀 그림(motion)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/motions/moa/M16_f04.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0863.txt",
+"prompt_source": "fruitfly-lab-expressions specs/motions/motions.json · moa_fight_m16 (원본 그림 images/motions/moa/M16_f04.webp)"
 },
 {
 "id": "L0864",
@@ -12957,7 +12957,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_01074.webp",
 "alt": "X3 픽셀 그림(sheet)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/spare_x3_faces.png (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/_sheets/spare_x3_faces.png — 프롬프트를 찾지 못함"
 },
 {
 "id": "L0865",
@@ -12971,8 +12971,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00259.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00259.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P11_teach_pendant.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0865.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_2 (원본 그림 images/factory/moa/P11_teach_pendant.png)"
 },
 {
 "id": "L0866",
@@ -12986,8 +12986,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00296.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00296.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/U05_inspection.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0866.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_wear (원본 그림 images/factory/haru/U05_inspection.png)"
 },
 {
 "id": "L0867",
@@ -13002,7 +13002,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00599.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/pose_idle.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/pose_idle.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0868",
@@ -13016,8 +13016,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00225.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00225.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/U04_maintenance.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0868.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_wear (원본 그림 images/factory/sia/U04_maintenance.png)"
 },
 {
 "id": "L0869",
@@ -13031,8 +13031,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00316.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00316.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P02_point_call.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0869.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_1 (원본 그림 images/factory/haru/P02_point_call.png)"
 },
 {
 "id": "L0870",
@@ -13046,8 +13046,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00269.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00269.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P01_tbm.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0870.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_1 (원본 그림 images/factory/moa/P01_tbm.png)"
 },
 {
 "id": "L0871",
@@ -13061,8 +13061,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00264.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00264.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P06_estop.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0871.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_1 (원본 그림 images/factory/moa/P06_estop.png)"
 },
 {
 "id": "L0872",
@@ -13076,8 +13076,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00299.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00299.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/U02_cleanroom.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0872.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_wear (원본 그림 images/factory/haru/U02_cleanroom.png)"
 },
 {
 "id": "L0873",
@@ -13091,8 +13091,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00303.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00303.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P15_approve.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0873.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_2 (원본 그림 images/factory/haru/P15_approve.png)"
 },
 {
 "id": "L0874",
@@ -13107,7 +13107,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00590.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e08_d4.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e08_d4.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0875",
@@ -13122,7 +13122,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00567.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e08_d0.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e08_d0.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0876",
@@ -13137,7 +13137,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00586.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e32_d0.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e32_d0.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0877",
@@ -13151,23 +13151,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00376.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00376.webp",
 "alt": "하루 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/haru_factory_pose_2.png (프롬프트는 그 저장소에 있음)"
-},
-{
-"id": "L0878",
-"image": "images/sia/L0878.webp",
-"characters": "시아",
-"style": "픽셀(16비트)",
-"use": "턴어라운드·설정 시트",
-"width": 256,
-"height": 145,
-"source_repo": "character_x_ai",
-"source_path": "data/ahnboat_dataset/img/a_00366.webp",
-"source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00366.webp",
-"alt": "시아 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/sia_factory_wear.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0877.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_2 (원본 그림 images/_sheets/factory/haru_factory_pose_2.png)"
 },
 {
 "id": "L0879",
@@ -13181,8 +13166,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00357.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00357.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P09_handover.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0879.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_2 (원본 그림 images/factory/doctor/P09_handover.png)"
 },
 {
 "id": "L0880",
@@ -13196,8 +13181,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00359.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00359.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P07_wrench.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0880.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_1 (원본 그림 images/factory/doctor/P07_wrench.png)"
 },
 {
 "id": "L0881",
@@ -13212,7 +13197,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00531.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e32_d1.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e32_d1.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0882",
@@ -13227,7 +13212,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00533.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e08_d7.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e08_d7.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0883",
@@ -13241,8 +13226,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00350.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00350.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P16_hand_hygiene.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0883.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_2 (원본 그림 images/factory/doctor/P16_hand_hygiene.png)"
 },
 {
 "id": "L0884",
@@ -13257,7 +13242,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00530.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e32_d2.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e32_d2.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0885",
@@ -13272,7 +13257,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00569.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/pose_walk.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/pose_walk.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0886",
@@ -13287,7 +13272,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00537.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e08_d3.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e08_d3.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0887",
@@ -13302,7 +13287,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00597.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/pose_think.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/pose_think.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0888",
@@ -13317,7 +13302,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00552.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e32_d7.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e32_d7.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0889",
@@ -13331,8 +13316,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00228.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00228.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/U01_shopfloor.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0889.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_wear (원본 그림 images/factory/sia/U01_shopfloor.png)"
 },
 {
 "id": "L0890",
@@ -13346,8 +13331,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00346.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00346.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/U03_heat.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0890.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_wear (원본 그림 images/factory/doctor/U03_heat.png)"
 },
 {
 "id": "L0891",
@@ -13361,8 +13346,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00294.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00294.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/U07_foodhygiene.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0891.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_wear (원본 그림 images/factory/haru/U07_foodhygiene.png)"
 },
 {
 "id": "L0892",
@@ -13376,8 +13361,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00360.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00360.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P06_estop.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0892.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_1 (원본 그림 images/factory/doctor/P06_estop.png)"
 },
 {
 "id": "L0893",
@@ -13392,7 +13377,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00605.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/face_E01.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/face_E01.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0894",
@@ -13407,7 +13392,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00543.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/pose_think.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/pose_think.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0895",
@@ -13421,8 +13406,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00263.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00263.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P07_wrench.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0895.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_1 (원본 그림 images/factory/moa/P07_wrench.png)"
 },
 {
 "id": "L0896",
@@ -13436,8 +13421,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00371.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00371.webp",
 "alt": "모아 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/moa_factory_pose_1.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0896.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_1 (원본 그림 images/_sheets/factory/moa_factory_pose_1.png)"
 },
 {
 "id": "L0897",
@@ -13452,7 +13437,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_01075.webp",
 "alt": "X2 픽셀 그림(sheet)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/spare_x2_faces.png (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/_sheets/spare_x2_faces.png — 프롬프트를 찾지 못함"
 },
 {
 "id": "L0898",
@@ -13466,8 +13451,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00994.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00994.webp",
 "alt": "모아 픽셀 그림(motion)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/motions/moa/M16_f08.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0898.txt",
+"prompt_source": "fruitfly-lab-expressions specs/motions/motions.json · moa_fight_m16 (원본 그림 images/motions/moa/M16_f08.webp)"
 },
 {
 "id": "L0899",
@@ -13482,7 +13467,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00536.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e08_d4.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e08_d4.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0900",
@@ -13496,8 +13481,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00997.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00997.webp",
 "alt": "모아 픽셀 그림(motion)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/motions/moa/M16_f05.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0900.txt",
+"prompt_source": "fruitfly-lab-expressions specs/motions/motions.json · moa_fight_m16 (원본 그림 images/motions/moa/M16_f05.webp)"
 },
 {
 "id": "L0901",
@@ -13511,8 +13496,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00247.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00247.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/U06_supervisor.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0901.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_wear (원본 그림 images/factory/moa/U06_supervisor.png)"
 },
 {
 "id": "L0902",
@@ -13526,8 +13511,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00242.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00242.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P04_magnifier.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0902.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_1 (원본 그림 images/factory/sia/P04_magnifier.png)"
 },
 {
 "id": "L0903",
@@ -13542,7 +13527,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00528.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e32_d4.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e32_d4.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0904",
@@ -13556,8 +13541,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00367.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00367.webp",
 "alt": "시아 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/sia_factory_pose_2.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0904.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_2 (원본 그림 images/_sheets/factory/sia_factory_pose_2.png)"
 },
 {
 "id": "L0905",
@@ -13572,7 +13557,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00582.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e32_d4.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e32_d4.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0906",
@@ -13587,7 +13572,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00564.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e08_d3.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e08_d3.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0907",
@@ -13601,8 +13586,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00254.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00254.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P16_hand_hygiene.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0907.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_2 (원본 그림 images/factory/moa/P16_hand_hygiene.png)"
 },
 {
 "id": "L0908",
@@ -13617,7 +13602,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00579.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e32_d7.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e32_d7.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0909",
@@ -13632,7 +13617,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00768.webp",
 "alt": "X2 픽셀 그림(sheet)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/_sheets/x2_3d_sheet.png (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/_sheets/x2_3d_sheet.png — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0910",
@@ -13646,8 +13631,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00313.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00313.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P05_mes_tablet.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0910.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_1 (원본 그림 images/factory/haru/P05_mes_tablet.png)"
 },
 {
 "id": "L0911",
@@ -13662,7 +13647,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00574.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/pose_explain.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/pose_explain.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0912",
@@ -13677,7 +13662,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00585.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e32_d1.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e32_d1.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0913",
@@ -13691,8 +13676,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00295.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00295.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/U06_supervisor.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0913.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_wear (원본 그림 images/factory/haru/U06_supervisor.png)"
 },
 {
 "id": "L0914",
@@ -13707,7 +13692,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00557.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e32_d2.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e32_d2.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0915",
@@ -13722,7 +13707,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00560.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e08_d7.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e08_d7.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0916",
@@ -13736,8 +13721,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00309.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00309.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P09_handover.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0916.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_2 (원본 그림 images/factory/haru/P09_handover.png)"
 },
 {
 "id": "L0917",
@@ -13751,8 +13736,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00223.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00223.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/U06_supervisor.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0917.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_wear (원본 그림 images/factory/sia/U06_supervisor.png)"
 },
 {
 "id": "L0918",
@@ -13767,7 +13752,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00525.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e32_d7.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e32_d7.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0919",
@@ -13781,8 +13766,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00300.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00300.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/U01_shopfloor.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0919.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_wear (원본 그림 images/factory/haru/U01_shopfloor.png)"
 },
 {
 "id": "L0920",
@@ -13796,8 +13781,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00377.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00377.webp",
 "alt": "하루 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/haru_factory_pose_1.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0920.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_1 (원본 그림 images/_sheets/factory/haru_factory_pose_1.png)"
 },
 {
 "id": "L0921",
@@ -13812,7 +13797,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00559.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e32_d0.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e32_d0.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0922",
@@ -13827,7 +13812,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00538.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e08_d2.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e08_d2.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0923",
@@ -13842,7 +13827,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00549.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/face_E13.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/face_E13.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0924",
@@ -13857,7 +13842,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00603.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/face_E13.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/face_E13.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0925",
@@ -13871,8 +13856,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00351.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00351.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P15_approve.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0925.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_2 (원본 그림 images/factory/doctor/P15_approve.png)"
 },
 {
 "id": "L0926",
@@ -13886,8 +13871,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00317.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00317.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P01_tbm.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0926.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_1 (원본 그림 images/factory/haru/P01_tbm.png)"
 },
 {
 "id": "L0927",
@@ -13901,8 +13886,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00222.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00222.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/U07_foodhygiene.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0927.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_wear (원본 그림 images/factory/sia/U07_foodhygiene.png)"
 },
 {
 "id": "L0928",
@@ -13917,7 +13902,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00596.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/pose_walk.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/pose_walk.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0929",
@@ -13931,8 +13916,8 @@
 "source_path": "data/ahnboat_dataset/img/a_01001.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_01001.webp",
 "alt": "모아 픽셀 그림(motion)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/motions/moa/M16_f01.webp (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0929.txt",
+"prompt_source": "fruitfly-lab-expressions specs/motions/motions.json · moa_fight_m16 (원본 그림 images/motions/moa/M16_f01.webp)"
 },
 {
 "id": "L0930",
@@ -13946,8 +13931,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00363.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00363.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P03_caliper.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0930.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_1 (원본 그림 images/factory/doctor/P03_caliper.png)"
 },
 {
 "id": "L0931",
@@ -13961,8 +13946,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00308.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00308.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P10_spc_chart.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0931.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_2 (원본 그림 images/factory/haru/P10_spc_chart.png)"
 },
 {
 "id": "L0932",
@@ -13977,7 +13962,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00541.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/pose_wave.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/pose_wave.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0933",
@@ -13991,8 +13976,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00239.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00239.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P07_wrench.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0933.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_1 (원본 그림 images/factory/sia/P07_wrench.png)"
 },
 {
 "id": "L0934",
@@ -14006,8 +13991,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00232.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00232.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P14_reject_tag.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0934.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_2 (원본 그림 images/factory/sia/P14_reject_tag.png)"
 },
 {
 "id": "L0935",
@@ -14022,7 +14007,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00587.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e08_d7.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e08_d7.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0936",
@@ -14037,7 +14022,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00529.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e32_d3.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e32_d3.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0937",
@@ -14052,7 +14037,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00594.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e08_d0.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e08_d0.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0938",
@@ -14066,8 +14051,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00356.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00356.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P10_spc_chart.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0938.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_2 (원본 그림 images/factory/doctor/P10_spc_chart.png)"
 },
 {
 "id": "L0939",
@@ -14082,7 +14067,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00542.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/pose_walk.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/pose_walk.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0940",
@@ -14096,8 +14081,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00267.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00267.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P03_caliper.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0940.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_1 (원본 그림 images/factory/moa/P03_caliper.png)"
 },
 {
 "id": "L0941",
@@ -14112,7 +14097,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00589.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e08_d5.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e08_d5.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0942",
@@ -14127,7 +14112,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00583.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e32_d3.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e32_d3.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0943",
@@ -14141,8 +14126,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00344.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00344.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/U05_inspection.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0943.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_wear (원본 그림 images/factory/doctor/U05_inspection.png)"
 },
 {
 "id": "L0944",
@@ -14157,7 +14142,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00527.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e32_d5.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e32_d5.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0945",
@@ -14171,8 +14156,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00315.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00315.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/P03_caliper.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0945.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_pose_1 (원본 그림 images/factory/haru/P03_caliper.png)"
 },
 {
 "id": "L0946",
@@ -14186,8 +14171,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00233.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00233.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P13_ir_thermometer.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0946.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_2 (원본 그림 images/factory/sia/P13_ir_thermometer.png)"
 },
 {
 "id": "L0947",
@@ -14202,7 +14187,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00555.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e32_d4.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e32_d4.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0948",
@@ -14216,8 +14201,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00368.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00368.webp",
 "alt": "시아 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/sia_factory_pose_1.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0948.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_1 (원본 그림 images/_sheets/factory/sia_factory_pose_1.png)"
 },
 {
 "id": "L0949",
@@ -14231,8 +14216,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00355.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00355.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P11_teach_pendant.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0949.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_2 (원본 그림 images/factory/doctor/P11_teach_pendant.png)"
 },
 {
 "id": "L0950",
@@ -14247,7 +14232,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00535.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e08_d5.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e08_d5.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0951",
@@ -14262,7 +14247,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00548.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/pose_cheer.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/pose_cheer.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0952",
@@ -14276,8 +14261,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00352.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00352.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P14_reject_tag.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0952.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_2 (원본 그림 images/factory/doctor/P14_reject_tag.png)"
 },
 {
 "id": "L0953",
@@ -14291,8 +14276,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00260.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00260.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P10_spc_chart.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0953.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_2 (원본 그림 images/factory/moa/P10_spc_chart.png)"
 },
 {
 "id": "L0954",
@@ -14307,7 +14292,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00526.webp",
 "alt": "X3 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/turn_e32_d6.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/turn_e32_d6.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0955",
@@ -14322,37 +14307,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00544.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/pose_referee.webp (프롬프트는 그 저장소에 있음)"
-},
-{
-"id": "L0956",
-"image": "images/moa/L0956.webp",
-"characters": "모아",
-"style": "픽셀(16비트)",
-"use": "턴어라운드·설정 시트",
-"width": 256,
-"height": 145,
-"source_repo": "character_x_ai",
-"source_path": "data/ahnboat_dataset/img/a_00369.webp",
-"source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00369.webp",
-"alt": "모아 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/moa_factory_wear.png (프롬프트는 그 저장소에 있음)"
-},
-{
-"id": "L0957",
-"image": "images/haru/L0957.webp",
-"characters": "하루",
-"style": "픽셀(16비트)",
-"use": "턴어라운드·설정 시트",
-"width": 256,
-"height": 145,
-"source_repo": "character_x_ai",
-"source_path": "data/ahnboat_dataset/img/a_00375.webp",
-"source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00375.webp",
-"alt": "하루 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/haru_factory_wear.png (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/pose_referee.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0958",
@@ -14366,8 +14321,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00364.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00364.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P02_point_call.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0958.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_1 (원본 그림 images/factory/doctor/P02_point_call.png)"
 },
 {
 "id": "L0959",
@@ -14381,8 +14336,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00297.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00297.webp",
 "alt": "하루 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/haru/U04_maintenance.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0959.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · haru_factory_wear (원본 그림 images/factory/haru/U04_maintenance.png)"
 },
 {
 "id": "L0960",
@@ -14396,8 +14351,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00343.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00343.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/U06_supervisor.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0960.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_wear (원본 그림 images/factory/doctor/U06_supervisor.png)"
 },
 {
 "id": "L0961",
@@ -14411,8 +14366,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00268.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00268.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P02_point_call.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0961.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_1 (원본 그림 images/factory/moa/P02_point_call.png)"
 },
 {
 "id": "L0962",
@@ -14426,8 +14381,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00361.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00361.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P05_mes_tablet.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0962.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_1 (원본 그림 images/factory/doctor/P05_mes_tablet.png)"
 },
 {
 "id": "L0963",
@@ -14441,8 +14396,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00348.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00348.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/U01_shopfloor.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0963.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_wear (원본 그림 images/factory/doctor/U01_shopfloor.png)"
 },
 {
 "id": "L0964",
@@ -14457,7 +14412,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00546.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/pose_hold.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/pose_hold.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0965",
@@ -14472,7 +14427,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00580.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e32_d6.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e32_d6.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0966",
@@ -14486,8 +14441,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00255.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00255.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P15_approve.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0966.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_2 (원본 그림 images/factory/moa/P15_approve.png)"
 },
 {
 "id": "L0967",
@@ -14502,7 +14457,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00595.webp",
 "alt": "X1 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/pose_wave.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/pose_wave.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0968",
@@ -14516,8 +14471,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00262.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00262.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P08_carry_box.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0968.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_1 (원본 그림 images/factory/moa/P08_carry_box.png)"
 },
 {
 "id": "L0969",
@@ -14531,8 +14486,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00245.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00245.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P01_tbm.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0969.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_1 (원본 그림 images/factory/sia/P01_tbm.png)"
 },
 {
 "id": "L0970",
@@ -14546,8 +14501,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00365.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00365.webp",
 "alt": "박사 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/doctor/P01_tbm.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0970.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_1 (원본 그림 images/factory/doctor/P01_tbm.png)"
 },
 {
 "id": "L0971",
@@ -14562,7 +14517,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00561.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e08_d6.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e08_d6.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0972",
@@ -14576,8 +14531,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00238.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00238.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/P08_carry_box.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0972.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_pose_1 (원본 그림 images/factory/sia/P08_carry_box.png)"
 },
 {
 "id": "L0973",
@@ -14592,7 +14547,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00547.webp",
 "alt": "X3 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x3/pose_explain.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x3/pose_explain.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0974",
@@ -14607,7 +14562,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00592.webp",
 "alt": "X1 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x1/turn_e08_d2.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x1/turn_e08_d2.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0975",
@@ -14622,7 +14577,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00570.webp",
 "alt": "X2 픽셀 그림(expression)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/pose_think.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/pose_think.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0976",
@@ -14636,8 +14591,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00265.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00265.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P05_mes_tablet.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0976.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_1 (원본 그림 images/factory/moa/P05_mes_tablet.png)"
 },
 {
 "id": "L0977",
@@ -14652,22 +14607,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00566.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e08_d1.webp (프롬프트는 그 저장소에 있음)"
-},
-{
-"id": "L0978",
-"image": "images/doctor/L0978.webp",
-"characters": "박사",
-"style": "픽셀(16비트)",
-"use": "턴어라운드·설정 시트",
-"width": 256,
-"height": 145,
-"source_repo": "character_x_ai",
-"source_path": "data/ahnboat_dataset/img/a_00381.webp",
-"source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00381.webp",
-"alt": "박사 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/doctor_factory_wear.png (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e08_d1.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0979",
@@ -14681,8 +14621,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00258.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00258.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P12_air_shower.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0979.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_2 (원본 그림 images/factory/moa/P12_air_shower.png)"
 },
 {
 "id": "L0980",
@@ -14696,8 +14636,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00383.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00383.webp",
 "alt": "박사 픽셀 그림(sheet)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/_sheets/factory/doctor_factory_pose_1.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0980.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · doctor_factory_pose_1 (원본 그림 images/_sheets/factory/doctor_factory_pose_1.png)"
 },
 {
 "id": "L0981",
@@ -14711,8 +14651,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00226.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00226.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/U03_heat.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0981.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_wear (원본 그림 images/factory/sia/U03_heat.png)"
 },
 {
 "id": "L0982",
@@ -14726,8 +14666,8 @@
 "source_path": "data/ahnboat_dataset/img/a_00266.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00266.webp",
 "alt": "모아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/moa/P04_magnifier.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0982.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · moa_factory_pose_1 (원본 그림 images/factory/moa/P04_magnifier.png)"
 },
 {
 "id": "L0983",
@@ -14742,7 +14682,7 @@
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00562.webp",
 "alt": "X2 픽셀 그림(motion)",
 "prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/3d/x2/turn_e08_d5.webp (프롬프트는 그 저장소에 있음)"
+"prompt_source": "원본 그림 fruitfly-lab-expressions/images/3d/x2/turn_e08_d5.webp — 3D 모델 렌더라 프롬프트 없음"
 },
 {
 "id": "L0984",
@@ -14756,7 +14696,7 @@
 "source_path": "data/ahnboat_dataset/img/a_00224.webp",
 "source_url": "https://adminmrobo.github.io/character_x_ai/data/ahnboat_dataset/img/a_00224.webp",
 "alt": "시아 픽셀 그림(etc)",
-"prompt": "",
-"prompt_source": "원본: fruitfly-lab-expressions/images/factory/sia/U05_inspection.png (프롬프트는 그 저장소에 있음)"
+"prompt": "prompts/L0984.txt",
+"prompt_source": "fruitfly-lab-expressions specs/factory/factory.json · sia_factory_wear (원본 그림 images/factory/sia/U05_inspection.png)"
 }
 ]
