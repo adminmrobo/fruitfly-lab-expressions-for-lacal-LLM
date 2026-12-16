@@ -1,10 +1,10 @@
-그림 설명: 참고 R081의 구도·포즈·화풍 — 유리문 앞 검은 천을 덮은 단상에 걸터앉은 긴 흑발 여성의 전신 사진풍 그림
+그림 설명: 참고 R293의 구도·포즈·화풍 — 바람에 머리칼이 날리는 가운데 귀 옆 머리를 넘기며 걷는 긴 흑발 여성 1인
 
-Illustration, vertical 3:4.
-Use the attached reference image 'R081.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 반실사(AI 실사풍), 매끈한 피부 표현, 높은 채도의 자연색, 얕은 그림자
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R293.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 깔끔한 셀풍 애니 일러스트, 가는 선, 흰색·회색·검정 위주의 저채도에 붉은색 포인트
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 1인 중앙 배치, 세로형 화면, 다리가 화면 아래쪽까지 길게 이어짐 / 약간 아래에서 올려다봄, 전신 / 단상 끝에 걸터앉아 한 손은 무릎 위, 다른 손은 옆 단상을 짚음. 다리는 앞으로 길게 뻗고 무릎을 살짝 모음 / 정면을 응시하는 차분하고 도도한 무표정 / 열린 나무 틀 유리문 너머의 실내(액자 걸린 벽, 테이블과 의자), 유리에 비친 바깥 풍경 / 왼쪽 앞에서 드는 밝은 자연광, 바닥에 뚜렷한 그림자, 화사하고 맑은 낮 분위기 / 소품: 나무 틀 유리문, 검은 천을 덮은 단상, 흰 장미 화분, 관엽식물, 목걸이, 귀걸이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 단독 인물, 세로로 긴 화면에 허벅지 위까지 꽉 채운 중앙 배치 / 약간 아래에서 올려다봄, 허벅지 위 상반신 중심의 근거리 / 걸어가며 한 손으로 귀 옆 머리를 넘기고, 어깨에 가방을 메고 다른 손에 가방을 듦 / 입술을 살짝 벌린 무심하고 차분한 표정, 시선은 옆 위쪽 / 흐릿하게 날아간 밝은 거리, 전신주와 표지판 기둥 / 밝고 흐린 날의 부드러운 확산광, 하이키에 그림자가 옅음 / 소품: 숄더백, 손에 든 가방, 곱창 머리끈, 리본 타이, 니트 스웨터 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

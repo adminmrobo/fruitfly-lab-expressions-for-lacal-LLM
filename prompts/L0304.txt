@@ -1,10 +1,10 @@
-그림 설명: 참고 R380의 구도·포즈·화풍 — 햇살 드는 서양식 방 창가에서 메이드복 차림의 금발 여성이 치맛자락을 잡고 수줍게 서 있는 그림
+그림 설명: 참고 R247의 구도·포즈·화풍 — 벚꽃 아래 베레모를 쓴 갈색 긴 머리 여성이 가방끈을 잡고 고개를 기울여 웃는 상반신 그림
 
 Illustration, tall vertical 9:16.
-Use the attached reference image 'R380.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 셀 기반 애니풍에 부드러운 그라데이션, 고운 선, 따뜻한 금색과 흑백 대비가 강한 반짝이는 채색
+Use the attached reference image 'R247.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 셀 애니메이션 풍, 깔끔한 선, 머리카락에 강한 광택 하이라이트, 니트 짜임 묘사가 섬세함, 따뜻한 갈색·크림색과 분홍 포인트
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 1인 단독, 세로로 긴 화면, 인물이 오른쪽 창가 쪽에 비스듬히 기대어 화면을 대각선으로 채움 / 위에서 내려다봄, 전신에 가까운 무릎 위까지 / 창가 커튼에 몸을 기대고 고개를 살짝 숙인 채 양손으로 치맛자락을 가볍게 잡음 / 얼굴을 붉히고 시선을 피하는 수줍고 쑥스러운 표정 / 나무 패널 벽, 붉은 꽃무늬 카펫, 금색 커튼이 걸린 큰 창이 있는 고풍스러운 실내 / 오른쪽 창에서 들어오는 강한 햇빛, 바닥에 창틀 그림자, 따뜻하고 아늑한 오후 분위기 / 소품: 메이드 머리띠, 흰 앞치마, 검은 리본 타이, 파란 머리 리본, 흰 니삭스 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 1인, 세로로 긴 화면, 인물이 화면을 거의 채우고 몸이 비스듬히 기울어진 대각선 배치 / 약간 위에서, 상반신 클로즈업 / 몸을 비스듬히 틀고 고개를 기울임, 한 손은 어깨의 가방끈을 잡고 다른 손은 화면 앞쪽으로 내밂 / 밝게 이를 보이며 웃음, 볼에 홍조, 정면 응시 / 흰 배경에 벚꽃 가지와 흩날리는 꽃잎 / 밝고 부드러운 정면광, 하이키의 화사한 봄 분위기 / 소품: 베레모(체크 띠와 벚꽃 장식), 체리 귀걸이, 케이블 니트 스웨터, 숄더백 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

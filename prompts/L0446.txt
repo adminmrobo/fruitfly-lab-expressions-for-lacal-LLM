@@ -1,11 +1,8 @@
-그림 설명: 참고 R016의 구도·포즈·화풍 — 긴 주황 머리의 흰 고양이 마스코트가 눈을 감고 두 손 모아 돈을 비는 장면
-
-Illustration, square 1:1.
-Use the attached reference image 'R016.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 셀 채색 만화풍, 굵은 검은 외곽선, 단순하고 선명한 원색, 머리카락에 결선 묘사, 반짝이 효과
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 정사각 화면 중앙에 1인물 단독 배치, 머리카락이 오른쪽 위로 크게 휘날림, 주위에 지폐가 흩날림, 하단 중앙에 자막 / 눈높이, 전신(2~3등신 치비 비율) / 정면으로 서서 가슴 앞에 두 손을 깍지 끼고 기도하는 자세, 고개를 살짝 숙임 / 눈을 감은 간절하고 경건한 표정, 코믹한 느낌 / 노랑·하늘·연보라 파스텔이 섞인 흐린 배경, 앞뒤로 지폐가 날아다님 / 정면에서 오는 부드럽고 밝은 빛, 파스텔 무지개 배경과 반짝임으로 몽환적·축복받는 분위기 / 소품: 흩날리는 5만 원권 지폐(고양이 얼굴 그림), 반짝이 효과 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
+Illustration, vertical 3:4.
+The last attached image is only a loose guide for layout, camera angle and pose. Draw a new original picture with our characters; do not copy its faces, costumes or writing.
+Art style (Korean description): 애니메이션 셀화, 굵은 검은 외곽선, 인물 둘레 흰 테두리, 채도 높은 분홍·보라·노랑
+Keep each lab character's look from the attached character sheets (face, hair, colors, accessories).
+Scene: 1인 중앙~오른쪽 배치, 왼쪽에 세로 큰 글씨, 세로형 화면 / 눈높이에서 약간 위, 허벅지 위까지 보이는 반신~무릎 위 거리 / 양손 주먹을 가슴 높이로 들고 몸을 움츠린 채 굳은 자세, 떨림 효과선 / 눈물 맺힌 큰 눈, 이를 악문 공포·당황, 얼굴 위쪽 그늘과 홍조 / 노란 금빛 질감의 추상 배경 / 정면의 고른 밝은 빛, 배경은 따뜻한 노란 빛 번짐, 얼굴에 공포 연출용 그림자 / 소품: 꽃무늬 분홍 기모노, 보라 허리띠와 붉은 끈 매듭, 리본 머리끈, 몸에 감긴 흰 뱀 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters: Moa (adult intern in her twenties, long ash-beige wavy hair, exactly one white frilled headband and one white ribbon over her left ear (on the viewer's right), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors); the Fruit Fly researcher (tiny cartoon fruit fly, large red compound eyes, retro dark blue helmet with a yellow-white stripe, colorful dangling cables, tiny white lab coat, translucent wings).
 Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+A friendly, wholesome scene. No text, letters or logos in the image.

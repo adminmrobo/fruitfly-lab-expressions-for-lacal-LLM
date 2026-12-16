@@ -1,11 +1,12 @@
-그림 설명: 참고 R466의 구도·포즈·화풍 — 한 인물을 여러 작품 화풍으로 다시 그린 3×4 비교 표
+그림 설명: 참고 R106의 구도·포즈·화풍 — 파란 머리에 안경을 쓴 남성 캐릭터를 애니풍으로 재해석한 여러 컷 캐릭터 시트
 
-Illustration, tall vertical 9:16.
-Use the attached reference image 'R466.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 여러 화풍 비교(만화·3D·카툰 등)
+Illustration, vertical 3:4.
+Use the attached reference image 'R106.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니풍 셀 채색, 깔끔한 선, 채도 높은 노란 피부와 파란 머리, 보라·빨강 체크 의상, 원작 카툰 캐릭터를 섞음
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 눈높이, 상반신 열두 컷 / 같은 자세 반복 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 세로형 화면에 같은 인물 4컷(좌상 얼굴, 좌하 상반신, 우측 뒤돌아본 전신, 우하 작은 얼굴)과 중앙의 작은 원작풍 캐릭터, 가운데 이름 텍스트 / 대부분 눈높이, 얼굴 클로즈업·상반신·전신(살짝 위에서) 혼합 / 고개를 기울인 옆얼굴, 입에 막대를 문 정면 상반신, 백팩을 메고 뒤돌아 어깨너머로 보는 서 있는 자세, 작은 캐릭터는 손을 들고 놀라는 몸짓 / 반쯤 감은 눈의 나른하고 시니컬한 표정, 능글맞은 미소, 졸린 무심함 / 단색 밝은 회백색 배경 / 방향성이 약한 평면적이고 밝은 조명, 부드러운 그림자 / 소품: 둥근 안경, 입에 문 막대(사탕 막대로 대체 권장), 검은 백팩, 넥타이와 셔츠, 체크무늬 스웨터, 체크 반바지 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
-  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+  - AbaBot (boxy beige retro CRT-monitor robot, dark green screen face with mint pixel eyes, short antenna topped with a red-brown abacus bead, gray segmented arms, small tank treads)
 Keep the reference's own art style as described above.
 Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.

@@ -1,10 +1,10 @@
-그림 설명: 참고 R466의 구도·포즈·화풍 — 한 인물을 여러 작품 화풍으로 다시 그린 3×4 비교 표
+그림 설명: 참고 R336의 구도·포즈·화풍 — 헤드폰을 쓴 갈색 단발 여성이 회색 벽에 기대 머리카락을 만지는 모습
 
 Illustration, tall vertical 9:16.
-Use the attached reference image 'R466.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 여러 화풍 비교(만화·3D·카툰 등)
+Use the attached reference image 'R336.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션풍 반실사, 매끈한 채색과 광택 하이라이트, 가는 선, 차가운 회색과 청색 위주
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 눈높이, 상반신 열두 컷 / 같은 자세 반복 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 1인 중앙 배치, 세로로 긴 화면, 머리부터 허벅지까지 꽉 채움 / 약간 아래에서, 머리~허벅지 컷 / 벽에 등을 기대고 몸을 살짝 비튼 자세, 오른손은 귀 옆 머리카락을 만지고 왼손은 허벅지 옆에 내림 / 입을 살짝 다문 멍한 표정, 시선은 위쪽 옆으로 / 민무늬 회색 벽 / 오른쪽 위에서 오는 강한 빛, 벽에 또렷한 그림자, 차분하고 서늘한 분위기 / 소품: 헤드폰, 라글란 티셔츠(리본 무늬), 데님 반바지 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

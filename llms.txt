@@ -1,6 +1,6 @@
 # 연구소 식구 이미지 라이브러리 (로컬 LLM·영상 제작용)
 
-> 연구소 식구(하루·시아·모아·작화선생·박사·X1~X3)의 그림 가운데 연구소 착장이 아닌 것만 모은 참고 그림 980장. 분류 순서는 인물 → 쓰임 → 화풍. 새 그림은 없고, 없는 조건은 채우지 않는다.
+> 연구소 식구(하루·시아·모아·작화선생·박사·X1~X3)의 그림 가운데 연구소 착장이 아닌 것만 모은 참고 그림 980장. 분류 순서는 인물 → 쓰임 → 화풍, 해시태그(#동작 #착장 #소품 #분위기)로 더 좁힌다. 새 그림은 없고, 없는 조건은 채우지 않는다.
 
 - [AGENTS.md](https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM/blob/main/AGENTS.md): 규칙, 분류 코드, 고르기 스크립트 사용법
 - [taxonomy.json](https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/taxonomy.json): 분류 체계와 갈래별 장수

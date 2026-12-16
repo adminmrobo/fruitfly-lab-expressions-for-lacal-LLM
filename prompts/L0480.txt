@@ -1,12 +1,8 @@
-그림 설명: 참고 R102의 구도·포즈·화풍 — 흰 머리 애니메이션 여성 캐릭터 9명의 얼굴을 3x3 격자로 모은 비교 이미지
-
-Illustration, square 1:1.
-Use the attached reference image 'R102.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 애니메이션 셀화. 선이 깔끔하고 큰 눈에 하이라이트가 많음. 흰 머리에 푸른·보랏빛 그림자, 파스텔 톤
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 정사각형 화면을 9컷으로 나눈 격자. 컷마다 한 명이 중앙에 있고, 왼쪽 위에 번호 숫자가 있음 / 대부분 눈높이. 얼굴부터 가슴까지 담은 근접 상반신 / 정면이나 살짝 돌린 얼굴. 손끝을 맞대고 깍지 낀 자세(3), 턱을 괴는 자세(7), 고개를 기울인 자세(5) / 대체로 잔잔한 미소. 놀라 입을 벌린 얼굴(4), 무표정(9), 장난스러운 미소(6·7) / 컷마다 다름. 실내 나무벽, 창문, 단색 하늘, 흐린 실내 / 주로 정면의 부드러운 확산광. 창가 역광(3·7), 밝은 하늘 배경(5) / 소품: 리본, 머리핀, 꽃 머리장식, 넥타이, 귀걸이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
-  - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Illustration, tall vertical 9:16.
+The last attached image is only a loose guide for layout, camera angle and pose. Draw a new original picture with our characters; do not copy its faces, costumes or writing.
+Art style (Korean description): 깔끔한 선의 애니 셀 채색, 부드러운 파스텔 분홍 위주, 배경은 크레용 느낌 낙서
+Keep each lab character's look from the attached character sheets (face, hair, colors, accessories).
+Scene: 1인 중앙 배치, 세로로 긴 비율, 인물 주변에 손글씨와 낙서 장식 / 약간 위에서 내려다봄, 허벅지 위까지 담은 거리 / 몸을 비스듬히 틀고 한 손은 목 옆에, 다른 손은 앞치마 끝을 잡은 채 고개를 살짝 기울임 / 볼을 붉히고 입을 다문 수줍은 표정, 시선은 정면 / 흰 바탕에 하트·반짝이·빈 여백 낙서, 아래쪽은 분홍 체크무늬와 레이스 / 고르게 밝은 정면광, 화사하고 따뜻한 분위기 / 소품: 분홍 앞치마, 곱창 머리끈(머리·손목), 깃발 꽂힌 함박스테이크 접시, 리본 묶은 숟가락과 포크 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters: Sia (adult intern in her twenties, long straight jet-black hair, no hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors).
 Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+A friendly, wholesome scene. No text, letters or logos in the image.

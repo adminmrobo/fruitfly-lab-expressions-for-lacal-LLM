@@ -77,6 +77,21 @@ main{max-width:1360px;margin:0 auto;padding:8px 32px 80px}
 .sub select,.sub input{font:inherit;font-size:13px;padding:6px 12px;border:1px solid var(--line);background:var(--panel);border-radius:999px;color:var(--fg);max-width:100%}
 .sub .cnt{font-family:var(--mono);font-size:12px;color:var(--mute)}
 .miss{font-size:13px;color:var(--mute);margin:6px 0 0}
+.tagbox{margin:14px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.tagrow{display:grid;grid-template-columns:64px 1fr;gap:8px;align-items:start;padding:6px 0;border-top:1px dashed var(--line)}
+.tagrow:first-of-type{border-top:0}
+.tagrow .ax{font-family:var(--mono);font-size:11px;color:var(--mute);letter-spacing:.04em;padding-top:5px}
+.tagrow .ax small{display:block;font-size:10px;opacity:.8}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tag{border:1px solid var(--line);background:#faf9f6;font:inherit;font-size:12.5px;padding:3px 9px;border-radius:999px;cursor:pointer;color:var(--fg)}
+.tag i{font-style:normal;font-family:var(--mono);font-size:10.5px;color:var(--mute);margin-left:3px}
+.tag.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.tag.on i{color:#ffe9e2}
+.tag.more{border-style:dashed;color:var(--mute)}
+.taghead{display:flex;justify-content:space-between;align-items:center;gap:8px;font-family:var(--mono);font-size:11px;color:var(--mute);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.taghead button{font:inherit;font-size:11px;border:1px solid var(--line);background:var(--panel);border-radius:5px;padding:2px 8px;cursor:pointer;text-transform:none;letter-spacing:0}
+.card .ht{padding:0 11px 9px;font-size:11px;color:var(--accent);line-height:1.45;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.dlg .ht{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 6px}
 .miss b{font-weight:500;color:var(--fg)}
 
 .ai{margin:16px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
@@ -137,7 +152,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <header class="top">
   <div class="eyebrow">Fruit Fly Lab · Image Library for Local LLM v1.1</div>
   <h1>연구소 식구 이미지 라이브러리</h1>
-  <p class="lede">로컬 그림 모델(Qwen 등)과 영상 제작에 쓰려고, 이미 만든 그림 가운데 <b>연구소 착장이 아닌 것만</b> 모았습니다. 새로 만든 그림은 없습니다. <b>인물 → 쓰임 → 화풍</b> 순서로 고르고, 0장인 갈래는 지우지 않고 '없음'으로 남겨 빈 곳이 보이게 했습니다. 카드를 누르면 그 그림을 만든 프롬프트와 원본 위치를 볼 수 있습니다.</p>
+  <p class="lede">로컬 그림 모델(Qwen 등)과 영상 제작에 쓰려고, 이미 만든 그림 가운데 <b>연구소 착장이 아닌 것만</b> 모았습니다. 새로 만든 그림은 없습니다. <b>인물 → 쓰임 → 화풍</b> 순서로 고르고, <b>#동작 #착장 #소품 #분위기</b> 해시태그로 더 좁힐 수 있습니다. 0장인 갈래는 지우지 않고 '없음'으로 남겨 빈 곳이 보이게 했습니다. 카드를 누르면 그 그림을 만든 프롬프트와 원본 위치를 볼 수 있습니다.</p>
   <div class="stats" id="stats"></div>
   <details class="ov" id="ovbox" open>
     <summary>Overview · 인물 × 쓰임<span>숫자를 누르면 그 묶음으로 갑니다. 인물 줄은 혼자 나온 그림만 셉니다.</span></summary>
@@ -158,6 +173,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
     <div class="filters" id="styles"></div>
   </div>
   <div class="miss" id="miss"></div>
+  <div class="tagbox" id="tagbox"></div>
   <div class="sub">
     <span class="lab">더 좁히기</span>
     <select id="fr"><option value="">원본 저장소 전체</option></select>
@@ -180,7 +196,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 const PAGE=12;
 const EN={haru:'Haru',sia:'Sia',moa:'Moa',teacher:'Drawing Teacher',doctor:'Professor',x1:'Unreleased X1',x2:'Unreleased X2',x3:'Unreleased X3',group:'Together',all:'All'};
 let R=[],T=null,F=null,list=[],idx=0;
-let st={who:'',use:'',style:''};
+let st={who:'',use:'',style:'',tags:[]};let TN={},TA={},openAx={};
 const $=s=>document.querySelector(s);
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const nm=(facet,code)=>(F[facet].find(f=>f.code===code)||{}).name||code;
@@ -189,10 +205,10 @@ let REP={};
 
 function readHash(){
   const h=new URLSearchParams(location.hash.slice(1));
-  st={who:h.get('who')||'',use:h.get('use')||'',style:h.get('style')||''};
+  st={who:h.get('who')||'',use:h.get('use')||'',style:h.get('style')||'',tags:(h.get('tags')||'').split(',').filter(Boolean)};
   if(!location.hash) st.who='haru';
 }
-function go(s){st=Object.assign({who:'',use:'',style:''},s);const p=new URLSearchParams();for(const k in st)if(st[k])p.set(k,st[k]);history.replaceState(null,'','#'+(p.toString()||'all'));render()}
+function go(s){const keep=st.tags;st=Object.assign({who:'',use:'',style:'',tags:keep},s);const p=new URLSearchParams();for(const k of ['who','use','style'])if(st[k])p.set(k,st[k]);if(st.tags.length)p.set('tags',st.tags.join(','));history.replaceState(null,'','#'+(p.toString()||'all'));render()}
 const node=code=>T.tree.find(t=>t.code===code);
 
 function stats(){
@@ -243,9 +259,23 @@ function head(){
 function base(){return R.filter(r=>(!st.who||r.branch===st.who)&&(!st.use||r.use_code===st.use))}
 function filtered(){
   const rp=$('#fr').value,q=$('#q').value.trim();
-  return base().filter(r=>(!st.style||r.style_code===st.style)&&(!rp||r.source_repo===rp)&&(!q||(r.alt||'').includes(q)));
+  return base().filter(r=>(!st.style||r.style_code===st.style)&&st.tags.every(t=>{const[a,c]=t.split(':');return (r.tags[a]||[]).includes(c)})&&(!rp||r.source_repo===rp)&&(!q||(r.alt||'').includes(q)));
 }
-function card(r){const i=list.indexOf(r);return `<button class="card" data-i="${i}"><img loading="lazy" src="${r.image}" alt="${esc(r.alt||r.characters)}"><div class="cap"><span class="ko">${esc(st.who?shortStyle(r.style):r.characters)}</span><span class="id">${r.id}</span></div></button>`}
+function card(r){const i=list.indexOf(r);return `<button class="card" data-i="${i}"><img loading="lazy" src="${r.image}" alt="${esc(r.alt||r.characters)}"><div class="cap"><span class="ko">${esc(st.who?shortStyle(r.style):r.characters)}</span><span class="id">${r.id}</span></div>${htags(r,3)}</button>`}
+function tagList(r){const o=[];for(const a in r.tags)r.tags[a].forEach(c=>o.push(a+':'+c));return o}
+function htags(r,n){const L=tagList(r);return L.length?`<div class="ht">${L.slice(0,n).map(t=>'#'+esc(TN[t])).join(' ')}${L.length>n?' …':''}</div>`:''}
+function tagbox(){
+  // 지금 묶음(인물·쓰임·화풍·저장소·검색·고른 태그)에서 태그별 장수
+  const L=filtered(),cnt={};L.forEach(r=>tagList(r).forEach(t=>cnt[t]=(cnt[t]||0)+1));
+  let h=`<div class="taghead"><span>해시태그 · 그림 설명에서 뽑은 낱말</span>${st.tags.length?'<button type="button" id="tclear">태그 모두 풀기</button>':''}</div>`;
+  T.hashtags.forEach(ax=>{
+    let tg=ax.tags.map(t=>({k:ax.code+':'+t.code,n:t.name,c:cnt[ax.code+':'+t.code]||0})).filter(t=>t.c||st.tags.includes(t.k)).sort((a,b)=>b.c-a.c);
+    const untag=L.filter(r=>!(r.tags[ax.code]||[]).length).length;
+    const lim=openAx[ax.code]?999:10,more=tg.length-lim;
+    h+=`<div class="tagrow"><div class="ax">#${esc(ax.name)}<small>없음 ${untag}</small></div><div class="tags">${tg.length?tg.slice(0,lim).map(t=>`<button type="button" class="tag${st.tags.includes(t.k)?' on':''}" data-tag="${t.k}">#${esc(t.n)}<i>${t.c}</i></button>`).join(''):'<span class="cnt" style="font-size:12px;color:var(--mute)">이 묶음에는 없음</span>'}${more>0?`<button type="button" class="tag more" data-ax="${ax.code}">+${more}</button>`:''}</div></div>`;
+  });
+  $('#tagbox').innerHTML=h;
+}
 function render(){
   stats();matrix();nav();head();
   const B=base(),cnt={};B.forEach(r=>cnt[r.style_code]=(cnt[r.style_code]||0)+1);
@@ -253,7 +283,7 @@ function render(){
     F.style.filter(s=>cnt[s.code]).map(s=>`<button class="${st.style===s.code?'on':''}" data-style="${s.code}">${esc(shortStyle(s.name))}<i>${cnt[s.code]}</i></button>`).join('');
   const miss=F.style.filter(s=>!cnt[s.code]).map(s=>shortStyle(s.name));
   $('#miss').innerHTML=(st.who&&st.use&&miss.length)?`<b>이 묶음에 없는 화풍</b> · ${esc(miss.join(', '))}`:'';
-  list=filtered();$('#n').textContent=list.length+'장';
+  list=filtered();$('#n').textContent=list.length+'장';tagbox();
   const key=!st.who?'branch':!st.use?'use_code':!st.style?'style_code':null;
   const facet={branch:'character',use_code:'use',style_code:'style'}[key];
   const groups=[];
@@ -264,9 +294,10 @@ function render(){
   $('#out')._groups=groups;
   const a=['python3 tools/pick_refs.py'];
   if(st.who)a.push('--who '+st.who);if(st.use)a.push('--use '+st.use);if(st.style)a.push('--style '+st.style);
+  st.tags.forEach(t=>a.push('--tag '+t));
   if($('#fr').value)a.push('--source '+$('#fr').value);
   if($('#q').value.trim())a.push('--q "'+$('#q').value.trim().replace(/"/g,'')+'"');
-  a.push('-n 4 --job out/'+[st.who||'all',st.use,st.style].filter(Boolean).join('_'));
+  a.push('-n 4 --job out/'+[st.who||'all',st.use,st.style].concat(st.tags.map(t=>t.split(':')[1])).filter(Boolean).join('_'));
   $('#cmd').textContent=a.join(' ');
 }
 async function openDlg(i){
@@ -274,10 +305,12 @@ async function openDlg(i){
   $('#dlgBody').innerHTML=`<div class="pic"><img src="${r.image}" alt="${esc(r.alt)}"></div>
    <div class="info"><h4>${esc(r.characters)} <span style="color:var(--mute);font-weight:400;font-size:16px">${r.id}</span></h4>
    <div class="meta">${esc(r.style)} · ${esc(r.use)} · ${r.width}×${r.height}</div>
+   ${tagList(r).length?`<div class="ht">${tagList(r).map(t=>`<button type="button" class="tag" data-tag="${t}">#${esc(TN[t])}</button>`).join('')}</div>`:''}
    <dl><dt>그림 설명</dt><dd>${esc(r.alt||'—')}</dd>
    <dt>원본</dt><dd><a href="${r.source_url}" target="_blank" rel="noopener">${esc(r.source_repo)}/${esc(r.source_path)}</a></dd>
    <dt>그림 주소</dt><dd><a href="${r.image_url}" target="_blank" rel="noopener">${esc(r.image)}</a></dd>
    <dt>프롬프트 출처</dt><dd>${esc(r.prompt_source||'없음')}</dd>
+   ${r.alt_ref?`<dt>참고 그림</dt><dd>${esc(r.alt_ref)}</dd>`:''}
    <dt>분류 코드</dt><dd style="font-family:var(--mono);font-size:12px">${r.branch} / ${r.use_code} / ${r.style_code}</dd></dl>
    <div class="lbl">생성 프롬프트<button class="copy" id="cpp">복사</button></div><pre id="dp">불러오는 중…</pre>
    <div class="nav2"><button id="prev">← 이전</button><button id="next">다음 →</button></div></div>`;
@@ -293,6 +326,11 @@ $('#xclose').onclick=()=>dlg.close();
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 document.addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowRight')openDlg(idx+1);if(e.key==='ArrowLeft')openDlg(idx-1)});
 document.addEventListener('click',e=>{
+  const tg=e.target.closest('[data-tag],[data-ax],#tclear');
+  if(tg){if(tg.id==='tclear'){go({who:st.who,use:st.use,style:st.style,tags:[]});return}
+    if(tg.dataset.ax){openAx[tg.dataset.ax]=1;tagbox();return}
+    const k=tg.dataset.tag,inDlg=!!tg.closest('dialog');const nt=inDlg?[k]:(st.tags.includes(k)?st.tags.filter(x=>x!==k):st.tags.concat(k));
+    if(inDlg){dlg.close();go({who:st.who,tags:nt})}else go({who:st.who,use:st.use,style:st.style,tags:nt});return}
   const t=e.target.closest('[data-who],[data-use],[data-style],.card,.more');if(!t||t.disabled)return;
   if(t.classList.contains('card')){openDlg(+t.dataset.i);return}
   if(t.classList.contains('more')){const g=$('#out')._groups[+t.dataset.g][1];t.previousElementSibling.innerHTML=g.map(card).join('');t.remove();return}
@@ -313,7 +351,7 @@ $('#dl').onclick=()=>{
 window.addEventListener('hashchange',()=>{readHash();render()});
 if(matchMedia('(max-width:760px)').matches)$('#ovbox').open=false;
 Promise.all([fetch('catalog.json').then(x=>x.json()),fetch('taxonomy.json').then(x=>x.json())]).then(([c,t])=>{
-  R=c;T=t;F=t.facets;
+  R=c;T=t;F=t.facets;T.hashtags.forEach(ax=>ax.tags.forEach(x=>{TN[ax.code+':'+x.code]=x.name}));
   // 칩·머리 그림: 그 갈래의 착장·셀 그림 중 첫 장(없으면 첫 장)
   T.tree.forEach(n=>{const g=R.filter(r=>r.branch===n.code);REP[n.code]=g.find(r=>r.use_code==='outfit'&&r.style_code==='cel'&&r.height>=r.width)||g.find(r=>r.height>=r.width)||g[0]});
   [...new Set(R.map(r=>r.source_repo))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;$('#fr').appendChild(o)});

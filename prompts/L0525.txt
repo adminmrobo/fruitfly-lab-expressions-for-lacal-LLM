@@ -1,11 +1,8 @@
-그림 설명: 참고 R046의 구도·포즈·화풍 — 근육질 노인 무술가가 원형 문양을 등지고 한 손은 위로, 한 손은 앞으로 내민 우키요에풍 포스터
-
-Illustration, vertical 3:4.
-Use the attached reference image 'R046.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 일본 목판화(우키요에)풍, 굵고 일정한 검은 윤곽선, 과장된 근육 선, 낡은 종이 질감, 베이지·주황·검정·자주의 채도 낮은 색
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 세로형, 인물 1명 중앙 배치, 뒤에 큰 원형 후광, 아래 양옆을 구름 문양이 감싸는 대칭 구도 / 눈높이에서 약간 아래, 허리 위 상반신 / 정면, 오른팔은 머리 위로 들어 손가락을 갈고리처럼 펼치고 왼손은 손바닥을 위로 해 앞으로 내미는 무술 자세 / 선글라스 뒤로 눈을 가린 채 미간을 찌푸린 엄숙하고 위압적인 표정 / 검은 바탕에 주황 원과 한자 문양, 소나무 산수화, 소용돌이 구름, 붉은 꽃무늬 직물 테두리 / 뚜렷한 광원 없이 평면적, 선으로 입체를 표현한 고풍스러운 분위기 / 소품: 선글라스, 허리에 묶은 흰 띠, 원형 문양 후광, 족자형 제목 패 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Illustration, tall vertical 9:16.
+The last attached image is only a loose guide for layout, camera angle and pose. Draw a new original picture with our characters; do not copy its faces, costumes or writing.
+Art style (Korean description): 반실사풍 애니메이션 셀화, 깔끔한 선, 광택 하이라이트가 강한 매끈한 질감, 선명한 대비
+Keep each lab character's look from the attached character sheets (face, hair, colors, accessories).
+Scene: 1인, 세로로 긴 화면, 인물이 화면 대부분을 채우고 사선으로 기울어진 구도 / 아래에서 올려다보는 강한 로우앵글, 기울어진 더치 앵글, 전신에 가까운 근접 구도 / 무릎을 모아 쪼그려 앉고 두 팔로 무릎을 감싼 채 상체를 숙여 고개만 돌려 바라봄 / 눈을 가늘게 뜬 여유롭고 장난스러운 미소 / 푸른 하늘과 구름, 유리 고층 빌딩, 앞쪽에 분홍 꽃 / 밝은 낮의 하늘빛, 위쪽에서 오는 부드러운 자연광, 표면 반사광 강조 / 소품: 토끼 머리핀, 빨간 리본, 흰 프릴 블라우스, 어두운 치마, 검은 스타킹, 로퍼 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters: Sia (adult intern in her twenties, long straight jet-black hair, no hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors).
 Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+A friendly, wholesome scene. No text, letters or logos in the image.

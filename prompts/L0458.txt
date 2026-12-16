@@ -1,11 +1,8 @@
-그림 설명: 참고 R038의 구도·포즈·화풍 — 쌀 포대에 인쇄된, 파란 머리 남성이 나른하게 미소 짓는 순정만화풍 상반신 그림
-
-Illustration, square 1:1.
-Use the attached reference image 'R038.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 웹툰·순정만화풍 셀 채색, 가는 펜선, 파스텔 핑크 바탕, 재킷에 거친 질감 톤
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 남성 1명이 화면 왼쪽에 크게 배치, 오른쪽은 제목·정보 텍스트 영역, 세로형 포장 디자인 / 눈높이에서 약간 올려다봄, 상반신 / 몸을 살짝 비스듬히 틀고 고개를 기울여 내려다봄, 팔은 자연스럽게 내린 상태 / 반쯤 감은 눈, 은근한 미소, 볼 홍조의 여유롭고 매혹적인 표정 / 연분홍 단색 바탕에 하트와 원형 장식, 실제로는 마트 진열대의 쌀 포대 사진 / 정면의 고르고 평면적인 빛, 부드럽고 달콤한 분위기 / 소품: 파란 데님 느낌 재킷, 가는 목걸이, 귀걸이, 하트 장식 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Illustration, vertical 2:3.
+The last attached image is only a loose guide for layout, camera angle and pose. Draw a new original picture with our characters; do not copy its faces, costumes or writing.
+Art style (Korean description): 흑백 연필 스케치 + 표지 글자
+Keep each lab character's look from the attached character sheets (face, hair, colors, accessories).
+Scene: 여러 / 달리는 인물 스케치 / 소품: 연필 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters: Moa (adult intern in her twenties, long ash-beige wavy hair, exactly one white frilled headband and one white ribbon over her left ear (on the viewer's right), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors).
 Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+A friendly, wholesome scene. No text, letters or logos in the image.

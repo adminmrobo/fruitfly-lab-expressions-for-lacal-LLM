@@ -1,11 +1,8 @@
-그림 설명: 참고 R038의 구도·포즈·화풍 — 쌀 포대에 인쇄된, 파란 머리 남성이 나른하게 미소 짓는 순정만화풍 상반신 그림
-
 Illustration, square 1:1.
-Use the attached reference image 'R038.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 웹툰·순정만화풍 셀 채색, 가는 펜선, 파스텔 핑크 바탕, 재킷에 거친 질감 톤
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 남성 1명이 화면 왼쪽에 크게 배치, 오른쪽은 제목·정보 텍스트 영역, 세로형 포장 디자인 / 눈높이에서 약간 올려다봄, 상반신 / 몸을 살짝 비스듬히 틀고 고개를 기울여 내려다봄, 팔은 자연스럽게 내린 상태 / 반쯤 감은 눈, 은근한 미소, 볼 홍조의 여유롭고 매혹적인 표정 / 연분홍 단색 바탕에 하트와 원형 장식, 실제로는 마트 진열대의 쌀 포대 사진 / 정면의 고르고 평면적인 빛, 부드럽고 달콤한 분위기 / 소품: 파란 데님 느낌 재킷, 가는 목걸이, 귀걸이, 하트 장식 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+The last attached image is only a loose guide for layout, camera angle and pose. Draw a new original picture with our characters; do not copy its faces, costumes or writing.
+Art style (Korean description): 왼쪽: 애니 방송 캡처풍 셀 채색, 굵은 선, 일부러 무너뜨린 작화. 오른쪽: 일러스트풍 셀 채색, 섬세한 선, 반짝임 효과, 파스텔 블루 위주
+Keep each lab character's look from the attached character sheets (face, hair, colors, accessories).
+Scene: 좌우 2분할, 각 컷에 1명씩 상반신~허벅지까지 세로로 채움, 상단 흰 띠에 대비형 문구 / 왼쪽: 눈높이, 상반신. 오른쪽: 원본은 아래에서 올려다본 무릎 위 구도이나 치마를 강조하지 않도록 눈높이 상반신~전신으로 바꿈 / 왼쪽: 팔짱을 끼고 몸을 움츠림. 오른쪽: 몸을 살짝 기울이고 양손 검지로 옆을 가리키는 자신만만한 포즈 / 왼쪽: 눈을 크게 뜨고 입을 다문 어색하고 불안한 표정. 오른쪽: 볼을 붉히고 식은땀 한 방울을 흘리며 짓는 능청스러운 미소 / 왼쪽: 파란 하늘과 처마, 흐린 나무. 오른쪽: 밝은 건물 외벽과 창문, 하늘 / 맑은 낮의 자연광, 위쪽에서 오는 부드러운 빛, 밝고 청량한 분위기 / 소품: 리본 타이, 머리 리본(오른쪽), 줄무늬 니삭스(오른쪽, 바꿀 대상), 반짝임 효과 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters: Sia (adult intern in her twenties, long straight jet-black hair, no hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors).
 Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+A friendly, wholesome scene. No text, letters or logos in the image.

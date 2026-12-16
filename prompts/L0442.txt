@@ -1,11 +1,8 @@
-그림 설명: 참고 R006의 구도·포즈·화풍 — 밤 호텔 입구 앞, 반쯤 걸친 퍼 코트와 롱부츠 차림으로 선 여성의 전신 그림
-
-Illustration, vertical 2:3.
-Use the attached reference image 'R006.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 반실사 애니풍, 매끄러운 셀+광택 채색, 섬세한 머리카락과 모피 질감, 금빛과 검정의 고급스러운 대비
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 1인, 세로 화면 중앙에 전신 배치, 왼쪽은 조명 나무, 오른쪽은 호텔 유리문과 간판 / 아래에서 올려다봄(로우 앵글), 전신 / 다리를 살짝 벌리고 선 자세, 한 손은 어깨 쪽 코트를 잡고 다른 손은 체인 핸드백을 내려 듦 / 차분하고 약간 나른한 무표정, 정면 응시 / 야간 호텔 입구, 반사되는 대리석 바닥, 전구 장식 나무와 트리, 도시 빌딩 / 밤, 따뜻한 금빛 전구 조명과 호텔 실내광, 배경 보케, 은은한 림라이트 / 소품: 퍼 코트, 니트 스웨터, 가죽 미니스커트와 벨트, 검은 스타킹, 롱부츠, 체인 퀼팅 핸드백 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Illustration, tall vertical 9:16.
+The last attached image is only a loose guide for layout, camera angle and pose. Draw a new original picture with our characters; do not copy its faces, costumes or writing.
+Art style (Korean description): 반실사 애니풍, 가는 선, 윤기 있는 피부 하이라이트, 부드러운 그라데이션 채색
+Keep each lab character's look from the attached character sheets (face, hair, colors, accessories).
+Scene: 1인 중앙 배치, 세로로 긴 비율, 앞쪽 다리와 구두가 크게 보이는 원근 강조 / 아래에서 올려다봄, 전신(재구성할 때는 눈높이에 가깝게 조정 권장) / 의자에 앉아 다리를 꼼, 한 손으로 턱을 괴고 다른 손은 무릎 위 팔꿈치 아래에 둠 / 옆으로 시선을 돌리고 볼이 살짝 붉은 수줍은 미소 / 흐릿하게 처리한 실내, 액자, 화분, 나무 수납장, 밝은 창 / 오른쪽 창가에서 들어오는 따뜻한 자연광, 역광 기미가 있는 밝고 포근한 분위기 / 소품: 금속 다리 나무 의자, 손목시계, 반지, 귀걸이, 목걸이, 검은 하이힐 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters: Sia (adult intern in her twenties, long straight jet-black hair, no hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors).
 Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+A friendly, wholesome scene. No text, letters or logos in the image.

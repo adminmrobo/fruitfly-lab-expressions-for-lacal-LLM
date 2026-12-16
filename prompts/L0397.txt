@@ -1,10 +1,10 @@
-그림 설명: 참고 R244의 구도·포즈·화풍 — 햇살 드는 방 침대 위에 옆으로 앉아 창밖을 바라보는 긴 흑발(붉은 브릿지) 여성
+그림 설명: 참고 R417의 구도·포즈·화풍 — 상자 위에 앉아 다리를 꼬고 담배를 든 무심한 표정의 여성, 아래에서 올려다본 구도
 
-Illustration, tall vertical 9:16.
-Use the attached reference image 'R244.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 애니메이션 셀 화풍, 회색 톤 위에 빨강 한 가지를 강조색으로 씀, 거칠고 가는 스케치풍 선, 대비가 강함
+Illustration, vertical 2:3.
+Use the attached reference image 'R417.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 깔끔한 셀 채색 기반 애니풍 일러스트, 가는 선화, 스타킹과 가죽의 광택을 강조한 부드러운 그라데이션
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 세로로 긴 화면, 인물 1명을 화면 중앙에 측면으로 크게 배치, 뒤쪽 창문이 프레임 속 프레임 역할 / 눈높이보다 약간 낮음, 전신에 가까운 측면 / 침대 위에 무릎을 굽혀 옆으로 앉아 양팔을 몸 앞으로 내려 짚고 고개를 살짝 숙임 / 무표정에 가까운 나른하고 생각에 잠긴 얼굴 / 작은 원룸 침실, 창밖으로 고층 아파트가 보이는 도시 풍경 / 창문에서 들어오는 강한 역광, 태양 플레어와 떠다니는 빛 입자, 인물 가장자리에 밝은 테두리 빛, 아침 같은 고요한 분위기 / 소품: 오버사이즈 흰 티셔츠, 침대와 베개, 블라인드 창문, 벽 포스터, 화병과 식물, 에어컨 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 세로로 긴 화면, 인물 1명 중앙 배치. 앞으로 내민 다리가 화면을 크게 채움. 왼쪽 위에 다리를 꼰 모습을 확대한 작은 컷 삽입 / 아래에서 올려다봄, 전신, 원근이 강해 다리가 크게 보임 / 쌓인 상자에 걸터앉아 한쪽 무릎을 들어 발을 앞으로 내밂. 한 손은 상자를 짚고 다른 손은 담배를 든 채 옆으로 벌림. 부츠 한 짝은 벗겨져 바닥에 놓임 / 무표정하고 시큰둥함, 살짝 언짢은 기색(머리 위 엉킨 선 기호) / 무지 흰 배경, 바닥 그림자만 있음 / 흰 배경의 고른 정면광, 오른쪽 아래로 긴 그림자, 밝고 깨끗한 분위기 / 소품: 가죽 재킷, 초커, 검은 스타킹(찢어진 부분), 흰 롱부츠, 쌓인 플라스틱 상자, 벨트 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

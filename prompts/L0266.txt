@@ -1,10 +1,10 @@
-그림 설명: 참고 R384의 구도·포즈·화풍 — 사무실 책상 앞 의자에 앉아 김이 나는 머그컵으로 커피를 마시는 여성의 옆모습
+그림 설명: 참고 R211의 구도·포즈·화풍 — 숲속 꽃밭을 걷다 돌아보며 밝게 웃는 긴 갈색 머리 여성
 
-Illustration, vertical 2:3.
-Use the attached reference image 'R384.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 애니메이션 셀 채색, 깔끔한 선, 부드러운 그라데이션과 광택 표현, 차가운 회색·남색 위주 색감
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R211.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니메이션 셀 채색에 부드러운 그라데이션, 가는 선화, 민트·베이지 파스텔 톤, 배경은 흐릿한 회화풍
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 1인, 세로형 전신 구도. 인물은 중앙에서 약간 오른쪽, 왼쪽에 책상과 모니터, 뒤로 창문 / 눈높이에서 약간 아래, 측면 전신 / 의자에 다리를 모으고 앉아 한 손으로 머그컵을 입에 대고, 다른 팔은 책상 위에 올린 자세 / 차분하고 한숨 돌리는 듯한 무표정, 시선은 앞쪽 아래 / 도시 고층 빌딩이 보이는 큰 창이 있는 밝은 사무실 / 뒤쪽 창문에서 들어오는 밝은 자연광, 맑고 산뜻한 낮 분위기 / 소품: 김이 나는 흰 머그컵, 목걸이 사원증, 손목시계, 사무용 회전의자, 모니터, 파일 바인더 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 한 명이 중앙에 크게 배치, 세로로 긴 비율, 머리부터 발끝까지 화면을 채움 / 약간 아래에서 올려다보는 시점, 전신 / 한 발을 내디디며 걷는 중, 몸을 살짝 틀어 시선만 정면, 두 손은 앞쪽 아래에서 가볍게 모음, 머리카락과 치마가 바람에 날림 / 입을 벌리고 환하게 웃는 즐거운 표정, 시선은 보는 사람 쪽 / 햇빛이 드는 숲속 풀밭, 앞쪽과 옆에 작은 들꽃 / 뒤쪽 위에서 들어오는 역광 햇살, 나뭇잎 사이로 얼룩진 빛, 안개 낀 듯 밝고 따뜻한 분위기 / 소품: 베레모, 머리 리본, 폼폼 달린 민트 카디건, 체크무늬 원피스, 흰 타이츠, 민트색 메리제인 구두 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

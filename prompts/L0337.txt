@@ -1,10 +1,10 @@
-그림 설명: 참고 R417의 구도·포즈·화풍 — 상자 위에 앉아 다리를 꼬고 담배를 든 무심한 표정의 여성, 아래에서 올려다본 구도
+그림 설명: 참고 R343의 구도·포즈·화풍 — 창가에서 어깨 너머로 돌아보며 미소 짓는 긴 흑보라색 머리 여성 1인 그림
 
-Illustration, vertical 2:3.
-Use the attached reference image 'R417.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 깔끔한 셀 채색 기반 애니풍 일러스트, 가는 선화, 스타킹과 가죽의 광택을 강조한 부드러운 그라데이션
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R343.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사풍 애니 셀화, 머리카락 결과 하이라이트가 세밀하고 짙은 남색 옷에 보라색 계열 머리
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 세로로 긴 화면, 인물 1명 중앙 배치. 앞으로 내민 다리가 화면을 크게 채움. 왼쪽 위에 다리를 꼰 모습을 확대한 작은 컷 삽입 / 아래에서 올려다봄, 전신, 원근이 강해 다리가 크게 보임 / 쌓인 상자에 걸터앉아 한쪽 무릎을 들어 발을 앞으로 내밂. 한 손은 상자를 짚고 다른 손은 담배를 든 채 옆으로 벌림. 부츠 한 짝은 벗겨져 바닥에 놓임 / 무표정하고 시큰둥함, 살짝 언짢은 기색(머리 위 엉킨 선 기호) / 무지 흰 배경, 바닥 그림자만 있음 / 흰 배경의 고른 정면광, 오른쪽 아래로 긴 그림자, 밝고 깨끗한 분위기 / 소품: 가죽 재킷, 초커, 검은 스타킹(찢어진 부분), 흰 롱부츠, 쌓인 플라스틱 상자, 벨트 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 세로로 긴 화면, 인물 1명이 중앙에서 약간 왼쪽에 서고 오른쪽에 창문이 있음 / 약간 아래에서 올려다봄, 허벅지 위까지 보이는 거리. 엉덩이를 강조하는 구도라 재해석할 때 눈높이로 바꾸는 것이 좋음 / 등을 돌린 채 어깨 너머로 뒤돌아봄, 한 손은 창틀에 가볍게 얹음 / 눈을 살짝 가늘게 뜬 은은한 미소, 볼에 홍조 / 목재 프레임 창문과 나무 벽이 있는 실내 / 오른쪽 창에서 들어오는 따뜻한 역광과 측광, 먼지 입자가 보이는 오후 분위기 / 소품: 머리 리본, 창틀 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

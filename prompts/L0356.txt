@@ -1,10 +1,10 @@
-그림 설명: 참고 R477의 구도·포즈·화풍 — 빨간 머리 인물을 수십 가지 화풍으로 그린 모음
+그림 설명: 참고 R498의 구도·포즈·화풍 — 같은 인물이 몸을 숙이며 놀라는 장면
 
-Illustration, tall vertical 9:16.
-Use the attached reference image 'R477.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 여러 화풍 모자이크
+Illustration, square 1:1.
+Use the attached reference image 'R498.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 애니 TV 셀, 같은 인물 연속 장면
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 여러 / 다양 / 소품: 기타 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 눈높이, 상반신 / 몸을 앞으로 기울임 / 소품: 초록 카디건 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

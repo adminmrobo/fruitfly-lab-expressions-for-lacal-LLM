@@ -1,10 +1,10 @@
-그림 설명: 참고 R314의 구도·포즈·화풍 — 신발장 앞에서 한쪽 팔을 높이 뻗고 한쪽 무릎을 든 여성의 옆모습
+그림 설명: 참고 R509의 구도·포즈·화풍 — 붉은 코트와 모자 차림 적갈색 머리 여성의 빈티지 패션 화보
 
-Illustration, tall vertical 9:16.
-Use the attached reference image 'R314.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 깔끔한 셀 채색 기반 애니 일러스트, 가는 선, 부드러운 그라데이션, 흰색 위주의 밝은 색감
+Illustration, vertical 3:4.
+Use the attached reference image 'R509.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 빈티지 패션 일러스트, 크림색 바탕과 창문
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 세로로 긴 화면, 인물 1명이 중앙 오른쪽, 왼쪽에 신발장이 세로로 이어짐 / 약간 아래에서 본 옆모습, 거의 전신(발끝 일부 잘림) / 오른팔을 높이 뻗어 선반을 잡고, 왼쪽 무릎을 들어 선반에 걸친 채 발돋움, 어깨에 가방을 멤 / 무표정에 가까운 차분한 옆얼굴, 위쪽 선반을 응시 / 흰 배경에 컷이 나뉜 신발장만 보임 / 위 왼쪽에서 오는 부드러운 실내광, 밝고 그림자가 옅은 화사한 분위기 / 소품: 신발장, 로퍼, 숄더백, 하트 머리핀, 니트 스웨터, 체크무늬 주름치마 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 눈높이, 전신 + 얼굴 둥근 사각 컷 / 선 전신, 얼굴 컷은 미소 / 소품: 코트, 챙 모자, 핸드백 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

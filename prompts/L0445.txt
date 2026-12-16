@@ -1,12 +1,8 @@
-그림 설명: 참고 R368의 구도·포즈·화풍 — 같은 은발 성인 일상복 차림 여성을 일러스트와 코스프레 사진으로 나란히 비교한 2분할 이미지
-
-Illustration, square 1:1.
-Use the attached reference image 'R368.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 왼쪽: 깔끔한 선의 애니 셀 채색, 은발 하이라이트 강조, 흰 배경에 작은 X 장식 / 오른쪽: 실사 사진, 얕은 심도, 밝고 부드러운 색감
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 좌우 2분할 세로형, 각 컷에 한 명씩 중앙 배치, 상단 검은 띠에 제목 빈 여백 / 왼쪽: 살짝 위에서, 허벅지까지 / 오른쪽: 눈높이 약간 위, 허리 아래까지 / 왼쪽: 고개를 갸웃 기울이고 양손을 뒤로 숨긴 채 상체를 살짝 숙임 / 오른쪽: 한 손을 들어 흔들고 다른 손으로 휴대폰을 쥐며 어깨에 가방을 멤 / 왼쪽: 무심하고 나른한 무표정 / 오른쪽: 부드러운 미소로 반기는 표정 / 왼쪽: 흰 단색 배경 / 오른쪽: 흐릿한 계단 난간과 흰 벽 / 전체적으로 밝은 확산광, 왼쪽은 평평한 스튜디오 느낌, 오른쪽은 창가 자연광처럼 부드러움 / 소품: 블레이저 재킷, 줄무늬 넥타이, 귀 피어싱, 휴대폰(케이스 포함), 어깨 가방, 니트 카디건 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - Sia (adult intern in her twenties, long straight jet-black hair, NO hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
-  - Haru (adult lab assistant in her twenties, long straight pink hair with navy streaks and EXACTLY ONE thick navy streak down the CENTER of the bangs, EXACTLY TWO round hair buns on top, small ahoge, big blue eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Illustration, vertical 3:4.
+The last attached image is only a loose guide for layout, camera angle and pose. Draw a new original picture with our characters; do not copy its faces, costumes or writing.
+Art style (Korean description): 실사 사진(코스프레), 자연스러운 색감, 인공광 아래의 사실적인 질감
+Keep each lab character's look from the attached character sheets (face, hair, colors, accessories).
+Scene: 1인, 세로 화면, 인물이 중앙에서 약간 오른쪽, 왼쪽 위에 노선도 안내판, 벤치가 화면을 대각선으로 가로지름 / 눈높이보다 약간 위, 전신 / 벤치 끝에 걸터앉아 무릎을 모으고 두 손을 무릎 위에 포갬, 몸은 살짝 옆으로 틀고 얼굴은 카메라를 봄 / 무표정에 가까운 차분하고 조용한 시선 / 밤 버스정류장, 유리 가림막, 보도블록 바닥, 흐릿한 거리 불빛 / 정류장 조명이 정면 위에서 고르게 비춤, 뒤쪽은 어두운 밤거리, 차분하고 조금 쓸쓸한 분위기 / 소품: 흰 블라우스와 남색 리본, 남색 하이웨이스트 스커트, 검은 스타킹, 검은 단화, 나무 벤치, 버스 노선 안내판 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters: Sia (adult intern in her twenties, long straight jet-black hair, no hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors).
 Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+A friendly, wholesome scene. No text, letters or logos in the image.

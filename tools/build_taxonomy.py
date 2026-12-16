@@ -4,7 +4,7 @@
 분류 정보는 catalog.json에 이미 있는 인물·화풍·쓰임 값에서만 가져온다(새로 판단하지 않는다).
 실행: python3 tools/build_taxonomy.py
 """
-import csv, json, os, collections
+import csv, json, os, re, collections
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE_URL = "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/"
@@ -22,7 +22,28 @@ STYLES = [("셀·애니(기본)", "cel"), ("실사풍 애니", "anime_real"), ("
 C2 = dict(CHARACTERS + [GROUP]); U2 = dict(USES); S2 = dict(STYLES)
 
 
+def tag_item(alt, vocab):
+    """그림 설명(alt)에서 낱말 사전에 맞는 태그를 찾는다. 뒤에 '없'이 오면 건너뛴다."""
+    out = {a["code"]: [] for a in vocab["axes"]}
+    for t in vocab["tags"]:
+        for pat in t["match"]:
+            hit = False
+            for m in re.finditer(pat, alt):
+                if "없" in alt[m.end():m.end() + 4]:
+                    continue
+                around = alt[max(0, m.start() - 8):m.end() + 4]
+                if any(x in around for x in t.get("exclude", [])):
+                    continue
+                hit = True
+                break
+            if hit:
+                out[t["axis"]].append(t["code"])
+                break
+    return out
+
+
 def main():
+    vocab = json.load(open(os.path.join(ROOT, "tools", "tags_vocab.json"), encoding="utf-8"))
     path = os.path.join(ROOT, "catalog.json")
     items = json.load(open(path, encoding="utf-8"))
     unknown = []
@@ -38,6 +59,12 @@ def main():
         r["character_codes"] = [C2.get(n, n) for n in names]
         r["style_code"] = S2.get(r["style"], r["style"])
         r["use_code"] = U2.get(r["use"], r["use"])
+        alt = r.get("alt") or ""
+        r["tags"] = tag_item(alt + " / " + (r.get("origin_path") or ""), vocab)
+        if alt.startswith("참고 R"):
+            # 참고 그림 설명뿐이면 구도·자세·분위기만 믿는다(옷·소품은 바꿔 그렸다)
+            r["tags"]["outfit"] = []
+            r["tags"]["prop"] = []
         r["image_url"] = BASE_URL + r["image"]
         r["prompt_url"] = (BASE_URL + r["prompt"]) if r.get("prompt") else ""
     if unknown:
@@ -49,7 +76,7 @@ def main():
         w = csv.DictWriter(f, fieldnames=cols)
         w.writeheader()
         for r in items:
-            w.writerow({k: ("|".join(v) if isinstance(v, list) else v) for k, v in r.items()})
+            w.writerow({k: ("|".join(v) if isinstance(v, list) else (" ".join("%s:%s" % (a, c) for a, cs in v.items() for c in cs) if isinstance(v, dict) else v)) for k, v in r.items()})
 
     # 나무: 인물(혼자 나온 그림) → 쓰임 → 화풍, 그리고 여러 명 → 쓰임 → 화풍
     cnt = collections.Counter((r["branch"], r["use_code"], r["style_code"]) for r in items)
@@ -63,6 +90,14 @@ def main():
         return {"code": code, "name": name, "count": sum(u["count"] for u in uses), "uses": uses}
 
     tree = [node_for(c, n) for n, c in CHARACTERS] + [node_for(GROUP[1], GROUP[0])]
+    # 해시태그: 축마다 태그 이름·코드·장수, 태그가 하나도 없는 그림 수
+    tagc = collections.Counter((a, c) for r in items for a, cs in r["tags"].items() for c in cs)
+    hashtags = []
+    for a in vocab["axes"]:
+        ts = [{"code": t["code"], "name": t["name"], "count": tagc[(a["code"], t["code"])]}
+              for t in vocab["tags"] if t["axis"] == a["code"]]
+        hashtags.append({"code": a["code"], "name": a["name"], "tags": ts,
+                         "untagged": sum(1 for r in items if not r["tags"][a["code"]])})
     tax = {
         "order": ["character", "use", "style"],
         "note": "인물 갈래는 그 인물 혼자 나온 그림만 센다. 두 명 이상 나온 그림은 '여러 명' 갈래에 있다. 0장인 갈래는 지우지 않고 count 0으로 둔다(없으면 채우지 않는다).",
@@ -73,9 +108,13 @@ def main():
             "style": [{"code": c, "name": n} for n, c in STYLES],
         },
         "tree": tree,
+        "hashtags": hashtags,
+        "hashtag_note": "해시태그는 그림 설명(alt)과 원본 파일 경로(origin_path) 낱말에서만 뽑았다(tools/tags_vocab.json). 설명이 '참고 R…'로 시작하는 그림(참고 그림 설명뿐)은 동작·분위기만 붙인다. 설명이 빈 그림은 태그가 없다.",
     }
     json.dump(tax, open(os.path.join(ROOT, "taxonomy.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("catalog %d장, taxonomy.json 갱신" % len(items))
+    for h in hashtags:
+        print(" #%s 태그 없음 %d장 |" % (h["name"], h["untagged"]), " ".join("%s %d" % (t["name"], t["count"]) for t in h["tags"]))
     for t in tree:
         print(" ", t["name"], t["count"], "|", " ".join("%s %d" % (u["name"], u["count"]) for u in t["uses"]))
 

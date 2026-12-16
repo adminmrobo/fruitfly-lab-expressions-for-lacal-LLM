@@ -1,10 +1,10 @@
-그림 설명: 참고 R387의 구도·포즈·화풍 — 비 오는 거리에서 투명 우산을 쓰고 옆을 보며 서 있는 여성 전신 그림
+그림 설명: 참고 R363의 구도·포즈·화풍 — 긴 밝은 갈색 머리 여성이 프릴 앞치마 차림으로 한쪽 다리를 들고 웃는 단독 일러스트
 
 Illustration, tall vertical 9:16.
-Use the attached reference image 'R387.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 반실사풍 애니 셀 채색, 가는 선, 부드러운 그라데이션, 밝고 채도 낮은 색감
+Use the attached reference image 'R363.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 깔끔한 애니메이션 셀풍, 가는 선, 파스텔 하늘색과 흰색 위주, 머리와 천에 윤기 하이라이트
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 1인, 세로로 긴 화면, 인물이 중앙에서 약간 왼쪽, 오른쪽으로 거리가 멀어지는 원근 / 눈높이보다 약간 낮음, 전신, 측면 시점 / 옆으로 서서 두 손을 모아 우산 손잡이를 쥐고 어깨에 가방을 멤, 다리를 가지런히 모음 / 차분하고 생각에 잠긴 표정, 시선은 아래 앞쪽 / 비 내리는 거리, 건물 벽과 젖은 타일 바닥, 전봇대, 흐릿한 화단 / 흐린 날의 부드러운 확산광, 젖은 바닥에 반사광, 차분하고 촉촉한 분위기 / 소품: 꽃무늬 투명 우산, 키링과 배지가 달린 검은 가방, 곰 인형 키링, 머리 리본, 로퍼 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 1인 중앙 배치, 세로로 긴 비율, 무릎 아래까지 담김 / 약간 아래에서 올려다봄, 거의 전신 / 몸을 살짝 기울이고 한쪽 다리를 뒤로 들어 올림, 한 손은 가슴께에 얹고 다른 손은 치맛단을 살짝 잡음 / 볼을 붉히며 이를 살짝 보이는 밝은 미소, 고개를 기울임 / 흰색 단색 배경 / 왼쪽 위에서 오는 밝고 부드러운 빛, 하이키의 산뜻한 분위기 / 소품: 퍼프 소매 흰 블라우스, 하늘색 리본 타이, 프릴 달린 하늘색 2단 치마, 흰 프릴 앞치마, 흰 양말, 갈색 로퍼 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

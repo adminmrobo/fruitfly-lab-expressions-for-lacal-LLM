@@ -1,11 +1,8 @@
-그림 설명: 참고 R057의 구도·포즈·화풍 — 군복 차림 중년 남성의 진지한 상반신 선화와 하단 명언 배너
-
-Illustration, square 1:1.
-Use the attached reference image 'R057.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 흑백 선화, 가는 펜 선, 해칭으로 주름과 그늘 표현, 눈동자만 갈색 포인트, 단색 그래픽 배너와 결합한 카드뉴스풍
-Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 1인 중앙 배치, 정사각형에 가까운 비율, 하단 1/4을 남색 곡선 띠와 문구가 차지 / 눈높이, 상반신 바스트샷, 약간 비스듬한 3/4 정면 / 어깨를 편 채 정면을 향해 똑바로 선 자세, 팔은 화면 밖 / 눈썹을 살짝 찌푸린 엄숙하고 무뚝뚝한 표정, 입꼬리가 내려감 / 흰 단색 배경, 상단에 흐린 하늘색 글상자, 하단 남색 물결 띠 / 뚜렷한 광원 없이 평면적, 차분하고 진지한 분위기 / 소품: 견장, 남색 곡선 배너 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
-Characters:
-  - the Professor (adult male scientist in his thirties, adult male build, dark charcoal spiky hair with a white streak at the front, very thick black eyebrows, teal rectangular glasses), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
+Illustration, tall vertical 9:16.
+The last attached image is only a loose guide for layout, camera angle and pose. Draw a new original picture with our characters; do not copy its faces, costumes or writing.
+Art style (Korean description): 깔끔한 셀풍 애니메이션 일러스트, 가는 선, 부드러운 그라데이션, 채도 낮은 배색에 빨강·분홍 포인트
+Keep each lab character's look from the attached character sheets (face, hair, colors, accessories).
+Scene: 1인, 세로로 긴 화면, 인물이 화면 대부분을 차지하고 왼쪽 아래에 의자와 가방이 걸침 / 눈높이에서 약간 옆, 무릎 위까지 담은 거리 / 몸은 옆으로 틀고 고개만 돌려 정면을 봄, 한 손으로 의자 등받이를 짚고 반대 어깨에 가방을 멤 / 무표정에 가까운 차분함, 볼이 살짝 붉어 수줍은 느낌 / 흰 단색 배경 / 정면 위쪽의 고른 확산광, 그림자가 옅고 밝은 분위기 / 소품: 숄더백, 하트 키링과 인형 키링, 의자, 의자에 걸린 가방, 분홍 곱창 머리끈(손목), 리본 타이 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Characters: Sia (adult intern in her twenties, long straight jet-black hair, no hair accessories at all, gray eyes, small silver stud earrings), wearing a modest adult outfit that fits the reference scene (similar colors).
 Keep the reference's own art style as described above.
-Rules: all humans are adults in their twenties (the Professor in his thirties) with adult proportions; super-deformed / chibi proportions only for stickers, toys, plush or doodles. Teen-rated (15+) level: no nudity and no sexual content; no school uniforms. Draw only the characters described here — do not draw any existing anime, game or cartoon character, and no logos, emblems or signature costume designs from existing works. No text, letters, numbers, speech bubbles or watermarks inside the image. No weapons, no blood, no alcohol.
+A friendly, wholesome scene. No text, letters or logos in the image.

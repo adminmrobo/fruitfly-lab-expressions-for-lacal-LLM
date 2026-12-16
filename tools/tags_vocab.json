@@ -1,0 +1,1083 @@
+{
+ "note": "태그는 catalog.json의 그림 설명(alt)과 원본 파일 경로(origin_path) 낱말에서만 뽑는다. 설명이 '참고 R…'로 시작하면(참고 그림 설명뿐) 동작·분위기만 붙인다. match는 정규식이고, 뒤에 '없이/없는'이 붙거나 exclude 표현과 겹치는 자리는 건너뛴다. 프롬프트는 쓰지 않는다(공통 금지 목록·기본 착장 설명이 섞여 있어서).",
+ "axes": [
+  {
+   "code": "pose",
+   "name": "동작"
+  },
+  {
+   "code": "outfit",
+   "name": "착장"
+  },
+  {
+   "code": "prop",
+   "name": "소품"
+  },
+  {
+   "code": "mood",
+   "name": "분위기"
+  }
+ ],
+ "tags": [
+  {
+   "axis": "pose",
+   "code": "standing",
+   "name": "서기",
+   "match": [
+    "서 있",
+    "서서",
+    "서기",
+    "선 전신",
+    "정면에 선",
+    "옆에 선",
+    "에 선 ",
+    "선 채",
+    "pose_idle",
+    "[게이히] 선 "
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "sitting",
+   "name": "앉기",
+   "match": [
+    "앉"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "walking",
+   "name": "걷기",
+   "match": [
+    "걷",
+    "걸어",
+    "걸음",
+    "pose_walk"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "running",
+   "name": "달리기",
+   "match": [
+    "달리",
+    "뛰어가",
+    "뛰는"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "jumping",
+   "name": "점프",
+   "match": [
+    "점프",
+    "뛰어오르",
+    "뛰어올"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "lying",
+   "name": "눕기",
+   "match": [
+    "누워",
+    "누운",
+    "엎드"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "kneeling",
+   "name": "무릎 꿇기·쪼그리기",
+   "match": [
+    "꿇",
+    "쪼그"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "arm_up",
+   "name": "팔 들기",
+   "match": [
+    "팔을[^,.]{0,8}올",
+    "손을[^,.]{0,8}올",
+    "머리 위로",
+    "들어 올",
+    "위로 뻗",
+    "치켜",
+    "팔을 들"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "arms_open",
+   "name": "팔 벌리기",
+   "match": [
+    "팔을 벌",
+    "팔을 펼",
+    "두 팔 벌"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "waving",
+   "name": "손 흔들기",
+   "match": [
+    "흔들",
+    "흔드",
+    "pose_wave"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "pointing",
+   "name": "가리키기",
+   "match": [
+    "가리키",
+    "가리킨",
+    "point_call"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "arms_crossed",
+   "name": "팔짱",
+   "match": [
+    "팔짱"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "leaning",
+   "name": "기대기",
+   "match": [
+    "기대",
+    "기댄",
+    "등 대고",
+    "등을 대"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "looking_back",
+   "name": "돌아보기",
+   "match": [
+    "돌아보",
+    "돌아본",
+    "뒤돌"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "looking_up",
+   "name": "올려다보기",
+   "match": [
+    "올려다"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "chin_rest",
+   "name": "턱 괴기",
+   "match": [
+    "턱을 괴",
+    "턱을 괸",
+    "턱을 받"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "crossed_legs",
+   "name": "다리 꼬기",
+   "match": [
+    "다리를 꼬",
+    "꼬고 앉",
+    "꼰 "
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "hands_together",
+   "name": "손 모으기",
+   "match": [
+    "손을 모",
+    "두 손을 모"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "bending",
+   "name": "숙이기·굽히기",
+   "match": [
+    "숙이",
+    "숙인",
+    "굽혀",
+    "굽힌",
+    "굽히"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "drawing_act",
+   "name": "그리기",
+   "match": [
+    "그리는",
+    "긋는",
+    "스케치하"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "reading",
+   "name": "읽기",
+   "match": [
+    "읽"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "drinking",
+   "name": "마시기",
+   "match": [
+    "마시"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "phone_use",
+   "name": "휴대폰 보기",
+   "match": [
+    "휴대폰 보",
+    "휴대폰을 보",
+    "폰을 보"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "stretching",
+   "name": "기지개",
+   "match": [
+    "기지개"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "v_sign",
+   "name": "브이",
+   "match": [
+    "브이",
+    "V 사인",
+    "V사인"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "tshirt",
+   "name": "티셔츠",
+   "match": [
+    "티셔츠"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "shirt",
+   "name": "셔츠·블라우스",
+   "match": [
+    "(?<!티)셔츠",
+    "블라우스"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "knit",
+   "name": "니트·스웨터",
+   "match": [
+    "니트",
+    "스웨터"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "cardigan",
+   "name": "카디건",
+   "match": [
+    "카디건"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "hoodie",
+   "name": "후드티",
+   "match": [
+    "후드티",
+    "후디"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "jacket",
+   "name": "재킷·블레이저",
+   "match": [
+    "재킷",
+    "자켓",
+    "블레이저",
+    "점퍼"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "coat",
+   "name": "코트",
+   "match": [
+    "코트"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "suit",
+   "name": "정장·셋업",
+   "match": [
+    "정장",
+    "수트",
+    "셋업",
+    "오피스"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "vest",
+   "name": "조끼",
+   "match": [
+    "조끼"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "dress",
+   "name": "원피스·드레스",
+   "match": [
+    "원피스",
+    "드레스"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "skirt",
+   "name": "치마",
+   "match": [
+    "스커트",
+    "치마"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "pants",
+   "name": "바지",
+   "match": [
+    "바지",
+    "슬랙스",
+    "팬츠",
+    "청바지"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "casual",
+   "name": "일상복",
+   "match": [
+    "일상복",
+    "캐주얼",
+    "외출복",
+    "평상복"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "preppy",
+   "name": "프레피",
+   "match": [
+    "프레피",
+    "교복풍"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "workwear",
+   "name": "작업복",
+   "match": [
+    "작업복",
+    "방진복",
+    "안전모",
+    "작업 조끼",
+    "공장",
+    "/factory/"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "sportswear",
+   "name": "운동복",
+   "match": [
+    "운동복",
+    "트레이닝",
+    "연습복",
+    "체육복"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "traditional",
+   "name": "전통 의상",
+   "match": [
+    "유카타",
+    "기모노",
+    "한복",
+    "고대풍"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "knight",
+   "name": "기사·갑옷",
+   "match": [
+    "기사",
+    "갑옷"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "mage",
+   "name": "마법사·로브",
+   "match": [
+    "마법사",
+    "로브"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "fairy",
+   "name": "요정",
+   "match": [
+    "요정"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "explorer",
+   "name": "탐험가·모험가",
+   "match": [
+    "탐험가",
+    "모험가"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "lancer",
+   "name": "창술사",
+   "match": [
+    "창술사"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "magical_girl",
+   "name": "마법소녀풍",
+   "match": [
+    "마법소녀"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "cape",
+   "name": "망토",
+   "match": [
+    "망토"
+   ]
+  },
+  {
+   "axis": "outfit",
+   "code": "boots",
+   "name": "부츠",
+   "match": [
+    "부츠"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "book",
+   "name": "책",
+   "match": [
+    "(?<!그림)책(?!상)",
+    "도서"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "notebook",
+   "name": "노트·메모",
+   "match": [
+    "노트(?!북)",
+    "메모",
+    "공책",
+    "클립보드"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "laptop",
+   "name": "노트북·태블릿",
+   "match": [
+    "노트북",
+    "태블릿",
+    "mes_tablet",
+    "teach_pendant"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "phone",
+   "name": "휴대폰",
+   "match": [
+    "휴대폰",
+    "스마트폰"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "cup",
+   "name": "컵·커피",
+   "match": [
+    "컵",
+    "머그",
+    "찻잔",
+    "커피",
+    "차를 "
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "bag",
+   "name": "가방",
+   "match": [
+    "가방"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "umbrella",
+   "name": "우산",
+   "match": [
+    "우산"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "flower",
+   "name": "꽃",
+   "match": [
+    "꽃"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "pen",
+   "name": "연필·붓",
+   "match": [
+    "연필",
+    "붓",
+    "펜(?!싱)"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "sketchbook",
+   "name": "스케치북·화판",
+   "match": [
+    "스케치북",
+    "화판",
+    "이젤",
+    "캔버스"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "sword",
+   "name": "검",
+   "match": [
+    "(?<![가-힣])검(?!은|정|사|게)",
+    "장검",
+    "(?<![가-힣])칼(?!라)"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "spear",
+   "name": "창",
+   "match": [
+    "창(?!가|밖|문|술사|작|의)",
+    "랜스"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "staff",
+   "name": "지팡이",
+   "match": [
+    "지팡이",
+    "스태프",
+    "완드"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "shield",
+   "name": "방패",
+   "match": [
+    "방패"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "hat",
+   "name": "모자",
+   "match": [
+    "모자",
+    "베레",
+    "헬멧"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "glasses",
+   "name": "안경",
+   "match": [
+    "안경",
+    "고글"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "ribbon",
+   "name": "리본·스카프",
+   "match": [
+    "리본",
+    "스카프",
+    "넥타이"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "chair",
+   "name": "의자·벤치",
+   "match": [
+    "의자",
+    "벤치",
+    "소파"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "desk",
+   "name": "책상",
+   "match": [
+    "책상"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "cat",
+   "name": "고양이",
+   "match": [
+    "고양이"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "lantern",
+   "name": "등불",
+   "match": [
+    "등불",
+    "랜턴",
+    "램프"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "map",
+   "name": "지도",
+   "match": [
+    "지도"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "wings",
+   "name": "날개",
+   "match": [
+    "날개"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "smile",
+   "name": "밝은 웃음",
+   "match": [
+    "웃",
+    "미소",
+    "신남",
+    "명랑",
+    "즐거",
+    "face_E01"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "calm",
+   "name": "차분함",
+   "match": [
+    "차분",
+    "조용",
+    "잔잔",
+    "평온",
+    "나른",
+    "face_E13"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "focused",
+   "name": "집중·진지",
+   "match": [
+    "집중",
+    "진지",
+    "무표정"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "playful",
+   "name": "장난스러움",
+   "match": [
+    "장난",
+    "유머",
+    "윙크"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "confident",
+   "name": "자신감",
+   "match": [
+    "자신감",
+    "당당"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "shy",
+   "name": "수줍음",
+   "match": [
+    "수줍",
+    "부끄"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "surprised",
+   "name": "놀람",
+   "match": [
+    "놀란",
+    "놀람",
+    "놀라",
+    "face_E04"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "sad",
+   "name": "슬픔",
+   "match": [
+    "슬픈",
+    "슬픔",
+    "눈물"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "night",
+   "name": "밤·별빛",
+   "match": [
+    "밤",
+    "별빛",
+    "달빛"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "sunset",
+   "name": "노을",
+   "match": [
+    "노을",
+    "석양",
+    "해질"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "sunlight",
+   "name": "햇살",
+   "match": [
+    "햇살",
+    "햇빛",
+    "한낮"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "rain",
+   "name": "비",
+   "match": [
+    "비 오",
+    "빗",
+    "비가"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "snow",
+   "name": "눈·겨울",
+   "match": [
+    "눈 내",
+    "눈이 내",
+    "겨울",
+    "설경"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "wind",
+   "name": "바람",
+   "match": [
+    "바람"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "fantasy",
+   "name": "판타지",
+   "match": [
+    "마법",
+    "판타지",
+    "요정",
+    "기사",
+    "모험"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "festival",
+   "name": "축제",
+   "match": [
+    "축제"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "indoor_room",
+   "name": "방·실내",
+   "match": [
+    "다다미방",
+    "방 안",
+    "방에",
+    "실내",
+    "거실",
+    "침실"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "office",
+   "name": "사무실",
+   "match": [
+    "사무실",
+    "오피스"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "cafe",
+   "name": "카페",
+   "match": [
+    "카페"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "street",
+   "name": "거리·도시",
+   "match": [
+    "거리를",
+    "거리에서",
+    "길거리",
+    "도시",
+    "골목",
+    "지하철"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "garden",
+   "name": "정원·숲",
+   "match": [
+    "정원",
+    "숲",
+    "공원",
+    "꽃밭",
+    "나무"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "sea",
+   "name": "바닷가",
+   "match": [
+    "바닷가",
+    "바다",
+    "해변"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "hot_spring",
+   "name": "온천",
+   "match": [
+    "온천"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "studio_white",
+   "name": "흰 바탕",
+   "match": [
+    "흰 바탕",
+    "흰 배경"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "cheering",
+   "name": "응원",
+   "match": [
+    "응원",
+    "pose_cheer"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "thinking",
+   "name": "생각하기",
+   "match": [
+    "생각",
+    "골똘",
+    "pose_think"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "explaining",
+   "name": "설명하기",
+   "match": [
+    "설명하",
+    "pose_explain"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "holding",
+   "name": "들고 있기",
+   "match": [
+    "[을를] 들고",
+    "든 채",
+    "[을를] 안고",
+    "[을를] 안은",
+    "pose_hold"
+   ],
+   "exclude": [
+    "다리를 들고",
+    "팔을 들고",
+    "발을 들고",
+    "무릎을 들고",
+    "손을 들고",
+    "팔을 안고",
+    "무릎을 안고"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "carrying",
+   "name": "나르기",
+   "match": [
+    "나르",
+    "옮기",
+    "carry_box"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "handing",
+   "name": "건네기",
+   "match": [
+    "건네",
+    "내민",
+    "내밀",
+    "handover"
+   ]
+  },
+  {
+   "axis": "pose",
+   "code": "handwash",
+   "name": "손 씻기",
+   "match": [
+    "손을 씻",
+    "hand_hygiene"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "tool",
+   "name": "공구·측정 도구",
+   "match": [
+    "공구",
+    "(?<!트)렌치",
+    "캘리퍼",
+    "돋보기",
+    "온도계",
+    "wrench",
+    "caliper",
+    "magnifier",
+    "thermometer"
+   ]
+  },
+  {
+   "axis": "prop",
+   "code": "box",
+   "name": "상자",
+   "match": [
+    "상자",
+    "택배",
+    "carry_box"
+   ]
+  },
+  {
+   "axis": "mood",
+   "code": "factory",
+   "name": "공장·현장",
+   "match": [
+    "공장",
+    "현장",
+    "클린룸",
+    "/factory/"
+   ]
+  }
+ ]
+}

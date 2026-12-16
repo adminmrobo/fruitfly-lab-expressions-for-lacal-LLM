@@ -1,10 +1,10 @@
-그림 설명: 참고 R115의 구도·포즈·화풍 — 스케치북을 끌어안은 여성이 회사 이름이 적힌 검은 그림자 손들에 둘러싸여 겁에 질린 풍자 일러스트
+그림 설명: 참고 R266의 구도·포즈·화풍 — 흰 배경 앞에 담담한 표정으로 서 있는 단발 여성의 거의 전신 애니풍 일러스트
 
-Illustration, square 1:1.
-Use the attached reference image 'R115.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 애니메이션 콘셉트 아트풍 2D 카툰, 길고 과장된 팔다리, 거친 연필 느낌 선, 브러시 질감, 탁한 적갈색·검정 위주의 절제된 색
+Illustration, tall vertical 9:16.
+Use the attached reference image 'R266.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): TV 애니메이션풍 셀 채색, 깔끔하고 가는 선, 단색 면과 한 단계 그림자, 채도 높은 빨강과 회색 대비
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 정사각형 화면, 인물 1명이 중앙에서 약간 왼쪽에 사선으로 서 있고 사방 아래쪽에서 뾰족한 그림자 손들이 뻗어 옴, 오른쪽 위에 제목 글씨 / 약간 위에서 내려다봄, 전신 / 두 팔로 스케치북과 연필을 가슴에 꽉 끌어안고 몸을 움츠림, 무릎을 모으고 하이힐로 뒤로 물러서는 듯 몸이 기울어짐 / 눈을 크게 뜨고 입을 벌린 채 겁에 질려 옆을 경계하는 표정 / 어두운 갈보라색 그라데이션 공간, 바닥 쪽에서 날카로운 검은 그림자 손들이 솟아오름 / 위쪽 가운데에서 인물을 비추는 약한 스포트라이트, 주변은 어둡게 깔린 불안하고 위협적인 분위기 / 소품: 스케치북, 연필, 귀걸이, 검은 민소매 상의와 미니스커트, 하이힐 부츠, 뾰족한 그림자 손 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 1인 중앙 배치, 세로로 긴 화면, 인물 왼쪽 뒤로 분홍색 그림자 실루엣 / 살짝 아래에서 올려다봄, 머리부터 정강이까지의 거의 전신 / 정면을 보고 똑바로 선 자세, 팔은 자연스럽게 내리고 오른손은 가볍게 쥠, 다리는 약간 벌림 / 무표정에 가까운 담담하고 살짝 멍한 표정, 정면 응시 / 흰 단색 배경과 분홍색 그림자 실루엣 / 오른쪽 앞 위에서 비추는 강한 빛, 왼쪽 뒤 벽에 선명한 그림자가 생기는 밝은 분위기 / 소품: 머리 리본, 백팩 어깨끈, 허리 벨트, 목 리본 타이, 검은 양말 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.

@@ -1,10 +1,10 @@
-그림 설명: 참고 R384의 구도·포즈·화풍 — 사무실 책상 앞 의자에 앉아 김이 나는 머그컵으로 커피를 마시는 여성의 옆모습
+그림 설명: 참고 R542의 구도·포즈·화풍 — 갈색 머리 인물이 세일러 성인 일상복 차림으로 그네를 타는 장면
 
-Illustration, vertical 2:3.
-Use the attached reference image 'R384.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
-Art style (from the reference, described in Korean): 애니메이션 셀 채색, 깔끔한 선, 부드러운 그라데이션과 광택 표현, 차가운 회색·남색 위주 색감
+Illustration, vertical 3:4.
+Use the attached reference image 'R542.jpg' ONLY for composition, camera, pose, mood and art style. Replace every person in it with our characters below; do not copy its faces, costumes, logos or any writing.
+Art style (from the reference, described in Korean): 반실사 애니 일러스트
 Match the attached character reference images exactly for every lab character (face shape, hair, colors, accessories and their exact count and side).
-Scene: 1인, 세로형 전신 구도. 인물은 중앙에서 약간 오른쪽, 왼쪽에 책상과 모니터, 뒤로 창문 / 눈높이에서 약간 아래, 측면 전신 / 의자에 다리를 모으고 앉아 한 손으로 머그컵을 입에 대고, 다른 팔은 책상 위에 올린 자세 / 차분하고 한숨 돌리는 듯한 무표정, 시선은 앞쪽 아래 / 도시 고층 빌딩이 보이는 큰 창이 있는 밝은 사무실 / 뒤쪽 창문에서 들어오는 밝은 자연광, 맑고 산뜻한 낮 분위기 / 소품: 김이 나는 흰 머그컵, 목걸이 사원증, 손목시계, 사무용 회전의자, 모니터, 파일 바인더 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
+Scene: 눈높이, 전신 / 그네에 앉아 줄을 잡음 / 소품: 그네, 목도리 (Korean description of the reference: keep this layout; people become our adult characters, outfits become modest adult everyday clothes in a similar color palette.)
 Characters:
   - Moa (adult intern in her twenties, long ash-beige wavy hair, EXACTLY ONE white frilled headband and ONE white ribbon over her LEFT ear (viewer's right side), amber eyes), wearing a modest adult outfit that fits the reference scene (similar colors; no school uniform, no logos)
 Keep the reference's own art style as described above.
