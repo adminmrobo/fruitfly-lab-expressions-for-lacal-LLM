@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연구소 식구 이미지 라이브러리 — 로컬 LLM·영상 제작용</title>
+<style>
+body{margin:0;background:#fff;color:#222;font-family:system-ui,-apple-system,"Noto Sans KR",sans-serif}
+header{padding:20px 16px 8px;max-width:1200px;margin:auto}
+h1{font-size:22px;margin:0 0 6px}
+p{margin:4px 0;color:#555;font-size:14px;line-height:1.5}
+.bar{position:sticky;top:0;background:#fff;border-bottom:1px solid #eee;padding:10px 16px;z-index:2}
+.bar .in{max-width:1200px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+select,input{font-size:14px;padding:6px 8px;border:1px solid #ccc;border-radius:6px;max-width:100%}
+#n{font-size:13px;color:#666}
+main{max-width:1200px;margin:auto;padding:12px 16px 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.c{border:1px solid #eee;border-radius:8px;overflow:hidden;cursor:pointer;background:#fafafa}
+.c img{width:100%;aspect-ratio:2/3;object-fit:contain;background:#fff;display:block}
+.c div{padding:6px 8px;font-size:12px;line-height:1.4}
+.c b{font-size:12px}
+dialog{max-width:920px;width:94vw;border:none;border-radius:10px;padding:0}
+dialog .w{display:flex;flex-wrap:wrap}
+dialog img{max-width:100%;max-height:80vh;flex:1 1 360px;object-fit:contain;background:#fff}
+dialog .t{flex:1 1 300px;padding:14px;font-size:13px}
+dialog pre{white-space:pre-wrap;font-size:12px;background:#f6f6f6;padding:8px;border-radius:6px;max-height:40vh;overflow:auto}
+button{font-size:13px;padding:6px 10px;border:1px solid #ccc;background:#fff;border-radius:6px;cursor:pointer}
+</style>
+</head>
+<body>
+<header>
+<h1>연구소 식구 이미지 라이브러리</h1>
+<p>로컬 LLM과 영상 제작에 쓰려고, 이미 만든 그림 가운데 <b>연구소 착장이 아닌 것만</b> 모았습니다. 새로 만든 그림은 없습니다. 그림을 누르면 원본 위치와 프롬프트를 볼 수 있습니다.</p>
+<p>글 · 안상선 ((주)M-Robo 대표) · <a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">저자 소개</a> · <a href="https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM">저장소</a></p>
+</header>
+<div class="bar"><div class="in">
+<select id="fc"><option value="">인물 전체</option></select>
+<select id="fs"><option value="">화풍 전체</option></select>
+<select id="fu"><option value="">쓰임 전체</option></select>
+<select id="fr"><option value="">원본 저장소 전체</option></select>
+<input id="q" placeholder="그림 설명에서 찾기">
+<span id="n"></span>
+</div></div>
+<main id="g"></main>
+<dialog id="d"><div class="w"><img id="di" alt=""><div class="t"><div id="dt"></div><pre id="dp"></pre><button id="cp" type="button">프롬프트 복사</button> <button id="cl" type="button">닫기</button></div></div></dialog>
+<script>
+let R=[];
+const $=id=>document.getElementById(id);
+function opts(id,key){const s=new Set();R.forEach(r=>r[key].split('·').forEach(v=>s.add(v)));[...s].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;$(id).appendChild(o)})}
+function show(){
+  const c=$('fc').value,s=$('fs').value,u=$('fu').value,rp=$('fr').value,q=$('q').value.trim();
+  const L=R.filter(r=>(!c||r.characters.split('·').includes(c))&&(!s||r.style===s)&&(!u||r.use===u)&&(!rp||r.source_repo===rp)&&(!q||r.alt.includes(q)));
+  $('n').textContent=L.length+'장';
+  $('g').innerHTML=L.map(r=>`<div class="c" data-id="${r.id}"><img loading="lazy" src="${r.image}" alt="${(r.alt||r.characters).replace(/"/g,'&quot;')}"><div><b>${r.id}</b> · ${r.characters}<br>${r.style} · ${r.use}</div></div>`).join('');
+}
+async function open1(id){
+  const r=R.find(x=>x.id===id);$('di').src=r.image;$('di').alt=r.alt;
+  $('dt').innerHTML=`<b>${r.id}</b> · ${r.characters} · ${r.style} · ${r.use}<br>${r.alt||''}<br>원본: <a href="${r.source_url}" target="_blank">${r.source_repo}/${r.source_path}</a>`;
+  $('dp').textContent=r.prompt?await (await fetch(r.prompt)).text():'(프롬프트 없음)';
+  $('d').showModal();
+}
+fetch('catalog.json').then(x=>x.json()).then(j=>{R=j;opts('fc','characters');opts('fs','style');opts('fu','use');opts('fr','source_repo');show()});
+['fc','fs','fu','fr'].forEach(i=>$(i).onchange=show);$('q').oninput=show;
+$('g').onclick=e=>{const c=e.target.closest('.c');if(c)open1(c.dataset.id)};
+$('cl').onclick=()=>$('d').close();
+$('cp').onclick=()=>{try{navigator.clipboard.writeText($('dp').textContent)}catch(e){}};
+</script>
+</body>
+</html>
