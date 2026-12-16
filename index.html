@@ -62,7 +62,7 @@ nav .in{max-width:1360px;margin:0 auto;padding:12px 32px;display:flex;gap:10px;a
 .filters button:disabled{color:#c9c4bd;cursor:default;text-decoration:line-through}
 
 main{max-width:1360px;margin:0 auto;padding:8px 32px 80px}
-.charhead{display:grid;grid-template-columns:160px 1fr auto;gap:24px;align-items:center;padding:28px 0 8px}
+.charhead{display:grid;grid-template-columns:170px 1fr auto;gap:24px;align-items:center;padding:28px 0 8px}
 .charhead .face{width:160px;height:160px;object-fit:contain;background:var(--panel);border:1px solid var(--line);border-radius:12px;display:block}
 .charhead h2{margin:0 0 4px;font-size:26px}
 .charhead h2 .rno{font-family:var(--mono);font-size:13px;color:var(--mute);font-weight:500;margin-right:8px;vertical-align:middle}
@@ -130,6 +130,53 @@ dialog::backdrop{background:rgba(20,18,22,.55)}
 .nav2{display:flex;gap:8px;margin-top:18px}
 .nav2 button{flex:1;border:1px solid var(--line);background:var(--panel);font:inherit;padding:8px;border-radius:8px;cursor:pointer}
 footer{max-width:1360px;margin:0 auto;padding:0 32px 40px;color:var(--mute);font-size:13px}
+/* 인물 소개 카드 */
+.cast{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:26px}
+.cc{position:relative;border:0;border-radius:20px;padding:0;cursor:pointer;text-align:left;font:inherit;color:var(--fg);background:linear-gradient(160deg,var(--c2) 0%,#fff 78%);box-shadow:0 1px 0 rgba(0,0,0,.04),inset 0 0 0 1.5px color-mix(in oklab,var(--c1) 35%,transparent);overflow:hidden;transition:transform .2s,box-shadow .2s}
+.cc:hover,.cc:focus-visible{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 14px 30px color-mix(in oklab,var(--c1) 28%,transparent),inset 0 0 0 2px var(--c1)}
+.cc .fan{position:relative;height:210px;margin:18px 14px 0}
+.cc .fan img{position:absolute;top:0;left:50%;width:46%;aspect-ratio:3/4;object-fit:cover;object-position:50% 15%;background:#fff;border:5px solid #fff;border-bottom-width:16px;border-radius:4px;box-shadow:0 6px 16px rgba(0,0,0,.14);transition:transform .35s cubic-bezier(.2,.9,.3,1.2)}
+.cc .fan img:nth-child(1){transform:translateX(-50%) translateX(-34%) rotate(-9deg) translateY(10px)}
+.cc .fan img:nth-child(2){transform:translateX(-50%) translateX(34%) rotate(8deg) translateY(12px)}
+.cc .fan img:nth-child(3){transform:translateX(-50%) rotate(-1deg);z-index:2}
+.cc:hover .fan img:nth-child(1){transform:translateX(-50%) translateX(-58%) rotate(-15deg) translateY(4px)}
+.cc:hover .fan img:nth-child(2){transform:translateX(-50%) translateX(58%) rotate(14deg) translateY(6px)}
+.cc:hover .fan img:nth-child(3){transform:translateX(-50%) rotate(2deg) translateY(-6px) scale(1.04)}
+.cc .bd{padding:10px 16px 16px}
+.cc .nm{display:flex;align-items:baseline;gap:8px;font-size:22px;font-weight:700}
+.cc .nm small{font-family:var(--mono);font-size:11px;font-weight:400;color:var(--mute);letter-spacing:.04em}
+.cc .nm::after{content:"";flex:1;height:3px;border-radius:3px;background:linear-gradient(90deg,var(--c1),transparent);align-self:center}
+.cc .line{font-size:13.5px;color:var(--mute);margin:4px 0 8px;min-height:40px;line-height:1.5}
+.cc .mt{display:flex;flex-wrap:wrap;gap:4px}
+.cc .mt span{font-size:11.5px;padding:2px 8px;border-radius:999px;background:#fff;border:1px solid color-mix(in oklab,var(--c1) 30%,var(--line));color:var(--fg)}
+.cc .mt b{font-family:var(--mono);font-size:11px;background:var(--c1);color:#fff;padding:2px 8px;border-radius:999px;font-weight:600}
+.cc .sticker{position:absolute;top:12px;right:12px;z-index:3;font-family:var(--mono);font-size:10.5px;background:var(--c1);color:#fff;padding:3px 8px;border-radius:999px;transform:rotate(6deg)}
+.cast2{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.mini{display:flex;align-items:center;gap:10px;border:0;border-radius:14px;padding:7px 14px 7px 7px;cursor:pointer;font:inherit;color:var(--fg);background:linear-gradient(120deg,var(--c2),#fff);box-shadow:inset 0 0 0 1.5px color-mix(in oklab,var(--c1) 30%,transparent);transition:transform .15s}
+.mini:hover{transform:translateY(-2px) rotate(-1deg)}
+.mini img,.mini .q{width:40px;height:40px;border-radius:10px;object-fit:cover;object-position:50% 15%;background:#fff}
+.mini .q{display:flex;align-items:center;justify-content:center;background:#1b1a2e;color:#fff;font-family:var(--mono)}
+.mini span{font-weight:600}.mini small{display:block;font-weight:400;font-family:var(--mono);font-size:11px;color:var(--mute)}
+/* 인물 소개란 */
+.charhead{background:linear-gradient(120deg,var(--c2,#fff),#fff 70%);border-radius:20px;padding:22px 24px!important;margin-top:24px;box-shadow:inset 0 0 0 1.5px color-mix(in oklab,var(--c1,#ccc) 30%,transparent)}
+.charhead .polas{position:relative;width:170px;height:190px}
+.charhead .polas img{position:absolute;width:108px;aspect-ratio:3/4;object-fit:cover;object-position:50% 15%;background:#fff;border:4px solid #fff;border-bottom-width:13px;border-radius:3px;box-shadow:0 5px 14px rgba(0,0,0,.15)}
+.charhead .polas img:nth-child(1){left:0;top:16px;transform:rotate(-10deg)}
+.charhead .polas img:nth-child(2){left:58px;top:20px;transform:rotate(9deg)}
+.charhead .polas img:nth-child(3){left:28px;top:0;transform:rotate(-1deg);z-index:2}
+.charhead h2{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap}
+.charhead h2 .hl{background:linear-gradient(transparent 60%,var(--hl,var(--c2,#eee)) 60%);padding:0 3px}
+.dice{margin-top:12px;border:0;background:var(--c1,var(--fg));color:#fff;font:inherit;font-weight:600;font-size:14px;padding:8px 16px;border-radius:999px;cursor:pointer;box-shadow:0 4px 0 color-mix(in oklab,var(--c1,#000) 60%,#000);transition:transform .1s}
+.dice:active{transform:translateY(3px);box-shadow:0 1px 0 color-mix(in oklab,var(--c1,#000) 60%,#000)}
+.dice.roll{animation:wob .5s}
+@keyframes wob{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+.card:hover{transform:translateY(-3px) rotate(-.6deg)}
+.card:nth-child(even):hover{transform:translateY(-3px) rotate(.6deg)}
+@media (max-width:980px){.cast{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){
+  .cc .fan{height:150px;margin:12px 8px 0}.cc .nm{font-size:18px}.cc .line{font-size:12.5px;min-height:0}.cc .bd{padding:8px 12px 12px}
+  .charhead .polas{width:120px;height:140px}.charhead .polas img{width:76px}.charhead .polas img:nth-child(2){left:40px}.charhead .polas img:nth-child(3){left:20px}
+}
 @media (max-width:760px){
   h1{font-size:27px}
   .charhead{grid-template-columns:96px 1fr}.charhead .face{width:96px;height:96px}.links{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}
@@ -154,7 +201,9 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   <h1>연구소 식구 이미지 라이브러리</h1>
   <p class="lede">로컬 그림 모델(Qwen 등)과 영상 제작에 쓰려고, 이미 만든 그림 가운데 <b>연구소 착장이 아닌 것만</b> 모았습니다. 새로 만든 그림은 없습니다. <b>인물 → 쓰임 → 화풍</b> 순서로 고르고, <b>#동작 #착장 #소품 #분위기</b> 해시태그로 더 좁힐 수 있습니다. 0장인 갈래는 지우지 않고 '없음'으로 남겨 빈 곳이 보이게 했습니다. 카드를 누르면 그 그림을 만든 프롬프트와 원본 위치를 볼 수 있습니다.</p>
   <div class="stats" id="stats"></div>
-  <details class="ov" id="ovbox" open>
+  <section class="cast" id="cast" aria-label="모델 소개"></section>
+  <div class="cast2" id="cast2"></div>
+  <details class="ov" id="ovbox">
     <summary>Overview · 인물 × 쓰임<span>숫자를 누르면 그 묶음으로 갑니다. 인물 줄은 혼자 나온 그림만 셉니다.</span></summary>
     <div class="tbl"><table id="mx"></table></div>
   </details>
@@ -194,6 +243,19 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 
 <script>
 const PAGE=12;
+// 인물 색과 소개(정본 fruitfly-lab-expressions의 설명에서 연구소 착장 이야기는 뺐다)
+const CAST={
+ haru:{hl:'#f9c5d6',c1:'#e0688f',c2:'#fde4ec',no:'No.001',line:'실제로 일을 다 하는 연구원. 꼼꼼한 실험과 기록 담당이에요.',badge:'분홍 × 남색'},
+ sia:{hl:'#d3d7df',c1:'#5b6475',c2:'#e9ebf0',no:'No.005',line:'조용하고 꼼꼼한 인턴. 끝까지 지켜보다가… 가끔 하품하고 잠들어요.',badge:'흑발 · 은 귀걸이'},
+ moa:{hl:'#f5d9a4',c1:'#c98a2b',c2:'#fbefd9',no:'No.006',line:'상냥한 인턴. 화분 돌보기·차 내리기·기록 모으기, 응원 목소리는 제일 커요.',badge:'애쉬 베이지 · 호박색 눈'},
+ teacher:{hl:'#f7d54a',c1:'#2f3f73',c2:'#fff3c4',no:'Teacher',line:'드로잉 교실 선생님이자 모델. 왼쪽 귀에 노란 연필을 꽂고 다녀요.',badge:'남색 단발 · 노란 연필'},
+ doctor:{hl:'#b5e3df',c1:'#1f8a8a',c2:'#ddf2f0',no:'Prof.',line:'자신만만한 과학자. 이론과 큰소리로 판단해요.'},
+ x1:{c1:'#e06a9a',c2:'#ebe8f4',no:'No.007',line:'정체 미공개 — 사이드 포니테일과 분홍 리본만 보여요.'},
+ x2:{c1:'#2aa6a0',c2:'#ebe8f4',no:'No.008',line:'정체 미공개 — 베레모와 안경의 청록 반사만 보여요.'},
+ x3:{c1:'#d9a400',c2:'#ebe8f4',no:'No.009',line:'정체 미공개 — 고양이 귀 후드와 노란 방울만 보여요.'},
+ group:{hl:'#ddd0f3',c1:'#8a63c9',c2:'#f0e9fb',no:'Together',line:'두 명 이상이 함께 나오는 장면.'},
+};
+let REP3={};
 const EN={haru:'Haru',sia:'Sia',moa:'Moa',teacher:'Drawing Teacher',doctor:'Professor',x1:'Unreleased X1',x2:'Unreleased X2',x3:'Unreleased X3',group:'Together',all:'All'};
 let R=[],T=null,F=null,list=[],idx=0;
 let st={who:'',use:'',style:'',tags:[]};let TN={},TA={},openAx={};
@@ -226,6 +288,22 @@ function matrix(){
   });
   $('#mx').innerHTML=h;
 }
+function theme(){
+  const k=st.who&&CAST[st.who]?st.who:null,de=document.documentElement.style;
+  if(k){de.setProperty('--hl',CAST[k].hl||CAST[k].c2);de.setProperty('--c1',CAST[k].c1);de.setProperty('--c2',CAST[k].c2);de.setProperty('--accent',CAST[k].c1);de.setProperty('--accent-soft',CAST[k].c2);}
+  else{['--hl','--c1','--c2','--accent','--accent-soft'].forEach(v=>de.removeProperty(v));}
+}
+function topTags(code,n){const cnt={};R.filter(r=>r.branch===code).forEach(r=>tagList(r).forEach(t=>{if(!t.startsWith('outfit:'))cnt[t]=(cnt[t]||0)+1}));return Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,n).map(x=>'#'+TN[x[0]])}
+function castCards(){
+  const big=['haru','sia','moa','teacher'];
+  $('#cast').innerHTML=big.map(k=>{const n=node(k),c=CAST[k];
+    return `<button class="cc" type="button" data-who="${k}" style="--c1:${c.c1};--c2:${c.c2}"><span class="sticker">${n.count}장</span>
+      <div class="fan">${(REP3[k]||[]).map(r=>`<img src="${r.image}" alt="" loading="lazy">`).join('')}</div>
+      <div class="bd"><div class="nm">${esc(n.name)} <small>${c.no}</small></div><div class="line">${esc(c.line)}</div>
+      <div class="mt">${c.badge?`<b>${esc(c.badge)}</b>`:''}${topTags(k,3).map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></button>`}).join('');
+  $('#cast2').innerHTML=['doctor','x1','x2','x3','group'].map(k=>{const n=node(k),c=CAST[k],r=REP[k];
+    return `<button class="mini" type="button" data-who="${k}" style="--c1:${c.c1};--c2:${c.c2}">${/^x/.test(k)?`<span class="q">?</span>`:`<img src="${r?r.image:''}" alt="" loading="lazy">`}<span>${esc(n.name)}<small>${c.no} · ${n.count}장</small></span></button>`}).join('');
+}
 function avatar(code){const r=REP[code];return r?`<img src="${r.image}" alt="" loading="lazy">`:`<span class="dot">${code==='all'?'∗':'?'}</span>`}
 function nav(){
   $('#chars').innerHTML=`<button class="chip${!st.who?' on':''}" data-who="">${`<span class="dot">∗</span>`}전체 <span class="n">${T.total}</span></button>`+
@@ -236,24 +314,25 @@ function nav(){
     F.use.map(u=>`<button class="${st.use===u.code?'on':''}" data-use="${u.code}" ${cnt[u.code]?'':'disabled title="없음"'}>${esc(u.name)}<i>${cnt[u.code]||0}</i></button>`).join('');
 }
 function head(){
-  const c=st.who?node(st.who):null, r=REP[st.who||'all'];
+  const c=st.who?node(st.who):null,K=c&&CAST[c.code];
   const B=base();
   const styles=new Set(B.map(x=>x.style_code)).size;
-  let title,alias,desc,no='';
+  let title,alias,desc,no='',line='';
   if(c){
-    title=c.name; no=/^x/.test(c.code)?`No.00${c.code[1]*1+6}`:'';
+    title=c.name; no=K?K.no:'';line=K?K.line:'';
     const along=c.code==='group'?0:R.filter(x=>x.branch==='group'&&x.character_codes.includes(c.code)).length;
     alias=`${EN[c.code]} · 혼자 나온 그림 ${c.count}장`+(along?` · 다른 식구와 함께 ${along}장`:'');
     const usesHave=c.uses.filter(u=>u.count).length, usesMiss=c.uses.filter(u=>!u.count).map(u=>u.name);
-    desc=c.code==='group'?'두 명 이상이 함께 나오는 그림입니다. 장면 키프레임과 함께 선 동작 포즈가 많습니다.':
-      `쓰임 ${usesHave}/${F.use.length}종이 있습니다.`+(usesMiss.length?` 아직 없는 쓰임: ${usesMiss.join(', ')}.`:'');
+    desc=`쓰임 ${usesHave}/${F.use.length}종이 있습니다.`+(usesMiss.length?` 아직 없는 쓰임: ${usesMiss.join(', ')}.`:'');
     if(st.use) desc=`${nm('use',st.use)} ${B.length}장 · 화풍 ${styles}종. `+desc;
   }else{
     title='전체'; alias=`All · ${T.total}장 · 인물 갈래 ${T.tree.length}개`;
-    desc='인물별로 12장씩 먼저 보여 줍니다. 위의 인물 칩이나 현황표 숫자를 누르면 그 인물·쓰임으로 들어갑니다.';
+    desc='위의 모델 카드나 인물 칩을 누르면 그 인물로 들어갑니다. 아래는 인물별로 12장씩 먼저 보여 줍니다.';
   }
-  $('#head').innerHTML=`${r?`<img class="face" src="${r.image}" alt="${esc(title)} 대표 그림">`:'<span></span>'}
-    <div><h2>${no?`<span class="rno">${no}</span>`:''}${esc(title)}${st.use?` <span style="color:var(--mute);font-weight:400;font-size:18px">› ${esc(nm('use',st.use))}${st.style?' › '+esc(nm('style',st.style)):''}</span>`:''}</h2><div class="alias">${esc(alias)}</div><p>${esc(desc)}</p></div>
+  const pics=(c?REP3[c.code]:[REP3.haru&&REP3.haru[2],REP3.sia&&REP3.sia[2],REP3.moa&&REP3.moa[2]])||[];
+  $('#head').innerHTML=`<div class="polas">${pics.filter(Boolean).map(r=>`<img src="${r.image}" alt="" loading="lazy">`).join('')}</div>
+    <div><h2>${no?`<span class="rno">${esc(no)}</span>`:''}<span class="hl">${esc(title)}</span>${st.use?` <span style="color:var(--mute);font-weight:400;font-size:18px">› ${esc(nm('use',st.use))}${st.style?' › '+esc(nm('style',st.style)):''}</span>`:''}</h2><div class="alias">${esc(alias)}</div>${line?`<p>${esc(line)}</p>`:''}<p style="color:var(--mute);font-size:14px">${esc(desc)}</p>
+    <button class="dice" type="button" id="dice">🎲 한 장 뽑기</button></div>
     <div class="links"><a href="taxonomy.json">taxonomy.json</a><a href="catalog.json">catalog.json</a><a href="https://github.com/adminmrobo/fruitfly-lab-expressions-for-lacal-LLM/blob/main/AGENTS.md">AGENTS.md</a></div>`;
 }
 function base(){return R.filter(r=>(!st.who||r.branch===st.who)&&(!st.use||r.use_code===st.use))}
@@ -277,7 +356,7 @@ function tagbox(){
   $('#tagbox').innerHTML=h;
 }
 function render(){
-  stats();matrix();nav();head();
+  theme();stats();matrix();nav();head();castCards();
   const B=base(),cnt={};B.forEach(r=>cnt[r.style_code]=(cnt[r.style_code]||0)+1);
   $('#styles').innerHTML=`<button class="${!st.style?'on':''}" data-style="">전체<i>${B.length}</i></button>`+
     F.style.filter(s=>cnt[s.code]).map(s=>`<button class="${st.style===s.code?'on':''}" data-style="${s.code}">${esc(shortStyle(s.name))}<i>${cnt[s.code]}</i></button>`).join('');
@@ -326,6 +405,7 @@ $('#xclose').onclick=()=>dlg.close();
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 document.addEventListener('keydown',e=>{if(!dlg.open)return;if(e.key==='ArrowRight')openDlg(idx+1);if(e.key==='ArrowLeft')openDlg(idx-1)});
 document.addEventListener('click',e=>{
+  if(e.target.closest('#dice')){const b=e.target.closest('#dice');b.classList.remove('roll');void b.offsetWidth;b.classList.add('roll');if(list.length)setTimeout(()=>openDlg(Math.floor(Math.random()*list.length)),380);return}
   const tg=e.target.closest('[data-tag],[data-ax],#tclear');
   if(tg){if(tg.id==='tclear'){go({who:st.who,use:st.use,style:st.style,tags:[]});return}
     if(tg.dataset.ax){openAx[tg.dataset.ax]=1;tagbox();return}
@@ -335,7 +415,7 @@ document.addEventListener('click',e=>{
   if(t.classList.contains('card')){openDlg(+t.dataset.i);return}
   if(t.classList.contains('more')){const g=$('#out')._groups[+t.dataset.g][1];t.previousElementSibling.innerHTML=g.map(card).join('');t.remove();return}
   if(t.dataset.style!==undefined){go({who:st.who,use:st.use,style:t.dataset.style});return}
-  if(t.dataset.who!==undefined){go({who:t.dataset.who,use:t.dataset.use||''});if(t.tagName==='TD')document.querySelector('nav.bar').scrollIntoView({behavior:'smooth'});return}
+  if(t.dataset.who!==undefined){go({who:t.dataset.who,use:t.dataset.use||''});if(t.tagName==='TD'||t.closest('#cast,#cast2'))document.querySelector('#main').scrollIntoView({behavior:'smooth'});return}
   if(t.dataset.use!==undefined){go({who:st.who,use:t.dataset.use});return}
 });
 $('#fr').onchange=render;$('#q').oninput=render;
@@ -353,6 +433,11 @@ if(matchMedia('(max-width:760px)').matches)$('#ovbox').open=false;
 Promise.all([fetch('catalog.json').then(x=>x.json()),fetch('taxonomy.json').then(x=>x.json())]).then(([c,t])=>{
   R=c;T=t;F=t.facets;T.hashtags.forEach(ax=>ax.tags.forEach(x=>{TN[ax.code+':'+x.code]=x.name}));
   // 칩·머리 그림: 그 갈래의 착장·셀 그림 중 첫 장(없으면 첫 장)
+  T.tree.forEach(n=>{const g=R.filter(r=>r.branch===n.code&&r.height>=r.width),seen=new Set(),pick=[];
+    const pref=g.filter(r=>r.use_code==='outfit'&&r.style_code==='cel').concat(g.filter(r=>r.style_code!=='pixel'),g);
+    for(const r of pref){if(pick.length>=3)break;if(pick.includes(r)||seen.has(r.source_repo+(pick.length<2?'':'x')))continue;seen.add(r.source_repo);pick.push(r)}
+    for(const r of pref){if(pick.length>=3)break;if(!pick.includes(r))pick.push(r)}
+    REP3[n.code]=(T.cast&&T.cast[n.code])?T.cast[n.code].map(id=>R.find(r=>r.id===id)).filter(Boolean):pick;});
   T.tree.forEach(n=>{const g=R.filter(r=>r.branch===n.code);REP[n.code]=g.find(r=>r.use_code==='outfit'&&r.style_code==='cel'&&r.height>=r.width)||g.find(r=>r.height>=r.width)||g[0]});
   [...new Set(R.map(r=>r.source_repo))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v;$('#fr').appendChild(o)});
   readHash();render();
