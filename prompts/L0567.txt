@@ -1,0 +1,7 @@
+Illustration, wide 16:9.
+Art style: high-quality anime illustration, clean confident lineart, two-tone cel shading with a darker second shadow only in the deepest folds, natural adult proportions.
+Match the attached reference images exactly (face, hair, colors, accessories). All characters are adults in their early twenties (the Professor is an adult man); modest outfits exactly as described.
+Three panels of the same upper-body portrait: 1) Haru (adult lab assistant, long straight pink hair with navy streaks and a thick navy streak down the center of the bangs, two round hair buns on top, small ahoge, big blue eyes), wearing lavender hoodie with white drawstrings over a white t-shirt, open white knee-length lab coat, rolled-up jeans, lavender sneakers; 2) the same image with only the clothing area (torso and arms) covered by a semi-transparent orange overlay with slightly soft edges, the face, hair buns and navy streaks clearly outside the overlay; 3) the result: identical face and hair, but the hoodie and lab coat replaced by a camel knit cardigan over a white blouse.
+Face and hair must be pixel-identical in all three panels. No labels.
+Plain off-white studio background or a bright clean lab interior.
+No text, no letters, no numbers, no logos, no watermark, no revealing clothing, not childlike, no school uniform, not resembling any famous anime character.

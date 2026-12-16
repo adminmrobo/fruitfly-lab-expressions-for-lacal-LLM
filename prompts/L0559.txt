@@ -1,0 +1,1 @@
+Same image. Change only: draw every fold with a dark line and remove all fold shadows. Still no text.

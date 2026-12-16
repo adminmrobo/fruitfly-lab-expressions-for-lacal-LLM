@@ -1,0 +1,4 @@
+1) 하루 그림(예: 앞 시리즈의 애니풍 기준 전신)을 올립니다.
+2) 수정 붓으로 몸통과 팔만 칠합니다. 얼굴·머리 번·남색 줄은 피하고, 옷보다 조금 넉넉하게.
+3) 프롬프트: camel knit cardigan over a white blouse, red and navy plaid bow tie, soft thick knit with broad rounded folds, light from the upper left. Keep the face and hair unchanged.
+4) 결과가 이음매를 보이면 칠한 영역을 조금 넓히거나 경계를 흐리게 해 다시.
