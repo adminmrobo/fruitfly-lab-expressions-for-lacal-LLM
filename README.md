@@ -42,7 +42,7 @@ images/group/              여러 명이 함께 나오는 그림
 prompts/L0001.txt          그 그림을 만든 프롬프트
 catalog.csv / catalog.json 번호·인물·화풍·쓰임·분류 코드·그림 주소·원본 위치·그림 설명
 taxonomy.json              분류 체계(인물 → 쓰임 → 화풍)와 갈래별 장수, 0장인 갈래 포함
-index.html                 현황표와 분류 나무로 골라 보는 페이지
+index.html                 표정 라이브러리(fruitfly-lab-expressions)와 같은 디자인의 고르기 페이지
 AGENTS.md / llms.txt       다른 AI가 이 라이브러리를 쓰는 법
 tools/pick_refs.py         조건으로 참고 그림·프롬프트를 골라 작업 폴더를 만드는 스크립트
 tools/build_taxonomy.py    catalog.json에서 분류 코드와 taxonomy.json을 다시 만드는 스크립트
