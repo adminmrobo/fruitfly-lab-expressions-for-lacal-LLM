@@ -208,7 +208,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 <header class="top">
   <div class="eyebrow">Fruit Fly Lab · Image Library for Local LLM v1.2</div>
   <h1>연구소 식구 이미지 라이브러리</h1>
-  <p class="lede">로컬 그림 모델(Qwen 등)과 영상 제작에 쓰려고, 이미 만든 그림 가운데 <b>연구소 착장이 아닌 것만</b> 모았습니다. 새로 만든 그림은 없습니다. <b>인물 → 쓰임 → 화풍</b> 순서로 고르고, <b>#동작 #착장 #소품 #분위기</b> 해시태그로 더 좁힐 수 있습니다. <b style="color:#0f766e">LOCAL · Qwen 2.1</b> 라벨이 붙은 그림은 로컬 서버(ComfyUI)에서 Qwen-Image-2.1로 만든 그림입니다(drawing_lab_16 갤러리). 0장인 갈래는 지우지 않고 '없음'으로 남겨 빈 곳이 보이게 했습니다. 카드를 누르면 그 그림을 만든 프롬프트와 원본 위치를 볼 수 있습니다.</p>
+  <p class="lede">로컬 그림 모델(Qwen 등)과 영상 제작에 쓰려고, 이미 만든 그림 가운데 <b>연구소 착장이 아닌 것만</b> 모았습니다. 새로 만든 그림은 없습니다. <b>인물 → 쓰임 → 화풍</b> 순서로 고르고, <b>#동작 #착장 #소품 #분위기</b> 해시태그로 더 좁힐 수 있습니다. <b style="color:#0f766e">LOCAL · Qwen 2.1</b> 라벨이 붙은 그림은 로컬 서버(ComfyUI)에서 Qwen-Image-2.1로 만든 그림입니다(drawing_lab_16 갤러리, ai_series_03 7-8 수영복). 0장인 갈래는 지우지 않고 '없음'으로 남겨 빈 곳이 보이게 했습니다. 카드를 누르면 그 그림을 만든 프롬프트와 원본 위치를 볼 수 있습니다.</p>
   <div class="stats" id="stats"></div>
   <section class="cast" id="cast" aria-label="모델 소개"></section>
   <div class="cast2" id="cast2"></div>
@@ -234,7 +234,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
   <div class="tagbox" id="tagbox"></div>
   <div class="sub">
     <span class="lab">더 좁히기</span>
-    <button type="button" class="engbtn" id="engbtn" title="drawing_lab_16 갤러리 — 로컬 Qwen-Image-2.1로 만든 그림">🖥 로컬 Qwen 2.1로 만든 그림만 <i id="engn"></i></button>
+    <button type="button" class="engbtn" id="engbtn" title="drawing_lab_16 갤러리·ai_series_03 수영복 — 로컬 Qwen-Image-2.1로 만든 그림">🖥 로컬 Qwen 2.1로 만든 그림만 <i id="engn"></i></button>
     <select id="fr"><option value="">원본 저장소 전체</option></select>
     <input id="q" placeholder="그림 설명에서 찾기">
     <span class="cnt" id="n"></span>
@@ -312,7 +312,7 @@ function castCards(){
       <div class="bd"><div class="nm">${esc(n.name)} <small>${c.no}</small></div><div class="line">${esc(c.line)}</div>
       <div class="mt">${c.badge?`<b>${esc(c.badge)}</b>`:''}${topTags(k,3).map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></button>`}).join('');
   const nl=R.filter(r=>r.engine==='qwen-image-2.1').length;
-  $('#cast2').innerHTML=`<button class="mini local" type="button" id="locgo"><span class="q">🖥</span><span>로컬 Qwen 2.1 갤러리<small>drawing_lab_16 · ${nl}장</small></span></button>`+['doctor','x1','x2','x3','group'].map(k=>{const n=node(k),c=CAST[k],r=REP[k];
+  $('#cast2').innerHTML=`<button class="mini local" type="button" id="locgo"><span class="q">🖥</span><span>로컬 Qwen 2.1 갤러리<small>drawing_lab_16 · ai_series_03 · ${nl}장</small></span></button>`+['doctor','x1','x2','x3','group'].map(k=>{const n=node(k),c=CAST[k],r=REP[k];
     return `<button class="mini" type="button" data-who="${k}" style="--c1:${c.c1};--c2:${c.c2}">${/^x/.test(k)?`<span class="q">?</span>`:`<img src="${r?r.image:''}" alt="" loading="lazy">`}<span>${esc(n.name)}<small>${c.no} · ${n.count}장</small></span></button>`}).join('');
 }
 function avatar(code){const r=REP[code];return r?`<img src="${r.image}" alt="" loading="lazy">`:`<span class="dot">${code==='all'?'∗':'?'}</span>`}

@@ -5,7 +5,7 @@
   "style"
  ],
  "note": "인물 갈래는 그 인물 혼자 나온 그림만 센다. 두 명 이상 나온 그림은 '여러 명' 갈래에 있다. 0장인 갈래는 지우지 않고 count 0으로 둔다(없으면 채우지 않는다).",
- "total": 1255,
+ "total": 1287,
  "facets": {
   "character": [
    {
@@ -101,7 +101,7 @@
    {
     "code": "qwen-image-2.1",
     "name": "Qwen-Image-2.1 · 로컬",
-    "count": 275
+    "count": 307
    },
    {
     "code": "",
@@ -114,17 +114,17 @@
   {
    "code": "haru",
    "name": "하루",
-   "count": 279,
+   "count": 287,
    "uses": [
     {
      "code": "outfit",
      "name": "착장",
-     "count": 92,
+     "count": 100,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 68
+       "count": 76
       },
       {
        "code": "pixel",
@@ -244,17 +244,17 @@
   {
    "code": "sia",
    "name": "시아",
-   "count": 378,
+   "count": 386,
    "uses": [
     {
      "code": "outfit",
      "name": "착장",
-     "count": 93,
+     "count": 101,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 69
+       "count": 77
       },
       {
        "code": "semi_real",
@@ -399,17 +399,17 @@
   {
    "code": "moa",
    "name": "모아",
-   "count": 321,
+   "count": 329,
    "uses": [
     {
      "code": "outfit",
      "name": "착장",
-     "count": 87,
+     "count": 95,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 63
+       "count": 71
       },
       {
        "code": "semi_real",
@@ -546,17 +546,17 @@
   {
    "code": "teacher",
    "name": "작화선생",
-   "count": 67,
+   "count": 75,
    "uses": [
     {
      "code": "outfit",
      "name": "착장",
-     "count": 43,
+     "count": 51,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 43
+       "count": 51
       }
      ],
      "missing_styles": [
@@ -1196,7 +1196,7 @@
     {
      "code": "standing",
      "name": "서기",
-     "count": 61
+     "count": 77
     },
     {
      "code": "sitting",
@@ -1206,7 +1206,7 @@
     {
      "code": "walking",
      "name": "걷기",
-     "count": 25
+     "count": 41
     },
     {
      "code": "running",
@@ -1484,6 +1484,11 @@
      "code": "boots",
      "name": "부츠",
      "count": 5
+    },
+    {
+     "code": "swimwear",
+     "name": "수영복",
+     "count": 32
     }
    ],
    "untagged": 881
@@ -1618,7 +1623,7 @@
      "count": 8
     }
    ],
-   "untagged": 1059
+   "untagged": 1091
   },
   {
    "code": "mood",
@@ -1733,6 +1738,11 @@
      "code": "sea",
      "name": "바닷가",
      "count": 7
+    },
+    {
+     "code": "pool",
+     "name": "수영장",
+     "count": 32
     },
     {
      "code": "hot_spring",

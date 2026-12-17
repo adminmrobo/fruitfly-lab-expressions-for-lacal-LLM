@@ -44509,5 +44509,1253 @@
   },
   "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/haru/L1259.webp",
   "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1259.txt"
+ },
+ {
+  "id": "L1260",
+  "image": "images/haru/L1260.webp",
+  "characters": "하루",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_haru_one_stand_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_haru_one_stand_eye.webp",
+  "alt": "하루 — 라벤더 원피스 수영복 차림으로 수영장 데크에 서 있는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1260.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_haru_one_stand_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "haru",
+  "character_codes": [
+   "haru"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/haru/L1260.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1260.txt"
+ },
+ {
+  "id": "L1261",
+  "image": "images/haru/L1261.webp",
+  "characters": "하루",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_haru_one_stand_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_haru_one_stand_high.webp",
+  "alt": "하루 — 라벤더 원피스 수영복 차림으로 수영장 데크에 서 있는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1261.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_haru_one_stand_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "haru",
+  "character_codes": [
+   "haru"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/haru/L1261.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1261.txt"
+ },
+ {
+  "id": "L1262",
+  "image": "images/haru/L1262.webp",
+  "characters": "하루",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_haru_one_walk_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_haru_one_walk_eye.webp",
+  "alt": "하루 — 라벤더 원피스 수영복 차림으로 수영장 데크를 걸어오는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1262.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_haru_one_walk_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "haru",
+  "character_codes": [
+   "haru"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/haru/L1262.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1262.txt"
+ },
+ {
+  "id": "L1263",
+  "image": "images/haru/L1263.webp",
+  "characters": "하루",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_haru_one_walk_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_haru_one_walk_high.webp",
+  "alt": "하루 — 라벤더 원피스 수영복 차림으로 수영장 데크를 걸어오는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1263.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_haru_one_walk_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "haru",
+  "character_codes": [
+   "haru"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/haru/L1263.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1263.txt"
+ },
+ {
+  "id": "L1264",
+  "image": "images/haru/L1264.webp",
+  "characters": "하루",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_haru_bikini_stand_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_haru_bikini_stand_eye.webp",
+  "alt": "하루 — 라벤더 비키니 차림으로 수영장 데크에 서 있는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1264.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_haru_bikini_stand_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "haru",
+  "character_codes": [
+   "haru"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/haru/L1264.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1264.txt"
+ },
+ {
+  "id": "L1265",
+  "image": "images/haru/L1265.webp",
+  "characters": "하루",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_haru_bikini_stand_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_haru_bikini_stand_high.webp",
+  "alt": "하루 — 라벤더 비키니 차림으로 수영장 데크에 서 있는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1265.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_haru_bikini_stand_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "haru",
+  "character_codes": [
+   "haru"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/haru/L1265.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1265.txt"
+ },
+ {
+  "id": "L1266",
+  "image": "images/haru/L1266.webp",
+  "characters": "하루",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_haru_bikini_walk_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_haru_bikini_walk_eye.webp",
+  "alt": "하루 — 라벤더 비키니 차림으로 수영장 데크를 걸어오는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1266.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_haru_bikini_walk_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "haru",
+  "character_codes": [
+   "haru"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/haru/L1266.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1266.txt"
+ },
+ {
+  "id": "L1267",
+  "image": "images/haru/L1267.webp",
+  "characters": "하루",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_haru_bikini_walk_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_haru_bikini_walk_high.webp",
+  "alt": "하루 — 라벤더 비키니 차림으로 수영장 데크를 걸어오는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1267.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_haru_bikini_walk_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "haru",
+  "character_codes": [
+   "haru"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/haru/L1267.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1267.txt"
+ },
+ {
+  "id": "L1268",
+  "image": "images/sia/L1268.webp",
+  "characters": "시아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_sia_one_stand_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_sia_one_stand_eye.webp",
+  "alt": "시아 — 검은 원피스 수영복 차림으로 수영장 데크에 서 있는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1268.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_sia_one_stand_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "sia",
+  "character_codes": [
+   "sia"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/sia/L1268.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1268.txt"
+ },
+ {
+  "id": "L1269",
+  "image": "images/sia/L1269.webp",
+  "characters": "시아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_sia_one_stand_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_sia_one_stand_high.webp",
+  "alt": "시아 — 검은 원피스 수영복 차림으로 수영장 데크에 서 있는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1269.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_sia_one_stand_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "sia",
+  "character_codes": [
+   "sia"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/sia/L1269.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1269.txt"
+ },
+ {
+  "id": "L1270",
+  "image": "images/sia/L1270.webp",
+  "characters": "시아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_sia_one_walk_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_sia_one_walk_eye.webp",
+  "alt": "시아 — 검은 원피스 수영복 차림으로 수영장 데크를 걸어오는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1270.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_sia_one_walk_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "sia",
+  "character_codes": [
+   "sia"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/sia/L1270.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1270.txt"
+ },
+ {
+  "id": "L1271",
+  "image": "images/sia/L1271.webp",
+  "characters": "시아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_sia_one_walk_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_sia_one_walk_high.webp",
+  "alt": "시아 — 검은 원피스 수영복 차림으로 수영장 데크를 걸어오는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1271.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_sia_one_walk_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "sia",
+  "character_codes": [
+   "sia"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/sia/L1271.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1271.txt"
+ },
+ {
+  "id": "L1272",
+  "image": "images/sia/L1272.webp",
+  "characters": "시아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_sia_bikini_stand_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_sia_bikini_stand_eye.webp",
+  "alt": "시아 — 검은 비키니 차림으로 수영장 데크에 서 있는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1272.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_sia_bikini_stand_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "sia",
+  "character_codes": [
+   "sia"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/sia/L1272.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1272.txt"
+ },
+ {
+  "id": "L1273",
+  "image": "images/sia/L1273.webp",
+  "characters": "시아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_sia_bikini_stand_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_sia_bikini_stand_high.webp",
+  "alt": "시아 — 검은 비키니 차림으로 수영장 데크에 서 있는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1273.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_sia_bikini_stand_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "sia",
+  "character_codes": [
+   "sia"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/sia/L1273.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1273.txt"
+ },
+ {
+  "id": "L1274",
+  "image": "images/sia/L1274.webp",
+  "characters": "시아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_sia_bikini_walk_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_sia_bikini_walk_eye.webp",
+  "alt": "시아 — 검은 비키니 차림으로 수영장 데크를 걸어오는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1274.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_sia_bikini_walk_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "sia",
+  "character_codes": [
+   "sia"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/sia/L1274.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1274.txt"
+ },
+ {
+  "id": "L1275",
+  "image": "images/sia/L1275.webp",
+  "characters": "시아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_sia_bikini_walk_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_sia_bikini_walk_high.webp",
+  "alt": "시아 — 검은 비키니 차림으로 수영장 데크를 걸어오는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1275.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_sia_bikini_walk_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "sia",
+  "character_codes": [
+   "sia"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/sia/L1275.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1275.txt"
+ },
+ {
+  "id": "L1276",
+  "image": "images/moa/L1276.webp",
+  "characters": "모아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_moa_one_stand_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_moa_one_stand_eye.webp",
+  "alt": "모아 — 흰 원피스 수영복 차림으로 수영장 데크에 서 있는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1276.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_moa_one_stand_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "moa",
+  "character_codes": [
+   "moa"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/moa/L1276.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1276.txt"
+ },
+ {
+  "id": "L1277",
+  "image": "images/moa/L1277.webp",
+  "characters": "모아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_moa_one_stand_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_moa_one_stand_high.webp",
+  "alt": "모아 — 흰 원피스 수영복 차림으로 수영장 데크에 서 있는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1277.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_moa_one_stand_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "moa",
+  "character_codes": [
+   "moa"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/moa/L1277.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1277.txt"
+ },
+ {
+  "id": "L1278",
+  "image": "images/moa/L1278.webp",
+  "characters": "모아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_moa_one_walk_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_moa_one_walk_eye.webp",
+  "alt": "모아 — 흰 원피스 수영복 차림으로 수영장 데크를 걸어오는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1278.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_moa_one_walk_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "moa",
+  "character_codes": [
+   "moa"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/moa/L1278.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1278.txt"
+ },
+ {
+  "id": "L1279",
+  "image": "images/moa/L1279.webp",
+  "characters": "모아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_moa_one_walk_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_moa_one_walk_high.webp",
+  "alt": "모아 — 흰 원피스 수영복 차림으로 수영장 데크를 걸어오는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1279.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_moa_one_walk_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "moa",
+  "character_codes": [
+   "moa"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/moa/L1279.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1279.txt"
+ },
+ {
+  "id": "L1280",
+  "image": "images/moa/L1280.webp",
+  "characters": "모아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_moa_bikini_stand_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_moa_bikini_stand_eye.webp",
+  "alt": "모아 — 흰 비키니 차림으로 수영장 데크에 서 있는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1280.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_moa_bikini_stand_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "moa",
+  "character_codes": [
+   "moa"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/moa/L1280.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1280.txt"
+ },
+ {
+  "id": "L1281",
+  "image": "images/moa/L1281.webp",
+  "characters": "모아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_moa_bikini_stand_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_moa_bikini_stand_high.webp",
+  "alt": "모아 — 흰 비키니 차림으로 수영장 데크에 서 있는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1281.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_moa_bikini_stand_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "moa",
+  "character_codes": [
+   "moa"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/moa/L1281.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1281.txt"
+ },
+ {
+  "id": "L1282",
+  "image": "images/moa/L1282.webp",
+  "characters": "모아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_moa_bikini_walk_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_moa_bikini_walk_eye.webp",
+  "alt": "모아 — 흰 비키니 차림으로 수영장 데크를 걸어오는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1282.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_moa_bikini_walk_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "moa",
+  "character_codes": [
+   "moa"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/moa/L1282.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1282.txt"
+ },
+ {
+  "id": "L1283",
+  "image": "images/moa/L1283.webp",
+  "characters": "모아",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_moa_bikini_walk_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_moa_bikini_walk_high.webp",
+  "alt": "모아 — 흰 비키니 차림으로 수영장 데크를 걸어오는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1283.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_moa_bikini_walk_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "moa",
+  "character_codes": [
+   "moa"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/moa/L1283.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1283.txt"
+ },
+ {
+  "id": "L1284",
+  "image": "images/teacher/L1284.webp",
+  "characters": "작화선생",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_teacher_one_stand_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_teacher_one_stand_eye.webp",
+  "alt": "작화선생 — 남색 원피스 수영복 차림으로 수영장 데크에 서 있는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1284.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_teacher_one_stand_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "teacher",
+  "character_codes": [
+   "teacher"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/teacher/L1284.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1284.txt"
+ },
+ {
+  "id": "L1285",
+  "image": "images/teacher/L1285.webp",
+  "characters": "작화선생",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_teacher_one_stand_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_teacher_one_stand_high.webp",
+  "alt": "작화선생 — 남색 원피스 수영복 차림으로 수영장 데크에 서 있는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1285.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_teacher_one_stand_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "teacher",
+  "character_codes": [
+   "teacher"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/teacher/L1285.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1285.txt"
+ },
+ {
+  "id": "L1286",
+  "image": "images/teacher/L1286.webp",
+  "characters": "작화선생",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_teacher_one_walk_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_teacher_one_walk_eye.webp",
+  "alt": "작화선생 — 남색 원피스 수영복 차림으로 수영장 데크를 걸어오는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1286.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_teacher_one_walk_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "teacher",
+  "character_codes": [
+   "teacher"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/teacher/L1286.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1286.txt"
+ },
+ {
+  "id": "L1287",
+  "image": "images/teacher/L1287.webp",
+  "characters": "작화선생",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_teacher_one_walk_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_teacher_one_walk_high.webp",
+  "alt": "작화선생 — 남색 원피스 수영복 차림으로 수영장 데크를 걸어오는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1287.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_teacher_one_walk_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "teacher",
+  "character_codes": [
+   "teacher"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/teacher/L1287.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1287.txt"
+ },
+ {
+  "id": "L1288",
+  "image": "images/teacher/L1288.webp",
+  "characters": "작화선생",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_teacher_bikini_stand_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_teacher_bikini_stand_eye.webp",
+  "alt": "작화선생 — 남색 비키니 차림으로 수영장 데크에 서 있는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1288.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_teacher_bikini_stand_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "teacher",
+  "character_codes": [
+   "teacher"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/teacher/L1288.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1288.txt"
+ },
+ {
+  "id": "L1289",
+  "image": "images/teacher/L1289.webp",
+  "characters": "작화선생",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_teacher_bikini_stand_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_teacher_bikini_stand_high.webp",
+  "alt": "작화선생 — 남색 비키니 차림으로 수영장 데크에 서 있는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1289.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_teacher_bikini_stand_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "teacher",
+  "character_codes": [
+   "teacher"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "standing"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/teacher/L1289.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1289.txt"
+ },
+ {
+  "id": "L1290",
+  "image": "images/teacher/L1290.webp",
+  "characters": "작화선생",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_teacher_bikini_walk_eye.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_teacher_bikini_walk_eye.webp",
+  "alt": "작화선생 — 남색 비키니 차림으로 수영장 데크를 걸어오는 전신, 눈높이 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1290.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_teacher_bikini_walk_eye (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "teacher",
+  "character_codes": [
+   "teacher"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/teacher/L1290.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1290.txt"
+ },
+ {
+  "id": "L1291",
+  "image": "images/teacher/L1291.webp",
+  "characters": "작화선생",
+  "style": "셀·애니(기본)",
+  "use": "착장",
+  "width": 832,
+  "height": 1216,
+  "source_repo": "ai_series_03",
+  "source_path": "assets/img/78s/s8_teacher_bikini_walk_high.webp",
+  "source_url": "https://adminmrobo.github.io/ai_series_03/assets/img/78s/s8_teacher_bikini_walk_high.webp",
+  "alt": "작화선생 — 남색 비키니 차림으로 수영장 데크를 걸어오는 전신, 위에서 내려다본 카메라 (7-8 노출 지표 시험지, 로컬 Qwen-Image-2.1)",
+  "prompt": "prompts/L1291.txt",
+  "prompt_source": "ai_series_03/specs/local_7-8_swim_jobs.jsonl#s8_teacher_bikini_walk_high (로컬에서는 qwen_local.py가 로컬 규칙 줄을 덧붙여 Qwen-Image-2.1로 실행)",
+  "alt_ref": "",
+  "origin_path": "",
+  "engine": "qwen-image-2.1",
+  "qc": "",
+  "branch": "teacher",
+  "character_codes": [
+   "teacher"
+  ],
+  "style_code": "cel",
+  "use_code": "outfit",
+  "tags": {
+   "pose": [
+    "walking"
+   ],
+   "outfit": [
+    "swimwear"
+   ],
+   "prop": [],
+   "mood": [
+    "pool"
+   ]
+  },
+  "image_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/images/teacher/L1291.webp",
+  "prompt_url": "https://adminmrobo.github.io/fruitfly-lab-expressions-for-lacal-LLM/prompts/L1291.txt"
  }
 ]
