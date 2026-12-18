@@ -1,0 +1,11 @@
+Illustration, vertical 2:3.
+Local rules (Qwen): Picture 1 is the reference for Haru. Picture 2 is the reference for Moa. Use the pictures only for each character's design (face, hair, colors, outfit); do not copy the sheet layout, multiple views, panels, frames or any writing from them. Draw each character once, in a new image. Every board, screen, monitor, paper, book, sign and poster is either blank or shows only a few large, plain, solid-color shapes with clean edges. Nothing anywhere looks like writing: no letters, no glyphs, no symbols resembling characters, no numbers, no scribbles, no lines of fake text.
+Picture 1 is the reference for Haru. Picture 2 is the reference for Moa. Exactly two people. Use the reference only for the face, hair and hair ornaments; do not copy its outfit, framing or sheet layout.
+Haru: woman in her mid twenties, long pink hair with two round buns on top and a navy-blue streak in the center bangs, blue eyes. She sits on the bench in a navy peacoat over a pink knit, long skirt, making a peace sign by her cheek with a grin.
+Moa: woman in her mid twenties, long wavy light-brown hair, amber eyes, a white frilled headband and a small white ribbon above her LEFT ear. She stands behind the bench leaning over Haru's shoulder with an arm around her, a navy hoodie under a gray coat, smiling with a peace sign by her mouth.
+Setting: a rooftop garden with a wooden bench, a green fence, blue sky with light clouds, a building in the distance.
+Style: clean modern anime illustration, soft cel shading, delicate line art, warm natural light, fashion-illustration feel.
+All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
+Broadcast-safe, general TV level: natural adult body shapes and fitted everyday clothing are fine, in any pose or camera angle; no nudity, no underwear or lingerie, no see-through clothing, nothing explicit.
+No school uniforms or school clothing.
+Not resembling any real person or famous character; no text, letters, numbers or logos in the image.

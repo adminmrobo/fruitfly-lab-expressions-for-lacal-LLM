@@ -1,0 +1,8 @@
+Same character Haru in the same outfit (long cream cable-knit cardigan, lavender turtleneck, dark-brown corduroy wide trousers, brown ankle boots), same cafe street, same anime style.
+Local rules (Qwen): Picture 1 is the reference for the earlier image h1_snow_cafe. Use the pictures only for each character's design (face, hair, colors, outfit); do not copy the sheet layout, multiple views, panels, frames or any writing from them. Draw each character once, in a new image. Every board, screen, monitor, paper, book, sign and poster is either blank or shows only a few large, plain, solid-color shapes with clean edges. Nothing anywhere looks like writing: no letters, no glyphs, no symbols resembling characters, no numbers, no scribbles, no lines of fake text.
+Change only the pose and camera: full body, walking away down the snowy steps and looking back over her shoulder with a smile, seen from a slightly high angle.
+Style: clean modern anime illustration, soft cel shading, delicate line art, warm natural light, fashion-illustration feel.
+All characters are adults (women in their twenties unless stated) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
+Broadcast-safe, general TV level: natural adult body shapes and fitted everyday clothing are fine, in any pose or camera angle; no nudity, no underwear or lingerie, no see-through clothing, nothing explicit.
+No school uniforms or school clothing.
+Not resembling any real person or famous character; no text, letters, numbers or logos in the image.

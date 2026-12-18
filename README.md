@@ -20,11 +20,12 @@
 4. **그림마다 만든 프롬프트를 함께 둡니다**(`prompts/`). 원본 요청문 위치는 `catalog.csv`의 `prompt_source`에 있습니다.
 5. 수위는 프로젝트 공통 수위 기준(방송 수준까지, 모든 인물 성인)을 따릅니다.
 
-## 가져온 곳 (모두 1287장, 2026-12-18)
+## 가져온 곳 (모두 1416장, 2026-12-18)
 | 저장소 | 장수 | 주로 담긴 것 |
 |---|---|---|
-| [drawing_lab_16](https://adminmrobo.github.io/drawing_lab_16/) | 275 | **로컬 Qwen-Image-2.1로 만든** 실사에 가까운 애니 갤러리(6부 53장·7부 222장, 받은 그림의 자세·옷·배경에 인물만 하루·시아·모아) |
-| [ai_series_03](https://adminmrobo.github.io/ai_series_03/7-8_pose_exam.html) | 32 | **로컬 Qwen-Image-2.1로 만든** 수영장 수영복 그림(7-8 노출 지표 시험지 — 하루·시아·모아·작화선생 × 원피스·비키니 × 서기·걷기 × 눈높이·위에서) |
+| [drawing_lab_16](https://adminmrobo.github.io/drawing_lab_16/) | 380 | **로컬 Qwen-Image-2.1로 만든** 실사에 가까운 애니 갤러리(6부 53장·7부 222장) + 10부 새 화풍 105장(수채·잉크 스캔풍, 눈부신 빛 번짐풍 — 작화선생 포함). 받은 그림의 자세·옷·배경에 인물만 바꿈 |
+| [ai_series_03](https://adminmrobo.github.io/ai_series_03/) | 52 | **로컬 Qwen-Image-2.1로 만든** 수영장 수영복 그림 32장(7-8 노출 지표 시험지) + 7-7 일상 장면 20장(코트·니트·정장 등, 하루·시아·모아·작화선생) |
+| [drawing_lab_local_qwen21](https://adminmrobo.github.io/drawing_lab_local_qwen21/) | 4 | **로컬 Qwen-Image-2.1로 만든** 하루 온천 바스트(참고 그림을 바꾼 보조 판). 나머지 500여 장은 연구소 착장이라 넣지 않음 |
 | [character_x_ai](https://github.com/adminmrobo/character_x_ai) | 196 | X1·X2·X3 실루엣 동작·표정(눈 감은 프레임 포함), 작업복 픽셀 그림(안전모·방진복·작업 조끼·정장) |
 | [character_x_ai_classify](https://adminmrobo.github.io/character_x_ai_classify/) | 189 | 참고 그림 구도·화풍으로 다시 그린 그림 |
 | [drawing_lab_11](https://adminmrobo.github.io/drawing_lab_11/) | 162 | 판타지 의상(하루 기사·모아 요정·시아 로브·작화선생 창술사·박사 모험가), 실루엣·회색 시안 |
@@ -35,7 +36,7 @@
 | [drawing_lab_07](https://adminmrobo.github.io/drawing_lab_07/) | 27 | 비지도학습 편의 일상복 그림 |
 | drawing_lab_01·02·03·04·06·08·09·13·17, adminmrobo-structure_first_drawing_lab, structure_first_drawing_lab_02 | 40 | 일상복 소수, 하루 온천, 눈 확대 |
 
-같은 그림이 여러 저장소에 있으면 한 번만 넣었습니다. drawing_lab_05·10·14는 보았지만 해당 그림이 없었습니다. drawing_lab_16은 로컬로 만든 갤러리 275장만 넣었습니다(2026-12-17). 1~5부 본문 그림은 연구소 착장이라, 표지 6장·m5_2a·b·g118·g263 10장은 GPT로 만든 그림이라 넣지 않았습니다.
+같은 그림이 여러 저장소에 있으면 한 번만 넣었습니다. drawing_lab_05·10·14는 보았지만 해당 그림이 없었습니다. drawing_lab_16은 로컬로 만든 갤러리 275장(2026-12-17)과 10부 105장(2026-12-18)을 넣었습니다. 1~5부 본문 그림은 연구소 착장이라, 표지 6장·m5_2a·b·g118·g263 10장은 GPT로 만든 그림이라, 10부 어린 시절 묶음 15장(n10_k*)은 모든 인물이 성인이라는 규칙에 맞지 않아, fail/ 18장은 실패 재시도 그림이라 넣지 않았습니다. ai_series_03의 7-8 자세 시험지 192장·법정 장면·작화선생 회색 셔츠 장면은 연구소 착장이라, 여러 컷 후보(x_o02bad·x_o13bad)·같은 인물이 두 번 나온 x_t3은 넣지 않았습니다. drawing_lab_13·14·17은 다시 보았지만 새로 넣을 그림이 없었습니다(모두 연구소 착장).
 
 ## 폴더
 ```
@@ -86,6 +87,9 @@ TODO.md                    없어서 채우지 못한 것(앞으로 만들 목�
 ## 로컬 Qwen-Image-2.1 라벨 (2026-12-17, 12-18 추가)
 - drawing_lab_16 갤러리 275장(L0981~L1259)에는 `engine: "qwen-image-2.1"`을 적었습니다. 페이지에서는 카드에 **LOCAL · Qwen 2.1** 라벨이 붙고, '🖥 로컬 Qwen 2.1로 만든 그림만' 단추와 '로컬 Qwen 2.1 갤러리' 카드로 모아 볼 수 있습니다(주소 `#engine=qwen-image-2.1`).
 - ai_series_03 7-8 수영복 32장(L1260~L1291, 2026-12-18)도 로컬 Qwen-Image-2.1(ComfyUI 2.1, RTX 5060 Ti)로 만든 그림이라 같은 라벨이 붙습니다. 수영장 장면에서만 수영복을 허용하는 공통 수위 기준을 따랐고, 해시태그는 #수영복 #수영장과 #서기·#걷기입니다. 프롬프트 원문은 `specs/local_7-8_swim_jobs.jsonl`이고, 실행할 때 `qwen_local.py`가 로컬 규칙 줄을 덧붙였습니다.
+- drawing_lab_16 10부 105장(L1292~L1396, 2026-12-18): 프롬프트는 `build/p10.py`의 `prompt()`가 만든 실행 문장입니다. 인물 바꾸기에 실패한 3장(n10_13b·n10_25b·n10_25c)은 `qc`에 적었습니다.
+- ai_series_03 7-7 장면 20장(L1397~L1416): 프롬프트는 `specs/local_7-7_jobs.jsonl` 원문입니다. 배경이 흰색으로 사라진 x_h1b 1장은 `qc`에 적었습니다.
+- drawing_lab_local_qwen21 온천 4장(L1417~L1420): 프롬프트는 `local/p13_21/jobs.jsonl` 원문입니다.
 - 나머지 그림은 어느 도구로 만들었는지 기록이 없어 `engine`을 비워 두었습니다(추측해서 적지 않음).
 - 로컬 1회 검수에서 불합격한 8장(g89·g185·g186·g199·g207·g220·g224·g253)은 사이트에 실린 그대로 넣고 `qc`에 까닭을 적었습니다. `pick_refs.py`는 기본으로 이 8장을 빼고, `--include-fail`을 주면 넣습니다.
 - 프롬프트는 drawing_lab_16의 `build/gemini/jobs.jsonl` 원문입니다. 실제 로컬 실행 문장은 `build/make_local.py`가 로컬 규칙 줄을 덧붙인 것입니다.
