@@ -1,0 +1,8 @@
+One adult woman only: Moa, a woman in her twenties, big round amber-brown eyes, light peach skin with a soft blush, no glasses. Adult body proportions only, about 7 heads tall; never childlike.
+Local rules (Qwen): Picture 1 shows Moa's face: copy her face, eyes, hairstyle and hair colors. Picture 2 shows Moa at the same framing and drawing style as this image: copy her adult head-to-body proportions and the line and shading style. Do not copy the outfits, poses or backgrounds of these pictures. [POSE] Picture 3 is a stick-figure pose guide: follow only its body pose and limb positions; never draw the stick figure, its lines or dots. 
+Camera (important): waist-up shot, eye-level camera, facing the camera. Light: soft ambient light.
+Pose: standing with hands raised in a peace sign; hands: both hands raised with fingers forming a peace sign.
+Outfit: black dress with gold accents, white stockings, and gold gloves, worn instead of the usual lab outfit.
+Hair: her long waist-length ash-beige hair with soft wavy ends and neat bangs, styled loose and flowing, blowing in the wind; a white frilled headband and a thin white ribbon tied over the left ear.
+Expression: strong joy expression (about 80% intensity), looking at the viewer.
+Style: glossy fantasy anime illustration with luminous highlights; soft fantasy glow. Background: gothic cathedral interior.

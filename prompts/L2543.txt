@@ -1,0 +1,8 @@
+One adult woman only: Moa, a woman in her twenties, big round amber-brown eyes, light peach skin with a soft blush, no glasses. Adult body proportions only, about 7 heads tall; never childlike.
+Local rules (Qwen): Picture 1 shows Moa's face: copy her face, eyes, hairstyle and hair colors. Picture 2 shows Moa at the same framing and drawing style as this image: copy her adult head-to-body proportions and the line and shading style. Do not copy the outfits, poses or backgrounds of these pictures. [POSE] Picture 3 is a stick-figure pose guide: follow only its body pose and limb positions; never draw the stick figure, its lines or dots. 
+Camera (important): waist-up shot, eye-level camera, facing the camera. Light: soft natural light.
+Pose: standing with hand on hip; hands: left hand on hip, right hand holding bag.
+Outfit: white blouse with ruffles, red bow tie, brown plaid skirt, brown belt with tassel, red beret with bow, red earrings, red handbag, worn instead of the usual lab outfit.
+Hair: her long waist-length ash-beige hair with soft wavy ends and neat bangs, styled loose and flowing, blowing in the wind; a white frilled headband and a thin white ribbon tied over the left ear.
+Expression: clear neutral expression (about 60% intensity), looking at the viewer.
+Style: flat anime colors with simple shading. Background: street scene with outdoor seating and trees. Props: earrings, red handbag.

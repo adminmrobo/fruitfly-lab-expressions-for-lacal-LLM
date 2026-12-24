@@ -106,7 +106,7 @@ def main():
     ap.add_argument("--q", help="그림 설명(alt)에 들어 있는 낱말")
     ap.add_argument("--tag", action="append", default=[], help="해시태그(코드·이름·축:코드). 여러 번 쓰면 모두 맞는 그림만")
     ap.add_argument("--tags", action="store_true", help="해시태그 목록과 장수만 보여 준다")
-    ap.add_argument("--engine", help="만든 도구(qwen-image-2.1 또는 qwen2.1·local). 기록 없는 그림만은 --engine none")
+    ap.add_argument("--engine", help="만든 도구(qwen-image-2.1 또는 qwen2.1·local, gpt-image 또는 gpt). 기록 없는 그림만은 --engine none")
     ap.add_argument("--include-fail", action="store_true", help="로컬 검수 불합격 그림(qc)도 넣는다(기본은 뺀다)")
     ap.add_argument("--with-group", action="store_true", help="그 인물이 다른 사람과 함께 나온 그림도 넣는다")
     ap.add_argument("--has-prompt", action="store_true", help="프롬프트가 있는 그림만")
@@ -126,9 +126,9 @@ def main():
     eng = None
     if a.engine:
         e = a.engine.lower().replace(" ", "")
-        eng = "" if e in ("none", "기록없음") else ("qwen-image-2.1" if e in ("qwen-image-2.1", "qwen2.1", "qwen21", "local", "로컬", "2.1") else None)
+        eng = "" if e in ("none", "기록없음") else ("qwen-image-2.1" if e in ("qwen-image-2.1", "qwen2.1", "qwen21", "local", "로컬", "2.1") else ("gpt-image" if e in ("gpt-image", "gpt") else None))
         if eng is None:
-            sys.exit("'%s' — 도구는 qwen-image-2.1 또는 none만 됩니다." % a.engine)
+            sys.exit("'%s' — 도구는 qwen-image-2.1, gpt-image, none만 됩니다." % a.engine)
     items = load("catalog.json", a.remote)
 
     who, use, style = resolve(a.who, "character", tax), resolve(a.use, "use", tax), resolve(a.style, "style", tax)

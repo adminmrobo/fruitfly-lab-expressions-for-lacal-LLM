@@ -28,7 +28,8 @@
 - 설명이 '참고 R…'로 시작하는 그림은 참고 그림의 구도만 따온 것이라 동작·분위기 태그만 있습니다. 설명이 빈 그림에는 태그가 없습니다(태그가 없다고 그 동작·옷이 없다는 뜻은 아닙니다).
 
 ### 만든 도구 (engine)
-- `qwen-image-2.1`: 로컬 서버(ComfyUI)에서 Qwen-Image-2.1로 만든 그림(drawing_lab_16 갤러리 275장·10부 105장, ai_series_03 7-8 수영복 32장·7-7 장면 20장, drawing_lab_local_qwen21 온천 4장). 로컬에서 같은 모델로 이어 그릴 때 참고 그림으로 고르기 좋습니다.
+- `qwen-image-2.1`: 로컬 서버(ComfyUI)에서 Qwen-Image-2.1로 만든 그림(drawing_lab_16 갤러리 275장·10부 105장, ai_series_03 7-8 수영복 32장·7-7 장면 20장, drawing_lab_local_qwen21 온천 4장, drawing_lab_prompt_design_00 568장, fruitfly-lab-gpt-image-gallery 로컬 세 방식 900장). 로컬에서 같은 모델로 이어 그릴 때 참고 그림으로 고르기 좋습니다.
+- `gpt-image`: GPT-6.2 Sol(ChatGPT ImageGen)로 만든 그림(fruitfly-lab-gpt-image-gallery GPT 제작본 304장).
 - 빈 값: 기록 없음(GPT·Genspark 등 어느 도구인지 적혀 있지 않음).
 - `qc`에 '불합격: …'이 적힌 그림은 로컬 검수에서 떨어진 그림(학교 배경·글자 남음 등)입니다. 참고 그림으로 쓰지 마세요. `pick_refs.py`는 기본으로 뺍니다.
 
@@ -44,7 +45,7 @@
 | `alt_ref` | 참고 그림 설명(참고 그림을 바탕으로 그린 경우) |
 | `tags` | 해시태그 `{"pose":[…], "outfit":[…], "prop":[…], "mood":[…]}` |
 | `origin_path` | X1~X3 픽셀 그림 등의 원래 파일 경로 |
-| `engine` | 만든 도구(`qwen-image-2.1` 또는 빈 값) |
+| `engine` | 만든 도구(`qwen-image-2.1`, `gpt-image` 또는 빈 값) |
 | `qc` | 로컬 검수 불합격 까닭(없으면 빈 값) |
 | `width` · `height` | 크기(px) |
 | `source_repo` · `source_path` · `source_url` · `prompt_source` | 원본 위치 |
@@ -66,7 +67,7 @@ python3 tools/pick_refs.py --remote --who sia -n 2 --job out/sia     # 저장소
 - `--has-prompt`: 프롬프트가 있는 그림만 고릅니다.
 - `--tag`: 해시태그로 좁힙니다. `sitting`, `pose:sitting`, `#앉기` 모두 됩니다. 여러 번 쓰면 모두 맞는 그림만 고릅니다. `--tags`는 태그 목록을 보여 줍니다.
 - `--shuffle SEED`: 섞어서 고릅니다(같은 SEED면 같은 결과).
-- `--engine qwen-image-2.1`(또는 `local`): 로컬 Qwen 2.1로 만든 그림만. `--engine none`은 기록 없는 그림만.
+- `--engine qwen-image-2.1`(또는 `local`): 로컬 Qwen 2.1로 만든 그림만. `--engine gpt`는 GPT 그림만, `--engine none`은 기록 없는 그림만.
 - `--include-fail`: 검수 불합격 그림도 넣습니다(기본은 뺌).
 - `--format paths|urls|md|json`
 - `--job DIR`: `refs/`(참고 그림), `prompts/`(원래 프롬프트), `job.json`(조건·규칙·그림 목록)을 담은 폴더를 만듭니다. 로컬 그림 도구는 `job.json`의 `refs[].ref_file`을 참고 그림으로, `prompt_file`을 문장의 바탕으로 씁니다.

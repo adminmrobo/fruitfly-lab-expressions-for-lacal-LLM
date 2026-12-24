@@ -1,0 +1,7 @@
+Illustration, vertical 2:3.
+Layout: use reference image 1 for the layout only - copy its pose, body angle, hand positions, camera angle and height, framing and crop, composition, background, props and lighting as closely as possible.
+Outfit: keep the outfit of the person in reference image 1 (same garments, colours and fit) and keep the body proportions of reference image 1.
+Character: Haru, an adult woman in her twenties with long pink hair with two round buns on top of her head and a navy-blue streak down the centre of her bangs, blue eyes. Take her face, hair and eyes from reference images 2 and 3. The original shows two people: Haru replaces the main (front or left) person, and Sia, an adult woman in her twenties with very long straight black hair with no hair accessories, grey eyes, small pearl drop earrings, replaces the other person, with her face and hair taken from reference image 4.
+Art style: draw everything in the art style of reference image 2 (line art, shading, colour palette, saturation, lighting glow, eye rendering and rendering texture), not in the style of reference image 1.
+Do not copy the original person's face or hair; she must look clearly like the character described.
+No text, letters, numbers, logos or signatures in the image.

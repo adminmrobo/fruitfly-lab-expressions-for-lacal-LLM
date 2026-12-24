@@ -312,7 +312,7 @@ function castCards(){
       <div class="bd"><div class="nm">${esc(n.name)} <small>${c.no}</small></div><div class="line">${esc(c.line)}</div>
       <div class="mt">${c.badge?`<b>${esc(c.badge)}</b>`:''}${topTags(k,3).map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></button>`}).join('');
   const nl=R.filter(r=>r.engine==='qwen-image-2.1').length;
-  $('#cast2').innerHTML=`<button class="mini local" type="button" id="locgo"><span class="q">🖥</span><span>로컬 Qwen 2.1 갤러리<small>16편 · ai_series_03 · qwen21 · ${nl}장</small></span></button>`+['doctor','x1','x2','x3','group'].map(k=>{const n=node(k),c=CAST[k],r=REP[k];
+  $('#cast2').innerHTML=`<button class="mini local" type="button" id="locgo"><span class="q">🖥</span><span>로컬 Qwen 2.1 갤러리<small>16편 · 프롬프트 설계 00 · 이미지 갤러리 등 · ${nl}장</small></span></button>`+['doctor','x1','x2','x3','group'].map(k=>{const n=node(k),c=CAST[k],r=REP[k];
     return `<button class="mini" type="button" data-who="${k}" style="--c1:${c.c1};--c2:${c.c2}">${/^x/.test(k)?`<span class="q">?</span>`:`<img src="${r?r.image:''}" alt="" loading="lazy">`}<span>${esc(n.name)}<small>${c.no} · ${n.count}장</small></span></button>`}).join('');
 }
 function avatar(code){const r=REP[code];return r?`<img src="${r.image}" alt="" loading="lazy">`:`<span class="dot">${code==='all'?'∗':'?'}</span>`}
@@ -351,7 +351,7 @@ function filtered(){
   const rp=$('#fr').value,q=$('#q').value.trim();
   return base().filter(r=>(!st.style||r.style_code===st.style)&&(!st.engine||r.engine===st.engine)&&st.tags.every(t=>{const[a,c]=t.split(':');return (r.tags[a]||[]).includes(c)})&&(!rp||r.source_repo===rp)&&(!q||(r.alt||'').includes(q)));
 }
-function card(r){const i=list.indexOf(r);return `<button class="card" data-i="${i}">${r.engine==='qwen-image-2.1'?'<span class="badge">LOCAL · Qwen 2.1</span>':''}${r.qc?'<span class="badge fail">검수 불합격</span>':''}<img loading="lazy" src="${r.image}" alt="${esc(r.alt||r.characters)}"><div class="cap"><span class="ko">${esc(st.who?shortStyle(r.style):r.characters)}</span><span class="id">${r.id}</span></div>${htags(r,3)}</button>`}
+function card(r){const i=list.indexOf(r);return `<button class="card" data-i="${i}">${r.engine==='qwen-image-2.1'?'<span class="badge">LOCAL · Qwen 2.1</span>':r.engine==='gpt-image'?'<span class="badge" style="background:#c2410c;color:#fff">GPT</span>':''}${r.qc?'<span class="badge fail">검수 불합격</span>':''}<img loading="lazy" src="${r.image}" alt="${esc(r.alt||r.characters)}"><div class="cap"><span class="ko">${esc(st.who?shortStyle(r.style):r.characters)}</span><span class="id">${r.id}</span></div>${htags(r,3)}</button>`}
 function tagList(r){const o=[];for(const a in r.tags)r.tags[a].forEach(c=>o.push(a+':'+c));return o}
 function htags(r,n){const L=tagList(r);return L.length?`<div class="ht">${L.slice(0,n).map(t=>'#'+esc(TN[t])).join(' ')}${L.length>n?' …':''}</div>`:''}
 function tagbox(){
@@ -404,7 +404,7 @@ async function openDlg(i){
    <dt>그림 주소</dt><dd><a href="${r.image_url}" target="_blank" rel="noopener">${esc(r.image)}</a></dd>
    <dt>프롬프트 출처</dt><dd>${esc(r.prompt_source||'없음')}</dd>
    ${r.alt_ref?`<dt>참고 그림</dt><dd>${esc(r.alt_ref)}</dd>`:''}
-   <dt>만든 도구</dt><dd>${r.engine==='qwen-image-2.1'?'Qwen-Image-2.1 (로컬, ComfyUI)':'기록 없음'}</dd>
+   <dt>만든 도구</dt><dd>${r.engine==='qwen-image-2.1'?'Qwen-Image-2.1 (로컬, ComfyUI)':r.engine==='gpt-image'?'GPT-6.2 Sol (ChatGPT ImageGen)':'기록 없음'}</dd>
    <dt>분류 코드</dt><dd style="font-family:var(--mono);font-size:12px">${r.branch} / ${r.use_code} / ${r.style_code}</dd></dl>
    <div class="lbl">생성 프롬프트<button class="copy" id="cpp">복사</button></div><pre id="dp">불러오는 중…</pre>
    <div class="nav2"><button id="prev">← 이전</button><button id="next">다음 →</button></div></div>`;

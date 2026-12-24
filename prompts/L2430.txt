@@ -1,0 +1,8 @@
+One adult woman only: the drawing teacher, a woman in her late thirties with a mature adult face, gray eyes with long horizontal adult eye shape, a defined nose, no glasses. Adult body proportions only, about 7 heads tall; never childlike.
+Local rules (Qwen): Picture 1 shows the drawing teacher's face: copy her face, eyes, hairstyle and hair colors. Picture 2 shows the drawing teacher at the same framing and drawing style as this image: copy her adult head-to-body proportions and the line and shading style. Do not copy the outfits, poses or backgrounds of these pictures. [POSE] Picture 3 is a stick-figure pose guide: follow only its body pose and limb positions; never draw the stick figure, its lines or dots. 
+Camera (important): waist-up shot, eye-level camera, facing the camera. Light: soft natural light.
+Pose: standing, holding umbrella; hands: left hand holding umbrella, right hand adjusting jacket.
+Outfit: yellow checkered blazer, black turtleneck, beige skirt, worn instead of the usual lab outfit.
+Hair: straight chin-length dark navy bob; she keeps her bob whatever the reference hairstyle is, with a yellow pencil tucked behind the left ear.
+Expression: clear neutral expression (about 60% intensity), looking at the viewer.
+Style: semi-realistic anime illustration: soft blended gradient shading, warm bounce light, thin colored lineart, smooth glossy skin without pores, background softly blurred with depth of field. Background: rainy city street. Props: umbrella.

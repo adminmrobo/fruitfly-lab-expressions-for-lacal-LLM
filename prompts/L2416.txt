@@ -1,0 +1,8 @@
+One adult woman only: Sia, a woman in her twenties, calm gray eyes with slightly lowered lids, small silver drop earrings, light peach skin, no glasses. Adult body proportions only, about 7 heads tall; never childlike.
+Local rules (Qwen): Picture 1 shows Sia's face: copy her face, eyes, hairstyle and hair colors. Picture 2 shows Sia at the same framing and drawing style as this image: copy her adult head-to-body proportions and the line and shading style. Do not copy the outfits, poses or backgrounds of these pictures. [POSE] Picture 3 is a stick-figure pose guide: follow only its body pose and limb positions; never draw the stick figure, its lines or dots. 
+Camera (important): waist-up shot, eye-level camera, facing the camera. Light: natural daylight.
+Pose: standing with one leg slightly forward, holding an umbrella; hands: left hand holding an umbrella, right hand not visible.
+Outfit: white blouse, dark pinstripe skirt, blue high heels, worn instead of the usual lab outfit.
+Hair: her long straight waist-length jet-black hair with side-swept bangs and two thin strands framing the face, styled full bun; no hair accessories at all (a plain charcoal hair tie only if the hair is tied).
+Expression: clear neutral expression (about 60% intensity), looking at the viewer.
+Style: semi-realistic anime illustration: soft blended gradient shading, warm bounce light, thin colored lineart, smooth glossy skin without pores, background softly blurred with depth of field. Background: rainy city street with modern building and potted plants. Props: umbrella.

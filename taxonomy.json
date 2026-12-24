@@ -5,7 +5,7 @@
   "style"
  ],
  "note": "인물 갈래는 그 인물 혼자 나온 그림만 센다. 두 명 이상 나온 그림은 '여러 명' 갈래에 있다. 0장인 갈래는 지우지 않고 count 0으로 둔다(없으면 채우지 않는다).",
- "total": 1416,
+ "total": 3188,
  "facets": {
   "character": [
    {
@@ -101,7 +101,12 @@
    {
     "code": "qwen-image-2.1",
     "name": "Qwen-Image-2.1 · 로컬",
-    "count": 436
+    "count": 1904
+   },
+   {
+    "code": "gpt-image",
+    "name": "GPT-6.2 Sol · ChatGPT ImageGen",
+    "count": 304
    },
    {
     "code": "",
@@ -114,17 +119,27 @@
   {
    "code": "haru",
    "name": "하루",
-   "count": 323,
+   "count": 762,
    "uses": [
     {
      "code": "outfit",
      "name": "착장",
-     "count": 100,
+     "count": 135,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 76
+       "count": 103
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 2
+      },
+      {
+       "code": "semi_real",
+       "name": "반실사",
+       "count": 6
       },
       {
        "code": "pixel",
@@ -133,27 +148,25 @@
       }
      ],
      "missing_styles": [
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
-      "반실사",
       "웹툰·라인아트(흑백 선화)"
      ]
     },
     {
      "code": "pose",
      "name": "동작 포즈",
-     "count": 188,
+     "count": 564,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 59
+       "count": 174
       },
       {
        "code": "anime_real",
        "name": "실사풍 애니",
-       "count": 117
+       "count": 261
       },
       {
        "code": "magical90",
@@ -163,7 +176,7 @@
       {
        "code": "semi_real",
        "name": "반실사",
-       "count": 8
+       "count": 125
       },
       {
        "code": "lineart",
@@ -179,19 +192,27 @@
     {
      "code": "expression",
      "name": "표정",
-     "count": 4,
+     "count": 26,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 4
+       "count": 14
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 10
+      },
+      {
+       "code": "semi_real",
+       "name": "반실사",
+       "count": 2
       }
      ],
      "missing_styles": [
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
-      "반실사",
       "픽셀(16비트)",
       "웹툰·라인아트(흑백 선화)"
      ]
@@ -223,12 +244,22 @@
     {
      "code": "keyframe",
      "name": "16:9 키프레임 바탕",
-     "count": 26,
+     "count": 32,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 25
+       "count": 27
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 3
+      },
+      {
+       "code": "semi_real",
+       "name": "반실사",
+       "count": 1
       },
       {
        "code": "lineart",
@@ -237,10 +268,8 @@
       }
      ],
      "missing_styles": [
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
-      "반실사",
       "픽셀(16비트)"
      ]
     }
@@ -249,22 +278,27 @@
   {
    "code": "sia",
    "name": "시아",
-   "count": 426,
+   "count": 856,
    "uses": [
     {
      "code": "outfit",
      "name": "착장",
-     "count": 101,
+     "count": 131,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 77
+       "count": 104
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 2
       },
       {
        "code": "semi_real",
        "name": "반실사",
-       "count": 1
+       "count": 2
       },
       {
        "code": "pixel",
@@ -273,7 +307,6 @@
       }
      ],
      "missing_styles": [
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
       "웹툰·라인아트(흑백 선화)"
@@ -282,17 +315,17 @@
     {
      "code": "pose",
      "name": "동작 포즈",
-     "count": 284,
+     "count": 650,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 96
+       "count": 227
       },
       {
        "code": "anime_real",
        "name": "실사풍 애니",
-       "count": 128
+       "count": 272
       },
       {
        "code": "magical90",
@@ -307,7 +340,7 @@
       {
        "code": "semi_real",
        "name": "반실사",
-       "count": 52
+       "count": 143
       },
       {
        "code": "pixel",
@@ -325,17 +358,25 @@
     {
      "code": "expression",
      "name": "표정",
-     "count": 1,
+     "count": 28,
      "styles": [
+      {
+       "code": "cel",
+       "name": "셀·애니(기본)",
+       "count": 16
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 10
+      },
       {
        "code": "semi_real",
        "name": "반실사",
-       "count": 1
+       "count": 2
       }
      ],
      "missing_styles": [
-      "셀·애니(기본)",
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
       "픽셀(16비트)",
@@ -373,17 +414,17 @@
     {
      "code": "keyframe",
      "name": "16:9 키프레임 바탕",
-     "count": 30,
+     "count": 37,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 22
+       "count": 26
       },
       {
        "code": "anime_real",
        "name": "실사풍 애니",
-       "count": 1
+       "count": 4
       },
       {
        "code": "semi_real",
@@ -407,22 +448,27 @@
   {
    "code": "moa",
    "name": "모아",
-   "count": 357,
+   "count": 835,
    "uses": [
     {
      "code": "outfit",
      "name": "착장",
-     "count": 95,
+     "count": 127,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 71
+       "count": 98
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 2
       },
       {
        "code": "semi_real",
        "name": "반실사",
-       "count": 1
+       "count": 4
       },
       {
        "code": "pixel",
@@ -431,7 +477,6 @@
       }
      ],
      "missing_styles": [
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
       "웹툰·라인아트(흑백 선화)"
@@ -440,22 +485,22 @@
     {
      "code": "pose",
      "name": "동작 포즈",
-     "count": 235,
+     "count": 626,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 81
+       "count": 209
       },
       {
        "code": "anime_real",
        "name": "실사풍 애니",
-       "count": 115
+       "count": 260
       },
       {
        "code": "semi_real",
        "name": "반실사",
-       "count": 30
+       "count": 148
       },
       {
        "code": "pixel",
@@ -476,19 +521,27 @@
     {
      "code": "expression",
      "name": "표정",
-     "count": 1,
+     "count": 48,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 1
+       "count": 33
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 10
+      },
+      {
+       "code": "semi_real",
+       "name": "반실사",
+       "count": 5
       }
      ],
      "missing_styles": [
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
-      "반실사",
       "픽셀(16비트)",
       "웹툰·라인아트(흑백 선화)"
      ]
@@ -520,22 +573,22 @@
     {
      "code": "keyframe",
      "name": "16:9 키프레임 바탕",
-     "count": 23,
+     "count": 31,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 17
+       "count": 22
       },
       {
        "code": "anime_real",
        "name": "실사풍 애니",
-       "count": 1
+       "count": 3
       },
       {
        "code": "semi_real",
        "name": "반실사",
-       "count": 2
+       "count": 3
       },
       {
        "code": "lineart",
@@ -554,24 +607,32 @@
   {
    "code": "teacher",
    "name": "작화선생",
-   "count": 99,
+   "count": 495,
    "uses": [
     {
      "code": "outfit",
      "name": "착장",
-     "count": 51,
+     "count": 76,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 51
+       "count": 72
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 2
+      },
+      {
+       "code": "semi_real",
+       "name": "반실사",
+       "count": 2
       }
      ],
      "missing_styles": [
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
-      "반실사",
       "픽셀(16비트)",
       "웹툰·라인아트(흑백 선화)"
      ]
@@ -579,23 +640,27 @@
     {
      "code": "pose",
      "name": "동작 포즈",
-     "count": 37,
+     "count": 383,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 15
+       "count": 112
       },
       {
        "code": "anime_real",
        "name": "실사풍 애니",
-       "count": 22
+       "count": 166
+      },
+      {
+       "code": "semi_real",
+       "name": "반실사",
+       "count": 105
       }
      ],
      "missing_styles": [
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
-      "반실사",
       "픽셀(16비트)",
       "웹툰·라인아트(흑백 선화)"
      ]
@@ -603,14 +668,27 @@
     {
      "code": "expression",
      "name": "표정",
-     "count": 0,
-     "styles": [],
+     "count": 20,
+     "styles": [
+      {
+       "code": "cel",
+       "name": "셀·애니(기본)",
+       "count": 9
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 10
+      },
+      {
+       "code": "semi_real",
+       "name": "반실사",
+       "count": 1
+      }
+     ],
      "missing_styles": [
-      "셀·애니(기본)",
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
-      "반실사",
       "픽셀(16비트)",
       "웹툰·라인아트(흑백 선화)"
      ]
@@ -633,12 +711,22 @@
     {
      "code": "keyframe",
      "name": "16:9 키프레임 바탕",
-     "count": 11,
+     "count": 16,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 10
+       "count": 11
+      },
+      {
+       "code": "anime_real",
+       "name": "실사풍 애니",
+       "count": 3
+      },
+      {
+       "code": "semi_real",
+       "name": "반실사",
+       "count": 1
       },
       {
        "code": "lineart",
@@ -647,10 +735,8 @@
       }
      ],
      "missing_styles": [
-      "실사풍 애니",
       "90년대 마법소녀풍",
       "수채 동화풍(지브리풍)",
-      "반실사",
       "픽셀(16비트)"
      ]
     }
@@ -1076,7 +1162,7 @@
   {
    "code": "group",
    "name": "여러 명",
-   "count": 50,
+   "count": 79,
    "uses": [
     {
      "code": "outfit",
@@ -1101,17 +1187,17 @@
     {
      "code": "pose",
      "name": "동작 포즈",
-     "count": 22,
+     "count": 51,
      "styles": [
       {
        "code": "cel",
        "name": "셀·애니(기본)",
-       "count": 9
+       "count": 28
       },
       {
        "code": "anime_real",
        "name": "실사풍 애니",
-       "count": 4
+       "count": 12
       },
       {
        "code": "magical90",
@@ -1126,7 +1212,7 @@
       {
        "code": "semi_real",
        "name": "반실사",
-       "count": 4
+       "count": 6
       },
       {
        "code": "lineart",
@@ -1208,42 +1294,42 @@
     {
      "code": "standing",
      "name": "서기",
-     "count": 83
+     "count": 1053
     },
     {
      "code": "sitting",
      "name": "앉기",
-     "count": 109
+     "count": 562
     },
     {
      "code": "walking",
      "name": "걷기",
-     "count": 44
+     "count": 191
     },
     {
      "code": "running",
      "name": "달리기",
-     "count": 5
+     "count": 17
     },
     {
      "code": "jumping",
      "name": "점프",
-     "count": 1
+     "count": 13
     },
     {
      "code": "lying",
      "name": "눕기",
-     "count": 12
+     "count": 24
     },
     {
      "code": "kneeling",
      "name": "무릎 꿇기·쪼그리기",
-     "count": 16
+     "count": 96
     },
     {
      "code": "arm_up",
      "name": "팔 들기",
-     "count": 25
+     "count": 92
     },
     {
      "code": "arms_open",
@@ -1253,7 +1339,7 @@
     {
      "code": "waving",
      "name": "손 흔들기",
-     "count": 13
+     "count": 158
     },
     {
      "code": "pointing",
@@ -1263,17 +1349,17 @@
     {
      "code": "arms_crossed",
      "name": "팔짱",
-     "count": 11
+     "count": 31
     },
     {
      "code": "leaning",
      "name": "기대기",
-     "count": 20
+     "count": 257
     },
     {
      "code": "looking_back",
      "name": "돌아보기",
-     "count": 32
+     "count": 77
     },
     {
      "code": "looking_up",
@@ -1283,12 +1369,12 @@
     {
      "code": "chin_rest",
      "name": "턱 괴기",
-     "count": 9
+     "count": 107
     },
     {
      "code": "crossed_legs",
      "name": "다리 꼬기",
-     "count": 12
+     "count": 169
     },
     {
      "code": "hands_together",
@@ -1328,7 +1414,7 @@
     {
      "code": "v_sign",
      "name": "브이",
-     "count": 9
+     "count": 84
     },
     {
      "code": "cheering",
@@ -1366,7 +1452,7 @@
      "count": 4
     }
    ],
-   "untagged": 957
+   "untagged": 1052
   },
   {
    "code": "outfit",
@@ -1375,62 +1461,62 @@
     {
      "code": "tshirt",
      "name": "티셔츠",
-     "count": 9
+     "count": 41
     },
     {
      "code": "shirt",
      "name": "셔츠·블라우스",
-     "count": 41
+     "count": 608
     },
     {
      "code": "knit",
      "name": "니트·스웨터",
-     "count": 29
+     "count": 332
     },
     {
      "code": "cardigan",
      "name": "카디건",
-     "count": 19
+     "count": 98
     },
     {
      "code": "hoodie",
      "name": "후드티",
-     "count": 2
+     "count": 44
     },
     {
      "code": "jacket",
      "name": "재킷·블레이저",
-     "count": 42
+     "count": 336
     },
     {
      "code": "coat",
      "name": "코트",
-     "count": 45
+     "count": 251
     },
     {
      "code": "suit",
      "name": "정장·셋업",
-     "count": 21
+     "count": 28
     },
     {
      "code": "vest",
      "name": "조끼",
-     "count": 9
+     "count": 103
     },
     {
      "code": "dress",
      "name": "원피스·드레스",
-     "count": 33
+     "count": 532
     },
     {
      "code": "skirt",
      "name": "치마",
-     "count": 61
+     "count": 1059
     },
     {
      "code": "pants",
      "name": "바지",
-     "count": 10
+     "count": 154
     },
     {
      "code": "casual",
@@ -1440,7 +1526,7 @@
     {
      "code": "preppy",
      "name": "프레피",
-     "count": 20
+     "count": 137
     },
     {
      "code": "workwear",
@@ -1450,22 +1536,22 @@
     {
      "code": "sportswear",
      "name": "운동복",
-     "count": 6
+     "count": 15
     },
     {
      "code": "traditional",
      "name": "전통 의상",
-     "count": 6
+     "count": 8
     },
     {
      "code": "knight",
      "name": "기사·갑옷",
-     "count": 28
+     "count": 31
     },
     {
      "code": "mage",
      "name": "마법사·로브",
-     "count": 41
+     "count": 46
     },
     {
      "code": "fairy",
@@ -1490,12 +1576,12 @@
     {
      "code": "cape",
      "name": "망토",
-     "count": 20
+     "count": 28
     },
     {
      "code": "boots",
      "name": "부츠",
-     "count": 5
+     "count": 240
     },
     {
      "code": "swimwear",
@@ -1503,7 +1589,7 @@
      "count": 32
     }
    ],
-   "untagged": 906
+   "untagged": 1009
   },
   {
    "code": "prop",
@@ -1512,7 +1598,7 @@
     {
      "code": "book",
      "name": "책",
-     "count": 7
+     "count": 14
     },
     {
      "code": "notebook",
@@ -1522,32 +1608,32 @@
     {
      "code": "laptop",
      "name": "노트북·태블릿",
-     "count": 12
+     "count": 32
     },
     {
      "code": "phone",
      "name": "휴대폰",
-     "count": 11
+     "count": 39
     },
     {
      "code": "cup",
      "name": "컵·커피",
-     "count": 10
+     "count": 102
     },
     {
      "code": "bag",
      "name": "가방",
-     "count": 24
+     "count": 286
     },
     {
      "code": "umbrella",
      "name": "우산",
-     "count": 9
+     "count": 68
     },
     {
      "code": "flower",
      "name": "꽃",
-     "count": 16
+     "count": 247
     },
     {
      "code": "pen",
@@ -1562,7 +1648,7 @@
     {
      "code": "sword",
      "name": "검",
-     "count": 4
+     "count": 20
     },
     {
      "code": "spear",
@@ -1635,7 +1721,7 @@
      "count": 8
     }
    ],
-   "untagged": 1159
+   "untagged": 2303
   },
   {
    "code": "mood",
@@ -1684,12 +1770,12 @@
     {
      "code": "night",
      "name": "밤·별빛",
-     "count": 59
+     "count": 116
     },
     {
      "code": "sunset",
      "name": "노을",
-     "count": 12
+     "count": 51
     },
     {
      "code": "sunlight",
@@ -1704,7 +1790,7 @@
     {
      "code": "snow",
      "name": "눈·겨울",
-     "count": 9
+     "count": 200
     },
     {
      "code": "wind",
@@ -1714,7 +1800,7 @@
     {
      "code": "fantasy",
      "name": "판타지",
-     "count": 89
+     "count": 94
     },
     {
      "code": "festival",
@@ -1729,27 +1815,27 @@
     {
      "code": "office",
      "name": "사무실",
-     "count": 15
+     "count": 96
     },
     {
      "code": "cafe",
      "name": "카페",
-     "count": 26
+     "count": 126
     },
     {
      "code": "street",
      "name": "거리·도시",
-     "count": 33
+     "count": 328
     },
     {
      "code": "garden",
      "name": "정원·숲",
-     "count": 53
+     "count": 223
     },
     {
      "code": "sea",
      "name": "바닷가",
-     "count": 7
+     "count": 61
     },
     {
      "code": "pool",
@@ -1772,28 +1858,28 @@
      "count": 100
     }
    ],
-   "untagged": 855
+   "untagged": 1864
   }
  ],
  "cast": {
   "haru": [
-   "L0483",
-   "L0280",
+   "L1481",
+   "L2861",
    "L0623"
   ],
   "sia": [
+   "L1482",
    "L0236",
-   "L0193",
    "L0621"
   ],
   "moa": [
-   "L0203",
-   "L1205",
+   "L2863",
+   "L1483",
    "L0726"
   ],
   "teacher": [
-   "L0074",
-   "L1416",
+   "L1694",
+   "L2852",
    "L0697"
   ],
   "doctor": [

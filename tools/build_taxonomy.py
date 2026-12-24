@@ -14,7 +14,7 @@ CHARACTERS = [("하루", "haru"), ("시아", "sia"), ("모아", "moa"), ("작화
               ("박사", "doctor"), ("X1", "x1"), ("X2", "x2"), ("X3", "x3")]
 GROUP = ("여러 명", "group")
 # 만든 도구: 기록이 있는 것만 적는다(없으면 빈 값 = 기록 없음)
-ENGINES = [("qwen-image-2.1", "Qwen-Image-2.1 · 로컬"), ("", "기록 없음")]
+ENGINES = [("qwen-image-2.1", "Qwen-Image-2.1 · 로컬"), ("gpt-image", "GPT-6.2 Sol · ChatGPT ImageGen"), ("", "기록 없음")]
 USES = [("착장", "outfit"), ("동작 포즈", "pose"), ("표정", "expression"),
         ("턴어라운드·설정 시트", "turnaround"), ("16:9 키프레임 바탕", "keyframe")]
 STYLES = [("셀·애니(기본)", "cel"), ("실사풍 애니", "anime_real"), ("90년대 마법소녀풍", "magical90"),
