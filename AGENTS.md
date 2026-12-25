@@ -29,7 +29,7 @@
 
 ### 만든 도구 (engine)
 - `qwen-image-2.1`: 로컬 서버(ComfyUI)에서 Qwen-Image-2.1로 만든 그림(drawing_lab_16 갤러리 275장·10부 105장, ai_series_03 7-8 수영복 32장·7-7 장면 20장, drawing_lab_local_qwen21 온천 4장, drawing_lab_prompt_design_00 568장, fruitfly-lab-gpt-image-gallery 로컬 세 방식 900장). 로컬에서 같은 모델로 이어 그릴 때 참고 그림으로 고르기 좋습니다.
-- `gpt-image`: GPT-6.2 Sol(ChatGPT ImageGen)로 만든 그림(fruitfly-lab-gpt-image-gallery GPT 제작본 304장).
+- `gpt-image`: GPT-6.2 Sol(ChatGPT ImageGen)로 만든 그림(fruitfly-lab-gpt-image-gallery GPT 제작본 304장, drawing_lab_18 426장).
 - 빈 값: 기록 없음(GPT·Genspark 등 어느 도구인지 적혀 있지 않음).
 - `qc`에 '불합격: …'이 적힌 그림은 로컬 검수에서 떨어진 그림(학교 배경·글자 남음 등)입니다. 참고 그림으로 쓰지 마세요. `pick_refs.py`는 기본으로 뺍니다.
 

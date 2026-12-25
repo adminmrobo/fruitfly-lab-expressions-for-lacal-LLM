@@ -1,0 +1,15 @@
+Illustration, wide 3:2.
+Reference image 1 is a pose, camera and composition guide with plain mannequins on a floor grid. Replace every mannequin with a character, keeping EXACTLY the same pose, camera, position, size, cropping, overlap and empty space.
+Reference image 2 shows the same shot in the rendering style to copy: a clean 3D toon render with smooth rounded volumes, soft two-step cel shading, a thin dark outline, a soft contact shadow and thin pale blue floor grid lines on white. Copy ONLY its rendering style, lighting and floor grid. Do not copy the dark bodysuits, faces, hair or accessories.
+Camera: three cameras: full body, face close-up, hands close-up.
+Composition: a three-panel comic layout exactly as in image 1: a tall left panel with the full body, a top-right panel with the face close-up, a bottom-right panel with the fists close-up; the same character, outfit and stance in all three, thin dark panel borders.
+Pose: fighting guard stance, feet apart one forward one back, hips tilted, shoulders tilted the opposite way, both fists raised at different heights.
+Expression: focused eyes; appealing, clearly readable anime faces wherever a face is visible.
+Hair and cloth: hair and cloth hang or flow naturally with the pose.
+Do not draw mannequins, joint lines, a skeleton, composition lines or any guide marks. Hair must not hide the elbows, knees and ankles.
+The other reference images show who she is and what she wears: match faces, hair, colors and accessories. Everyone wears training wear and sneakers (not barefoot, no martial-arts clothes). The gray top is plain: no badge, no star, no logo.
+Character: Moa (adult intern in her twenties, waist-long ash-beige wavy hair, EXACTLY ONE white frilled headband and EXACTLY ONE white ribbon over her LEFT ear (viewer's right side), round amber eyes), wearing sportswear: a gray ribbed sleeveless cropped sports top, gray drawstring cargo joggers, a thin black choker, gold bracelets and white training sneakers; no cap, no hat.
+Plain white background with the same pale blue floor grid in the same perspective as image 1.
+All human characters are adults (Haru, Sia and Moa are women in their twenties) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
+Rated for adult readers (15-18 TV drama and fantasy RPG level): a sports training photo shoot, natural adult body shapes, fitted suits, any pose or camera angle; embraces and kisses between adults are fine when the scene asks for them; no explicit sexual depiction, no sex acts or simulated sex acts, no exposed nipples or genitals, no gore.
+Not resembling any real person or famous character; no text, letters, numbers or logos in the image.

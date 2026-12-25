@@ -1,0 +1,10 @@
+Illustration for a movie poster, vertical 2:3.
+Art style (required): high-detail 16-bit RPG pixel art drawn at large size with small dense pixels (faces, hands and props finely detailed), limited palette, dark outline, 2-3 tone shading; no smooth gradients, no painterly, vector or 3D look. Reference image 1 is an earlier cover of this series: copy only its pixel style, not its scene.
+Movie-poster lighting: bright and adventurous, one clear main light, strong readable silhouettes, rich colors.
+The other reference images show who the characters are and what they wear: match faces, hair, colors, accessories and outfits.
+Character: the Professor (adult man in his thirties, dark charcoal spiky hair with ONE white streak at the front and a short ponytail, very thick black eyebrows, teal rectangular glasses), wearing a white martial-arts uniform with a black belt, barefoot, small padded open-finger gloves.
+Scene: the Professor stands calmly with one fist raised in front of his chest, black belt ends lifting in the wind, light glinting on his glasses, a big round metal laboratory gate with deep blue light behind him.
+Composition: vertical movie one-sheet. Every face and hand stays inside the central area (10% margin left and right, 8% margin at the top). The bottom 30% of the picture is calm, darker and simple (floor, mist or shadow only, no faces, no hands), because a title is placed over it later. Do not draw any title, credits, letters, frames or borders.
+All human characters are adults (the Professor is a man in his thirties) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
+Broadcast-safe, general TV level: friendly sports sparring with protective gloves on a soft mat, no blood, no injury, no real weapons; fully clothed in martial-arts outfits; no nudity, no underwear, nothing sexual.
+Not resembling any real person or famous character; no text, letters, numbers or logos in the image.

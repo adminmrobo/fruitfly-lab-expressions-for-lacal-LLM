@@ -429,6 +429,12 @@
   },
   {
    "axis": "outfit",
+   "code": "dobok",
+   "name": "도복",
+   "match": ["도복"]
+  },
+  {
+   "axis": "outfit",
    "code": "traditional",
    "name": "전통 의상",
    "match": [

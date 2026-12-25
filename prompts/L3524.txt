@@ -1,0 +1,15 @@
+Illustration, vertical 2:3.
+Reference image 1 is a pose, camera and composition guide: a plain mannequin on a floor grid. Redraw the character in EXACTLY this pose, seen from EXACTLY this camera. Keep the same position, the same size, the same cropping and the same empty space in the frame: the head, hands, elbows, knees and feet must land on the same spots as in image 1. Keep the same foreshortening and the same tilt of the floor.
+Reference image 2 shows the same shot in the rendering style to copy: a clean 3D toon render with smooth rounded volumes, soft two-step cel shading, a thin dark outline, a soft contact shadow and thin pale blue floor grid lines on white. Copy ONLY its rendering style, lighting and floor grid. Do not copy its dark bodysuit, its face, its hair or its bow.
+Camera: strong high-angle shot looking down about 42 degrees, three-quarter view, the head is nearest to the camera.
+Composition: a compact rounded shape in the middle of the frame, the floor spreads around it.
+Pose: deep squat with heels down, knees wide, elbows between the knees, hands together in front of the chest.
+Expression: calm, focused eyes looking ahead; an appealing, clearly readable anime face with detailed eyes and eyebrows whenever the face is visible from this camera.
+Hair and cloth: hair falls forward over the shoulders, fabric bunches at the bent knees; show the hairstyle, accessories and fabric folds clearly.
+Do not draw the mannequin, joint lines, a skeleton, composition lines or any guide marks. Long hair may flow, but must not hide the elbows, knees and ankles.
+The other reference images show who she is and what she wears: match her face, hair, colors and accessories, and dress her in the training wear of the outfit sheet, sneakers on (not barefoot, no martial-arts clothes).
+Character: the Drawing Teacher (adult woman in her late thirties, chin-length dark navy bob, a yellow pencil tucked behind her LEFT ear (viewer's right side), gray eyes, mature calm face), wearing sportswear: a gray ribbed sleeveless cropped sports top, gray drawstring cargo joggers, a thin black choker, gold bracelets and white training sneakers; no cap, no hat.
+Plain white background, the same pale blue floor grid in the same perspective as image 1.
+All human characters are adults (the Drawing Teacher is a woman in her late thirties) with adult faces and adult proportions of about 7 heads tall (horizontally longer eyes, a defined nose); never childlike.
+Rated for adult readers (15-18 TV drama and fantasy RPG level): a sports training photo shoot, natural adult body shapes, fitted suits, any pose or camera angle; embraces and kisses between adults are fine when the scene asks for them; no explicit sexual depiction, no sex acts or simulated sex acts, no exposed nipples or genitals, no gore.
+Not resembling any real person or famous character; no text, letters, numbers or logos in the image.
